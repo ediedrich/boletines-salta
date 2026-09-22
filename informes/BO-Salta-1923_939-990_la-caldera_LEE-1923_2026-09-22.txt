@@ -1,0 +1,1306 @@
+BOLETIN OFICIAL DE SALTA - ANO 1923 - EDICIONES N° 939 A N° 990
+BARRIDO LEE SOBRE <LA CALDERA> - RUBRICA v15
+Informe generado el 22/09/2026
+
+
+============================================================================
+§0 - ADVERTENCIA PRELIMINAR
+============================================================================
+
+ESTADO: CON PENDIENTES. Este es el informe del primer turno. El §A esta
+abierto: de dieciocho hojas candidatas del anillo 1 se transcribieron once
+desde la imagen y quedan siete por mirar. El §B, las tablas, los saldos y la
+autoridad estan medidos pero no cerrados. Lo que falta se lista al final de
+este paragrafo y se repite en E.2.
+
+Salidas de lee_auto.py: NINGUNA. El listado de assets del Release 1923 de
+github.com/ediedrich/boletines-salta, leido el 22/09/2026 por la pagina
+releases/expanded_assets/1923 (api.github.com responde 403 sin token), trae
+53 archivos: los 52 PDF de las ediciones 939 a 990 y un lee_config.json. No
+llegaron el pre-informe, ni resultados_1923.csv, ni decretos_1923.csv, ni
+log.txt, ni recortes.zip, ni el zip de los .txt de lee_trabajo. No hay, por
+lo tanto, version ni fecha de corrida del script, ni parametros, ni errores
+de log que declarar: no hubo corrida a la vista. Rige el §2.1 de la rubrica:
+la capa previa la extrajo esta sesion.
+
+Config usado: el lee_config.json adjunto al proyecto, no el del Release. Los
+dos difieren y el del proyecto es el posterior: 280 actores contra 180, 102
+terminos de anillo 2 contra 70, 70 numeros contra 40 y 20 falsos positivos
+contra 12. El del Release corresponde a un estado anterior de la serie. Los
+origenes de los actores del config del proyecto son 1908 (8), 1909 (45),
+1910 (41), 1911 (24), 1912 (11), 1915 (9), 1916 (16), 1917 (38), 1919 (9),
+1920 (18), 1922 (19) y las ocho ediciones de 1946 (42). El bloque se
+escribio leyendo el archivo.
+
+Entorno verificado al empezar: nproc = 1; PyMuPDF no venia instalado y se
+instalo desde pypi (1.28.2); tesseract 5.3.4 presente pero con los idiomas
+eng y osd UNICAMENTE, sin spa. Por lo tanto no se OCRizo nada en esta
+sesion: el §3 y el §16 de la rubrica no son aplicables a este barrido, y
+toda lectura que no sale de la capa previa sale de la imagen mirada.
+
+Imagenes: los 52 PDF se bajaron del Release en una llamada (33 MB) y se
+comprobo que los 52 abren como PDF reales. No hay EXTRAIDO.json para cotejar
+bytes y hojas, de modo que el cotejo se hizo contra la cadena de folios
+impresos y contra la serie semanal de tapas (§2.5bis); el resultado esta en
+el §1 y en E.9.
+
+1923 NO es la epoca de 1908-1912 y casi nada de lo medido alli vale aca.
+Cuatro diferencias miden la distancia y estan todas verificadas en este
+corpus:
+
+(a) Los actos LLEVAN NUMERO. La numeracion de decretos corre de N° 555 (18
+de diciembre de 1922, publicado en 939) a N° 1355 (diciembre de 1923), y es
+continua y creciente de edicion en edicion. Por lo tanto el §8.15 SI se
+aplica aqui, al reves de lo que pasaba en 1908-1912.
+
+(b) El techo de resolucion es 150 ppi, la mitad o menos que en 1908-1912
+(300 a 500 ppi). Cada hoja trae DOS imagenes incrustadas superpuestas sobre
+el mismo rectangulo: una de 150 ppi y otra de 75 ppi. No hay nada mas fino
+que mirar: pedir 400 o 600 dpi sobre estas hojas agranda pixeles y no agrega
+informacion. Es una limitacion del corpus, no del procedimiento, y cambia lo
+que se puede afirmar de una cifra dudosa.
+
+(c) La paginacion corrida existe, corre entre anos y se INTERRUMPE dentro de
+1923. Las ediciones 939 a 970 llevan folio impreso en la cabecera (Pag. 3275
+y siguientes), heredado de 1922 y no reiniciado en enero; desde algun punto
+entre la 971 y la 978 el folio se reinicia en 1 por edicion (978 h2 dice
+Pag. 2, 982 h11 dice Pag. 11, 990 h14 dice Pag. 14). El §1 declara el
+regimen edicion por edicion.
+
+(d) Hay sumario, y solo en la segunda mitad del ano. Desde el cambio de
+cabecera la hoja 1 trae un sumario por acto con remision a pagina ((Pagina
+2), (Pagina 10)). En las ediciones anteriores no hay sumario. El cotejo
+sumario/cuerpo, por lo tanto, es aplicable a una parte del ano y no a la
+otra, y esta pendiente.
+
+Que verifico esta sesion, ademas de lo anterior: la marca de corte U+0002 no
+aparece ni una vez en las 673 hojas; el guion blando U+00AD aparece 10.554
+veces y corta renglones igual que en 1909-1912, de modo que la union se hizo
+con la regla corregida del §2.3 (quitar el guion blando JUNTO CON el salto
+de renglon, y recien despues los sueltos); las cuatro pasadas se corrieron
+sobre la capa unida; la laxa se escribio con la clase de espacios en blanco
+y no con un espacio literal.
+
+Desvios del §8.17: el informe se escribe sin tildes ni enes en la prosa
+propia por una limitacion del canal de salida, pero las transcripciones
+conservan mayusculas, numeracion, abreviaturas, erratas con [sic] y los
+guiones y rayas tal como se ven. Las comillas angulares del original se
+escriben < >.
+
+Lo que falta para cerrar (se repite en E.2): mirar en la imagen los
+candidatos 943 h3, 947 h17, 956 h9, 969 h6, 977 h2, 978 h1, 945 h2 y 981 h5;
+leer el contexto de los 55 terminos del anillo 2 con acierto; agrupar los
+apellidos sueltos; cerrar autoridad, vecinos +-3 y cotejo sumario/cuerpo;
+inventariar y recalcular las tablas; comprobar por el texto si los avisos
+del departamento se repiten; y leer en la imagen las 32 tapas cuya fecha no
+es legible en la capa.
+
+
+============================================================================
+§1 - CORPUS REVISADO
+============================================================================
+
+52 archivos, 52 ediciones, N° 939 a N° 990, sin faltantes en la serie
+numerica. 673 hojas. El Boletin es SEMANAL en 1923 y la tapa lo declara:
+<PUBLICACION SEMANAL> en las ediciones de enero a agosto. Las 52 ediciones
+caen en los 52 viernes de 1923, del 5 de enero al 28 de diciembre, sin un
+solo hueco y sin ninguna edicion doble.
+
+Ninguna tapa declara cantidad de paginas: no hay <EDICION DE N PAGINAS> en
+toda la epoca. El control de hojas es, por lo tanto, la cadena de folios
+(§2.5bis), y solo sirve hasta la edicion 970.
+
+Columna <fecha>: OK significa que la fecha esta impresa en tipo comun y se
+leyo en la capa previa, coincidiendo con el viernes que le toca. [serie]
+significa que la tapa esta compuesta en tipo de fantasia, que el OCR no
+resuelve, y que la fecha que se consigna sale de la serie semanal y NO de la
+imagen: son 32 tapas y mirarlas es un pendiente declarado.
+
+Columna <folio h1>: el de la cabecera impresa. Los valores en cursiva de la
+lectura directa fueron 939 h8 = 3282, 940 h13 = 3299, 941 h2 = 3302, 942 h3
+= 3311 y h13 = 3321, 943 h2 = 3324, 944 h2 = 3336 y h6 = 3340, 946 h8 = 3365
+y h9 = 3366, 947 h9 = 3381, 948 h8 = 3404, 949 h3 = 3411 y h7 = 3415, 950
+h14 = 3436, 953 h14 = 3471, 956 h2 = 3505, 958 h4 = 3526, 965 h12 = 3626,
+967 h7 = 3647, 968 h2 = 3654, 970 h2 = 3682. El resto de la columna esta
+encadenado a partir de esas lecturas.
+
+
+  ED.   FECHA (1923)      HOJAS  FOLIO h1   FECHA   REGIMEN
+  --------------------------------------------------------------
+  939   5 de enero        12     3275       [serie] corrido
+  940   12 de enero       14     3287       [serie] corrido
+  941   19 de enero       8      3301       [serie] corrido
+  942   26 de enero       14     3309       [serie] corrido
+  943   2 de febrero      11     3323       [serie] corrido
+  944   9 de febrero      12     3334       [serie] corrido
+  945   16 de febrero     11     3346       [serie] corrido
+  946   23 de febrero     16     3357       [serie] corrido
+  947   2 de marzo        23     3373       [serie] corrido
+  948   9 de marzo        12     3396       [serie] corrido
+  949   16 de marzo       14     3408       [serie] corrido
+  950   23 de marzo       15     3422       [serie] corrido
+  951   30 de marzo       6      3437       [serie] corrido
+  952   6 de abril        11     3443       [serie] corrido
+  953   13 de abril       18     3454       [serie] corrido
+  954   20 de abril       15     3472       [serie] corrido
+  955   27 de abril       12     3487       [serie] corrido
+  956   4 de mayo         10     3499       [serie] corrido
+  957   11 de mayo        9      3509       [serie] corrido
+  958   18 de mayo        13     3518       [serie] corrido
+  959   25 de mayo        12     3531       [serie] corrido
+  960   1 de junio        10     3543       [serie] corrido
+  961   8 de junio        15     3553       [serie] corrido
+  962   15 de junio       9      3568       [serie] corrido
+  963   22 de junio       16     3577       [serie] corrido
+  964   29 de junio       11     3593       [serie] corrido
+  965   6 de julio        17     3604       [serie] corrido
+  966   13 de julio       8      3621       [serie] corrido
+  967   20 de julio       12     3629       [serie] corrido
+  968   27 de julio       7      3641       [serie] corrido
+  969   3 de agosto       19     3648       [serie] corrido
+  970   10 de agosto      18     3667       [serie] corrido
+  971   17 de agosto      18     -          OK      por edic.
+  972   24 de agosto      18     -          OK      por edic.
+  973   31 de agosto      14     -          OK      por edic.
+  974   7 de setiembre    14     -          OK      por edic.
+  975   14 de setiembre   6      -          OK      por edic.
+  976   21 de setiembre   9      -          OK      por edic.
+  977   28 de setiembre   12     -          OK      por edic.
+  978   5 de octubre      16     -          OK      por edic.
+  979   12 de octubre     15     -          OK      por edic.
+  980   19 de octubre     15     -          OK      por edic.
+  981   26 de octubre     14     -          OK      por edic.
+  982   2 de noviembre    12     -          OK      por edic.
+  983   9 de noviembre    11     -          OK      por edic.
+  984   16 de noviembre   11     -          OK      por edic.
+  985   23 de noviembre   13     -          OK      por edic.
+  986   30 de noviembre   11     -          OK      por edic.
+  987   7 de diciembre    15     -          OK      por edic.
+  988   14 de diciembre   12     -          OK      por edic.
+  989   21 de diciembre   12     -          OK      por edic.
+  990   28 de diciembre   15     -          OK      por edic.
+
+Hojas sin una sola letra en la capa previa: 946 h16 y 973 h14. La primera
+es, ademas, la que explica el unico salto de la cadena de folios: 946 tiene
+16 hojas pero solo 15 llevan folio (3358 a 3372), y la 947 arranca en 3373,
+que es la lectura directa. La 946 h16 no esta foliada.
+
+Salto de folio sin explicar: entre 943 y 944 falta el folio 3334. La edicion
+943 cierra en 3333 con sus 11 hojas y la 944 abre en 3335 (lectura directa
+de h2 = 3336). Una hoja del Boletin, la 3334, no esta en el Release. No se
+sabe si la 943 salio con 12 hojas y falta la ultima o si el salto tiene otra
+causa: se declara sin conciliarlo (E.9).
+
+Tipos de contenedor: los 52 son PDF reales, version 1.5, con capa de texto
+previa y dos imagenes incrustadas por hoja. No hay ZIP ni texto plano con
+extension .pdf en este corpus. Techo de resolucion: 150 ppi en todo el ano,
+uniforme (medido en 939, 946, 960, 971 y 990).
+
+Confianza por hoja: NO EXISTE en este barrido. Sin los .tsv de lee_auto.py
+no hay media de confianza ni porcentaje de palabras bajo 60, y por lo tanto
+no hay reparto pub/ver/ojos ni lista de hojas <a ojos>. Es un limite, no un
+pendiente (E.10). Las hojas se cubrieron por otras vias: todas las de los
+candidatos del anillo 1, las de los terminos del anillo 2 y las de tablas.
+
+
+============================================================================
+§2 - CRITERIO DE BUSQUEDA
+============================================================================
+
+Versiones. Hay UNA sola: la capa previa de los PDF, extraida por esta sesion
+con PyMuPDF (§2.1). No hay OCR propio porque tesseract no tiene spa en esta
+sesion. Todo resultado se etiqueta prev y no hubo desempate posible entre
+versiones: el unico desempate es la imagen, y se uso en cada ficha.
+
+Union de cortes. U+0002 no aparece (0 en 673 hojas). U+00AD aparece 10.554
+veces y es la unica marca de corte de renglon del corpus: el original no
+imprime guion visible en el corte. La union quita primero el guion blando
+junto con el salto de renglon y su sangria, y recien despues los sueltos;
+ademas tolera hasta dos signos de puntuacion a cada lado del salto. Sin esa
+regla, Cal<corte>dera no es caldera para ninguna pasada literal.
+
+Las cuatro pasadas, sobre las 673 hojas:
+
+1. Literal/normalizada (cald sobre NFD sin diacriticos, con los cortes
+unidos): 27 aciertos en 18 hojas.
+
+2. Laxa ([gc0o][ao][l1i|][\s-]{0,3}[dcl][ec][rnm][ao]): 24 aciertos, todos
+formas exactas ya capturadas por la literal; CERO variantes nuevas. La
+pasada no esta rota: devuelve 24 coincidencias reales, lo que prueba que el
+patron corre. La diferencia con la literal (27) es que calderilla y caldas
+no entran en el patron.
+
+3. Difusa (ratio >= 0,78 contra caldera y calderilla, sobre las 16.189
+palabras distintas de 5 a 12 letras del corpus, excluidas las formas
+exactas): 6 formas, 12 hojas. calera (944 h8), caleras (945 h7, 970 h7, 985
+h11, 986 h9), cablera (981 h5), escalera (964 h6, 981 h14), calchera (945
+h2), calavera (945 h5, 945 h6, 963 h10). Ninguna de las seis rescata una
+mencion que la literal haya perdido; calchera y cablera quedan pendientes de
+mirar en la imagen.
+
+4. Difusa ampliada (0,70 a 0,78, restringida a palabras que empiezan con c,
+g u o, una vez por ano): 22 formas -cadillal, cuadra, caldas, cadena,
+curaderia, calaveras, galeria, cuadras, cartera, cardena, caneria, candena,
+calidad, cadenas, cadaver, cabrera, cualquiera, cqalquiera, cortaderas,
+catella, capilla, cerrrilloa-, ninguna del departamento. Fuera de la
+restriccion c/g/o la banda trae otras 17 formas, encabezadas por mercaderia
+y balderrama, ya juzgadas en anos anteriores.
+
+Anillo 2, actores, numeros y reemplazos se corrieron sobre el texto
+normalizado y sobre el texto con la puntuacion suprimida. Anillo 2: 55 de
+los 102 terminos del config dieron acierto. Anillo de actores: de los 280
+del config, 27 aparecen con nombre y apellido completos, y 123 apellidos
+sueltos tienen al menos un acierto en el ano.
+
+Identificadores de las ausencias (§5.3). En 1923 los actos SI llevan numero,
+de modo que los identificadores son numero de decreto y fecha, y ademas
+expediente, lugar, organismo y persona. Es la primera vez en la serie
+1908-1923 en que el numero de acto sirve como identificador.
+
+
+============================================================================
+§A - MENCIONES EXPLICITAS DEL ANILLO 1
+============================================================================
+
+Once entradas transcriptas, de las dieciocho hojas candidatas. Cada entrada
+corresponde a un acto; el pedido de concesion de agua de la edicion 990 es
+una sola entrada con dos apariciones, en hojas consecutivas.
+
+
+A.1 - Edicion N° 942, hoja 3
+----------------------------
+
+FUENTE:
+  Edicion N° 942, viernes 26 de enero de 1923, hoja 3 (Pag. 3311),
+  columna 1 al pie y columna 2 arriba.
+
+FICHA:
+  Decreto N° 620. Acepta la renuncia de Augusto Regis como miembro
+  de la H. Comision Municipal de La Caldera y designa en su lugar a
+  Genaro Molina.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi desde el PDF del
+  Release (techo de resolucion 150 ppi); las dos columnas leidas
+  completas. Epigrafe y numero de decreto leidos en la imagen.
+
+TEXTO:
+  Aceptacion de renuncia y nombramiento respectivo
+  N° 620
+  Salta, Enero 18 de 1823 [sic]
+  Encontrandose vacante el cargo de miembro de la H. Comision
+  Municipal de la Caldera, por renuncia de don Augusto Regis
+  El Poder Ejecutivo de la Provincia
+  DECRETA:
+  Art. I.-Designase para integrar la referida Comision Municipal al
+  Sr. Genaro Molina
+  Art. 2.- Comuniquese, publiquese, y dese al Registro Oficial
+  GUEMES
+  ANTONIO ORTELLI
+
+NOTA DE LECTURA:
+  El ano del decreto esta impreso 1823 y no 1923: errata del
+  original, transcripta tal cual y declarada en E.9. El vecino N° 621
+  de la misma columna lleva Enero 18 de 1923, y el N° 622, tambien
+  del 18 de enero, nombra en la Comision Municipal de Cerrillos: la
+  fecha correcta es 1923. El epigrafe se imprime en cuerpo chico
+  sobre el numero. Augusto Regis figura en el config como actor de
+  1909 (augusto regis) y Genaro Molina tambien (genaro molina,
+  1909): los dos reaparecen aqui con nombre completo.
+
+
+A.2 - Edicion N° 944, hoja 6
+----------------------------
+
+FUENTE:
+  Edicion N° 944, viernes 9 de febrero de 1923, hoja 6 (Pag. 3340),
+  columna 2, tercio superior.
+
+FICHA:
+  Registro de mesas y circuitos electorales: La Caldera, Colegio
+  Electoral N° 3, con sus cuatro mesas y el detalle de parajes de
+  cada circuito.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi; columna 2 leida
+  renglon por renglon. Los nombres de paraje se leyeron uno por uno
+  en la imagen por ser terminos del anillo 2.
+
+TEXTO:
+  La Caldera
+  Colegio Electoral N° 3
+  MESA N° 1.-Escuela Elemental Mixta, La Caldera.-CIRCUITO:
+  Pueblo, Potrero de Castillo, Penones y San Alejo.
+  MESA N° 2.-Iglesia Parroquial, La Caldera.-CIRCUITO: Angosto,
+  Angosto de Arrieta, Angostura, Campo Alegre, Calderilla, Corral
+  de Barranca, Cachanio. Despensa, Despensilla, El Acheral, El
+  Churcal, El Monte Las Garrapatas, Los Porongos, Los Sauces,
+  Mesadas, Potrero de Valencia, Queseria, Santa Rufina, Wierna,
+  Yacones, El Bordo y las Lagunas.
+  MESA N° 3.-Escuela Infantil Provincial, Vaqueros--CIRCUITO:
+  Lesser y Vaqueros.
+  MESA N° 4.-Oficina de Correos, Mojotoro-CIRCUITO: Mojotoro,
+  Mojotorito, Potrero de Gallinato, Tunel y Estacion del
+  Ferrocarril.
+
+NOTA DE LECTURA:
+  Es el acto mas denso del ano en terminos del anillo 2: veinticinco
+  parajes del departamento en catorce renglones. El encabezado que
+  lo rotula (La Caldera / Colegio Electoral N° 3) esta en la misma
+  columna, en tipo de fantasia, y separa esta lista de la del
+  departamento anterior (Capital, que termina en la Mesa N° 17, La
+  Quesera) y de la siguiente (Campo Santo, Colegio Electoral N° 4).
+  La Quesera de la Mesa N° 17 es de la Capital y NO es la Queseria
+  de la Mesa N° 2: dos lugares distintos en la misma hoja.
+  El original imprime El Monte Las Garrapatas sin coma entre los dos
+  nombres; en el config figuran separados (el monte, las
+  garrapatas). No se agrega la coma: se transcribe como esta y se
+  declara en E.9.
+  Cachanio es forma nueva: el config trae chalchanio, calchanio y
+  chalcanio, ninguna de las cuales aparece en 1923. Corral de
+  Barranca va en singular; el config trae corral de barrancas.
+  Despensa va sin articulo; el config trae la despensa.
+
+
+A.3 - Edicion N° 946, hoja 8
+----------------------------
+
+FUENTE:
+  Edicion N° 946, viernes 23 de febrero de 1923, hoja 8
+  (Pag. 3365), ancho de pagina.
+
+FICHA:
+  Lista de candidatos proclamados de la Union Civica Radical
+  Nacional: por La Caldera, senador Dr. Ignacio Ortiz y diputado
+  Sr. Augusto P. Matienzo.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi. La lista ocupa el
+  ancho de la pagina en tres columnas de tabulacion, no en las dos
+  columnas habituales del cuerpo.
+
+TEXTO:
+  <UNION CIVICA RADICAL NACIONAL>
+  LISTA DE CANDIDATOS PROCLAMADOS.
+  [...]
+  La Caldera      Senador     Dr.  Ignacio Ortiz
+     "            Diputado    Sr.  Augusto P. Matienzo
+  [...]
+  Salta, Febrero 17 de 1923
+  JULIO FIGUEROA S.
+
+NOTA DE LECTURA:
+  El encabezado es lo que distingue esta lista de la de la hoja
+  siguiente: son dos partidos distintos con candidatos distintos
+  para el mismo departamento. Al pie de la misma hoja empieza una
+  tercera lista, <INDEPENDIENTES>, que solo presenta candidatos por
+  la Capital y por lo tanto no nombra a La Caldera. Las tres llevan
+  la misma fecha y la misma firma.
+  Augusto P. Matienzo figura en el config como actor de 1917
+  (augusto p. matienzo).
+
+
+A.4 - Edicion N° 946, hoja 9
+----------------------------
+
+FUENTE:
+  Edicion N° 946, viernes 23 de febrero de 1923, hoja 9
+  (Pag. 3366), ancho de pagina.
+
+FICHA:
+  Lista de candidatos proclamados de la Union Provincial: por
+  Caldera, senador Sr. Jose Antonio Araoz y diputado Ing. Pedro J.
+  Frias.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi.
+
+TEXTO:
+  <Union Provincial>
+  LISTA DE CANDIDATOS PROCLAMADOS
+  SENADORES
+  [...]
+  Caldera            Sr.     Jose Antonio Araoz
+  [...]
+  DIPUTADOS
+  [...]
+  Caldera            Ing.    Pedro J. Frias
+  [...]
+  Salta, Febrero 17 de 1923
+  JULIO FIGUEROA S.
+
+NOTA DE LECTURA:
+  Esta lista escribe Caldera sin articulo en las dos secciones,
+  mientras la de la hoja anterior escribe La Caldera: las dos formas
+  conviven en la misma edicion. Silvano Murua, propuesto aqui como
+  diputado por Oran, es el mismo nombre del causante del juicio
+  sucesorio de 982 h11, donde se remata una finca en La Caldera; no
+  se afirma que sean la misma persona.
+
+
+A.5 - Edicion N° 948, hoja 8
+----------------------------
+
+FUENTE:
+  Edicion N° 948, viernes 9 de marzo de 1923, hoja 8 (Pag. 3404),
+  columna 1, mitad inferior.
+
+FICHA:
+  Decreto N° 701. Acepta la renuncia de Eustaquio Murua como
+  Comisario de Policia del departamento de La Caldera.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi; las dos columnas
+  leidas completas.
+
+TEXTO:
+  Aceptacion de renuncia
+  N° 701
+  Salta, Febrero 21 de 1923
+  Vista la renuncia elevada por el senor Eustaquio Murua del cargo
+  de Comisario de Policia del Departamento de La Caldera y atento
+  sus fundamentos.
+  El Poder Ejecutivo de la Provincia
+  DECRETA:
+  Art. 1°-Aceptase la renuncia del Comisario de Policia de La
+  Caldera, senor Eustaquio Murua.
+  Art. 2°-Comuniquese, publiquese, dese al Reg. Oficial y
+  archivese.
+  GUEMES
+  LUIS LOPEZ
+
+NOTA DE LECTURA:
+  Eustaquio Murua figura en el config como actor de 1912
+  (eustaquio murua): en aquel ano y en este ocupa el mismo cargo.
+  Su renuncia abre la cadena de comisarios del departamento que
+  siguen los decretos N° 712 y N° 725 (949 h3 y 949 h7).
+  El apellido se imprime Murua con acento en la u en el vistos y sin
+  acento legible en el articulo 1°; la capa previa lo lee mtirua en
+  el vistos.
+
+
+A.6 - Edicion N° 949, hoja 3
+----------------------------
+
+FUENTE:
+  Edicion N° 949, viernes 16 de marzo de 1923, hoja 3 (Pag. 3411),
+  columna 1, mitad inferior.
+
+FICHA:
+  Decreto N° 712. Nombra interinamente Comisario de Policia del
+  Departamento La Caldera a Juan de la Cruz Nogales.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi; las dos columnas
+  leidas completas.
+
+TEXTO:
+  Nombrando Comisario Interino
+  N° 712
+  Salta, Febrero 26 de 1923
+  Vista la propuesta hecha por el Senor Jefe de Policia,
+  El Poder Ejecutivo de la Provincia
+  DECRETA:
+  Art. 1°-Nombrase interinamente Comisario de Policia del
+  Departamento La Caldera al senor Juan de la Cruz Nogales.
+  Art. 2.-Comuniquese, publiquese, dese al R. O. y archivese
+  GUEMES
+  LUIS LOPEZ
+
+NOTA DE LECTURA:
+  La fecha impresa es Febrero 26 de 1923. El decreto N° 725, que
+  deja sin efecto este nombramiento, dice que fue conferido por
+  decreto de 24 de Febrero ppdo.: las dos fechas no coinciden y no
+  se concilian (E.9).
+  Juan de la Cruz Nogales figura en el config como actor de 1922
+  (juan de la cruz nogales).
+  El decreto escribe Departamento La Caldera sin la preposicion de,
+  igual que el N° 725 y a diferencia del N° 701.
+
+
+A.7 - Edicion N° 949, hoja 7
+----------------------------
+
+FUENTE:
+  Edicion N° 949, viernes 16 de marzo de 1923, hoja 7 (Pag. 3415),
+  columna 2, mitad superior.
+
+FICHA:
+  Decreto N° 725. Deja sin efecto el nombramiento de Juan de la
+  Cruz Nogales y nombra Comisario de Policia del Departamento La
+  Caldera a Julio Royo, hasta entonces comisario de La Silleta.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi; las dos columnas
+  leidas completas.
+
+TEXTO:
+  Dejando sin efecto el nombramiento de Comisario y nombrando
+  sucesor.
+  N° 725
+  Salta, Marzo 1° de 1923
+  Vista la nota 568, de la Jefatura de Policia,
+  El Poder Ejecutivo de la Provincia
+  DECRETA:
+  Art. 1.-Dejase sin efecto el nombramiento de don Juan de la Cruz
+  Nogales como Comisario de La Caldera, conferido por decreto de 24
+  de Febrero ppdo.
+  Art. 2.-Nombrase Comisario de Policia del Departamento La Caldera
+  al actual Comisario de La Silleta don Julio Royo.
+  Art. 3°. Comuniquese, publiquese, dese al Registro Oficial y
+  archivese.
+  GUEMES
+  LUIS LOPEZ
+
+NOTA DE LECTURA:
+  Tres nombramientos de comisario del departamento en nueve dias:
+  renuncia de Murua el 21 de febrero, Nogales interino el 26 de
+  febrero, Nogales dejado sin efecto y Royo nombrado el 1° de marzo.
+  El decreto cita como fuente la nota 568 de la Jefatura de Policia,
+  que no se publica: citada y no acompanada.
+  Julio Royo figura en el config como actor de 1922 (julio royo,
+  julio royo flor, julio royo ortiz). En esta misma edicion no se
+  dice que sea pariente de Domingo Royo ni de Julio Royo Ortiz, los
+  dos miembros de la Comision Municipal del departamento que
+  aparecen en 958 h4: no se infiere parentesco.
+
+
+A.8 - Edicion N° 958, hoja 4
+----------------------------
+
+FUENTE:
+  Edicion N° 958, viernes 18 de mayo de 1923, hoja 4 (Pag. 3526),
+  columna 2, mitad.
+
+FICHA:
+  Decreto N° 886. Acepta la renuncia de Domingo Royo como miembro
+  de la Comision Municipal del Departamento de La Caldera y nombra
+  en su reemplazo a Julio Royo Ortiz.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi; las dos columnas
+  leidas completas.
+
+TEXTO:
+  Aceptacion de renuncia y nombramiento
+  N° 886
+  Salta, Mayo 7 de 1923
+  Vista la renuncia que interpone el senor Domingo Royo del cargo de
+  Miembro de la Comision Municipal del Departamento de La Caldera,
+  atento los motivos en que la funda,
+  El Poder Ejecutivo de la Provincia
+  DECRETA:
+  Art. 1°.-Aceptase la expresada renuncia.
+  Art. 2°.-Nombrase en su reemplazo Miembro de la Comision
+  Municipal mencionada, al senor Julio Royo Ortiz.
+  Art. 3°.-Comuniquese, publiquese, dese al Registro Oficial y
+  archivese.
+  GUEMES
+  LUIS LOPEZ
+
+NOTA DE LECTURA:
+  Segunda vacante del ano en la Comision Municipal del departamento:
+  la primera fue la de Augusto Regis, cubierta por Genaro Molina en
+  enero (942 h3). El decreto no dice cuando fue nombrado Domingo
+  Royo ni cita el acto de su designacion: citado y no acompanado.
+  Domingo Royo figura en el config como actor de 1911 (domingo
+  royo); Julio Royo Ortiz, como actor de 1922.
+
+
+A.9 - Edicion N° 978, hoja 2
+----------------------------
+
+FUENTE:
+  Edicion N° 978, viernes 5 de octubre de 1923, hoja 2 (Pag. 2),
+  columna 1 al pie y columna 2 arriba.
+
+FICHA:
+  Decreto N° 1161. Declara intervenida la Municipalidad del
+  departamento de La Caldera y nombra Interventor a Eduardo F.
+  Harbin.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi; las dos columnas
+  leidas completas. El sumario de la hoja 1 de la misma edicion se
+  leyo en la capa previa y todavia no en la imagen.
+
+TEXTO:
+  Intervencion a la Municipalidad de La Caldera
+  1161--Salta, Setiembre 24 de 1923.
+  Vistas las presentaciones de que instruye el expediente N° 4541 F,
+  pidiendo la intervencion del P. E. a la Comision Municipal del
+  departamento de La Caldera,
+  CONSIDERANDO:
+  1° Que conforme a la Constitucion de la Provincia y Ley Organica
+  de Municipalidades (articulos 173 y 22, respectivamente), las
+  Comisiones Municipales son nombradas por el Poder Ejecutivo de la
+  Provincia, el que, de acuerdo al articulo 24 de dicha Ley, puede
+  removerlas de su sola y directa autoridad;
+  2° Que de las facultades fundamentales senaladas, surge evidente
+  que es tambien de su exclusiva jurisdiccion intervenirlas;
+  3° Que los hechos anotados en las presentaciones solicitando la
+  intervencion de la Comuna del departamento de La Caldera, hacen
+  procedente esta, para regularizar su funcionamiento y con el
+  obtener la observancia en ella de la Constitucion y las leyes,
+  Por tanto:
+  El Poder Ejecutivo de la Provincia
+  DECRETA:
+  Art. 1°-Declarase intervenida la Municipalidad del departamento de
+  La Caldera y nombrase Interventor de ella al senor Eduardo F.
+  Harbin.
+  Art. 2°-Desele las instrucciones respectivas por el Ministerio de
+  Gobierno.
+  Art. 3°-Comuniquese, publiquese, dese al Registro Oficial y
+  archivese.--GUEMES--LUIS LOPEZ
+
+NOTA DE LECTURA:
+  Es el acto de mayor alcance del ano sobre el departamento. El
+  mismo acto se nombra de tres maneras distintas en dos hojas: el
+  sumario de la hoja 1 dice Declarando intervenida la comision
+  municipal de La Caldera; el epigrafe de la hoja 2 dice
+  Intervencion a la Municipalidad de La Caldera; el vistos habla de
+  la Comision Municipal y el articulo 1° de la Municipalidad. Se
+  transcriben las tres formas y no se normaliza (E.9).
+  Este decreto no lleva el N° antepuesto: imprime el numero pegado a
+  la fecha (1161--Salta, Setiembre 24 de 1923.), como el vecino
+  N° 1162 de la columna 2, que si lo lleva.
+  Las presentaciones que piden la intervencion, y el expediente
+  N° 4541 F que las instruye, no se publican: citados y no
+  acompanados. Tampoco se publican las instrucciones del articulo
+  2°, ni ningun acto posterior del Interventor dentro del ano.
+
+
+A.10 - Edicion N° 982, hoja 11
+------------------------------
+
+FUENTE:
+  Edicion N° 982, viernes 2 de noviembre de 1923, hoja 11
+  (Pag. 11), columna 2, mitad.
+
+FICHA:
+  Aviso de remate judicial N° 328: venta de la finca Calderilla,
+  departamento de La Caldera, en el juicio sucesorio de Silvano
+  Murua.
+
+MODO DE LECTURA:
+  Imagen rasterizada de la hoja entera a 110 dpi; columna 2 leida
+  renglon por renglon. Las cifras se leyeron en la imagen.
+
+TEXTO:
+  Por Jose M. Leguizamon
+  JUDICIAL
+  Por disposicion del Sr Juez Dr Canepa y como correspondiente al
+  juicio sucesorio de Don Silvano Murua, el 11 Diciembre del cte
+  ano, a las 10, en mi escritorio Alberdi 323, vendere con base de
+  $ 7,000, la Finca Calderilla ubicada en el departamento de La
+  Caldera; con base de $ 5,000 una accion equivalente a la novena
+  parte de la casa Boulevard Belgrano n° 666 y sin base, doscientas
+  diez y siete cabezas de ganado vacuno.
+  -Jose M Leguizamon martillero
+  N° 328
+
+NOTA DE LECTURA:
+  Calderilla es termino del anillo 1 y aqui aparece como nombre de
+  finca, no de paraje; el mismo nombre figura como circuito de la
+  Mesa N° 2 en 944 h6. No se afirma que sean la misma propiedad.
+  El aviso no lleva marca de publicacion (del tipo v Dbre 5), de
+  modo que no anuncia repeticion; queda por comprobar por el texto
+  si se repite en las ediciones 983 a 990.
+  Silvano Murua figura en el config como actor de 1912 (silvano
+  murua) y como silvano j. murua y silvano i. murua en 1909 y 1916.
+  Jose M. Leguizamon figura como actor de 1922 (jose maria
+  leguizamon) y es el martillero mas frecuente del ano.
+  La capa previa lee sin bise donde la imagen dice sin base.
+
+
+A.11 - Edicion N° 990, hoja 13
+------------------------------
+
+FUENTE:
+  Edicion N° 990, viernes 28 de diciembre de 1923, hojas 13 y 14
+  (Pag. 13 y Pag. 14), columna 2 de la hoja 13 y columna 1 de la
+  hoja 14.
+
+FICHA:
+  Pedido de concesion de agua de Francisco S. Urquiza sobre los
+  sobrantes del Rio de Wierna, para el bien raiz <Cerro de Buena
+  Vista>, departamento de la Caldera, partido de Vaqueros, con
+  providencia del Ministerio de Gobierno.
+
+MODO DE LECTURA:
+  Imagen rasterizada de las dos hojas enteras a 110 dpi; el aviso se
+  leyo completo cruzando el corte de hoja.
+
+TEXTO:
+  PEDIDO DE CONCESION DE AGUA
+  Salta, Diciembre 10 de 1922.-Francisco S. Urquiza, fijando
+  domicilio en la casa calle Balcarce N° 415, a S. S. digo:
+  Que segun resulta del titulo que acompano poseo un bien raiz
+  situado en el departamento de la Caldera, partido de Vaqueros,
+  denominado <Cerro de Buena Vista>.
+  Haciendo uso del derecho que me acuerda el Codigo Rural vengo a
+  pedir se me acuerde el derecho de hacer uso de los sobrantes de
+  agua del Rio de Wierna para irrigar esa heredad en cantidad que
+  alcance a cien litros por segundo, siendo la extension que me
+  propongo regar de ciento noventa hectareas.
+  Cumpliendo las prescripciones legales, acompano un croquis
+  explicativo del recorrido de la acequia, la que arrancando del rio
+  nombrado y siguiendo por el curso actual de la acequia de la finca
+  Vaqueros, al Oeste del camino nacional de esta a Jujuy se
+  desprendera un ramal que ira a desembocar en los terrenos a
+  irrigarse.
+  En este recorrido no hay que hacer otra obra de arte que un sifon
+  que atraviesa el cauce de un rio seco que a veces recoje las
+  corrientes veraniegas.
+  La acequia proyectada para llegar a mis terrenos atraviesa
+  unicamente la finca nombrada de propiedad de los herederos
+  Toranzos y doctor Carlos Serrey.
+  Por tanto y teniendo por presentada esta solicitud, dignese S. S.
+  ordenar previamente se recabe informes de la Municipalidad de la
+  Caldera y se publique edictos a fin de que los que se crean
+  lesionados en sus derechos hagan valer su oposicion en forma.
+  Sera justicia-F. S. Urquiza.
+  Ministerio de Gobierno, Salta, Enero 12 de 1923.-De acuerdo a lo
+  que prescribe el Codigo Rural en su articulo 112, inciso 5°,
+  publiquese durante treinta dias en el diario La Provincia.
+  -ORTELLI.
+  (437)
+
+NOTA DE LECTURA:
+  Un solo aviso repartido en dos hojas consecutivas: una sola
+  entrada con dos apariciones. El corte cae dentro de la palabra
+  legales, que el original parte lega- / les entre el pie de la hoja
+  13 y la cabeza de la hoja 14.
+  La providencia ordena publicar en el diario La Provincia y no en
+  el Boletin Oficial, donde sin embargo aparece (E.9).
+  Entre el pedido (10 de diciembre de 1922), la providencia (12 de
+  enero de 1923) y esta publicacion (28 de diciembre de 1923) pasan
+  casi doce meses. No se explica el desfase.
+  El croquis que el escrito dice acompanar no se publica: citado y
+  no acompanado (§P).
+  El texto nombra tres terminos del anillo 2 -Vaqueros, Wierna y la
+  propia finca Vaqueros- y a Carlos Serrey, actor del config (1916),
+  como colindante. La capa previa lee rio de wierua donde la imagen
+  dice Wierna.
+
+
+Candidatos del anillo 1 todavia no mirados
+------------------------------------------
+
+Siete hojas con acierto literal quedan sin transcribir desde la imagen. Se
+listan con lo que la capa previa deja ver, expresamente como pendiente y no
+como ficha:
+
+943 h3 - convocatoria a elecciones; La Caldera elige un senador y un
+diputado; domingo 4 de marzo fijado para el acto.
+
+947 h17 - autoridades de mesa; bajo el rotulo Caldera, Mesa N° 4, suplente
+2°, Roldan Jose, e Isidoro Lopez Abelardo; firma Pedro J. Aranda,
+secretario; fecha marzo de 1923.
+
+956 h9 - senadores incorporados al H. Senado, art. 11 del reglamento,
+electos el 4 de marzo: por Caldera, Sr. Jose A. Araoz.
+
+969 h6 - presupuesto o planilla del Registro Civil de la campana: La Caldera
+figura en la enumeracion de oficinas con encargado.
+
+977 h2 - <riego y aprovechamiento de caldas> en la reglamentacion de titulos
+de ingeniero. Es candidato de la pasada literal por caldas y esta en la
+lista de falsos positivos del config; se mira igual antes de descartarlo,
+como manda el §12.
+
+978 h1 - sumario de la edicion, que anuncia <Declarando intervenida la
+comision municipal de La Caldera (Pagina 2)>. Es la contratapa documental de
+la ficha A.9 y hace falta para el cotejo sumario/cuerpo.
+
+
+============================================================================
+§B - VECINDAD (ANILLO 2 Y ANILLO DE ACTORES)
+============================================================================
+
+El paragrafo esta abierto. Lo que sigue es el resultado de las pasadas y el
+reparto de trabajo, no las fichas de vecindad: leer el contexto de los 55
+terminos con acierto, uno por uno, es el pendiente principal del turno
+siguiente (§5.1: se leen TODOS, no los que parecen).
+
+
+B.1 - Nucleos ya fichados en el §A
+----------------------------------
+
+Se nombran y no se repiten: los veinticinco parajes del Colegio Electoral N°
+3 (A.2, edicion 944 h6); Calderilla como finca rematada (A.10, edicion 982
+h11); Vaqueros y el Rio de Wierna en el pedido de concesion de agua (A.11,
+edicion 990 h13-h14).
+
+
+B.2 - Terminos del departamento en actos que no nombran La Caldera
+------------------------------------------------------------------
+
+PENDIENTE. Los 55 terminos con acierto y su volumen, para trabajar sobre
+esta lista:
+
+
+  castellanos               17 aciertos en 14 hojas
+  isasmendi                 15 aciertos en 11 hojas
+  betania                   12 aciertos en  7 hojas
+  apaza                     12 aciertos en 10 hojas
+  sauces                    11 aciertos en  9 hojas
+  nogales                    8 aciertos en  7 hojas
+  entre rios                 8 aciertos en  6 hojas
+  el bordo                   7 aciertos en  6 hojas
+  campo alegre               6 aciertos en  6 hojas
+  rio blanco                 6 aciertos en  6 hojas
+  mamani                     6 aciertos en  6 hojas
+  vaqueros                   5 aciertos en  4 hojas
+  murua                      5 aciertos en  5 hojas
+  aramayo                    5 aciertos en  3 hojas
+  angostura                  4 aciertos en  4 hojas
+  mesadas                    4 aciertos en  4 hojas
+  parroquia                  4 aciertos en  4 hojas
+  lesser                     3 aciertos en  3 hojas
+  durazno                    3 aciertos en  3 hojas
+  quintin                    3 aciertos en  2 hojas
+  pirguas                    3 aciertos en  3 hojas
+  mojotoro                   2 aciertos en  1 hojas
+  angosto                    2 aciertos en  2 hojas
+  despensilla                2 aciertos en  2 hojas
+  yacones                    1 aciertos en  1 hojas
+  wierna                     1 aciertos en  1 hojas
+  trancas                    1 aciertos en  1 hojas
+  gallinato                  1 aciertos en  1 hojas
+  mesa redonda               1 aciertos en  1 hojas
+  santa rufina               1 aciertos en  1 hojas
+  san alejo                  1 aciertos en  1 hojas
+  bandurrias                 1 aciertos en  1 hojas
+  chaile                     1 aciertos en  1 hojas
+  pacara                     1 aciertos en  1 hojas
+  el cajon                   1 aciertos en  1 hojas
+  manzano                    1 aciertos en  1 hojas
+  lagunilla                  1 aciertos en  1 hojas
+  potrero de castillo        1 aciertos en  1 hojas
+  angosto de arrieta         1 aciertos en  1 hojas
+  la despensa                1 aciertos en  1 hojas
+  los porongos               1 aciertos en  1 hojas
+  penones                    1 aciertos en  1 hojas
+  potrero de valencia        1 aciertos en  1 hojas
+  potrero de gallinato       1 aciertos en  1 hojas
+  cerro nevado               1 aciertos en  1 hojas
+  tabacal                    1 aciertos en  1 hojas
+  acheral                    1 aciertos en  1 hojas
+  santa gertrudis            1 aciertos en  1 hojas
+  yugra                      1 aciertos en  1 hojas
+  las garrapatas             1 aciertos en  1 hojas
+  mojotorito                 1 aciertos en  1 hojas
+  tunel                      1 aciertos en  1 hojas
+  las lagunas                1 aciertos en  1 hojas
+  porongos                   1 aciertos en  1 hojas
+  queseria                   1 aciertos en  1 hojas
+
+Terminos del config SIN un solo acierto en 1923 (47 de 102): siancas,
+cornisa, guaranguay, cuchimayo, chunas, holleada, teodolinda, canada oeste,
+las mesadas, villar urquiza, senda de las animas, angosto de arias,
+despenza, chalchanio, chalcanio, gallinatos, quitilipe, queceria, bandera
+angosta, mojotorillo, chaguadero, angostura de arias, estacion mojotoro, las
+viboras, canada seca, los pinones, pelada muerta, loma bola, chalchamo,
+achejal, penales, challe, getsmani, potrero gallinato, santa getrudis,
+pucheta, yufra, burgos de yugra, toconas, condori, chalchalnio, potrero de
+castilla, tacones, corral de barrancas, calchanio, el churcal, el monte. Dos
+de ellos -el churcal y el monte- aparecen sin embargo en la lista de
+circuitos de 944 h6, donde el original los imprime El Churcal y El Monte Las
+Garrapatas: la busqueda sin puntuacion los pierde por como estan compuestos.
+Es una falla de la busqueda y no una ausencia, y se declara asi.
+
+
+B.3 - Terminos que en 1923 son otra cosa
+----------------------------------------
+
+PENDIENTE de leer contexto por contexto. Los sospechosos por volumen, a
+juzgar por lo ya visto en 1911 y 1912: castellanos (17 aciertos, casi todos
+el abogado Juan Jose Castellanos, que en 946 h8 es candidato a senador por
+La Candelaria), isasmendi (15), nogales (8, que en el §A es el apellido del
+comisario Juan de la Cruz Nogales), lesser, quintin, entre rios, campo
+alegre, rio blanco, el cajon, manzano y tabacal. Ninguno se da por juzgado
+sin leerlo.
+
+
+B.4 - Ausencias del anillo de actores
+-------------------------------------
+
+PENDIENTE. Los 27 actores del config que aparecen en 1923 con nombre y
+apellido completos, con su origen y el numero de hojas:
+
+
+  jose maria decavi                  [1922]  15 hojas
+  rodolfo perez                      [1922]   8 hojas
+  carlos serrey                      [1916]   5 hojas
+  abraham cornejo                    [1917]   5 hojas
+  jose maria leguizamon              [1922]   5 hojas
+  dario arias                        [2553]   4 hojas
+  teofilo reyes                      [2465]   2 hojas
+  arturo aleman                      [2514]   2 hojas
+  silvano murua                      [2675]   2 hojas
+  arturo escudero                    [1911]   2 hojas
+  rafael delgado                     [1917]   2 hojas
+  julio royo                         [1922]   2 hojas
+  juan de la cruz nogales            [1922]   2 hojas
+  nicolas vico gimena                [2465]   1 hojas
+  augusto regis                      [1909]   1 hojas
+  genaro molina                      [1909]   1 hojas
+  abraham fernandez                  [1909]   1 hojas
+  francisco aleman                   [1910]   1 hojas
+  ignacio ortiz                      [1910]   1 hojas
+  luis linares                       [1911]   1 hojas
+  domingo royo                       [1911]   1 hojas
+  desiderio ruiz                     [1911]   1 hojas
+  eustaquio murua                    [1912]   1 hojas
+  pedro mendoza                      [1916]   1 hojas
+  alberto escudero                   [1916]   1 hojas
+  herman pfister                     [1917]   1 hojas
+  julio royo ortiz                   [1922]   1 hojas
+
+El agrupamiento de los apellidos sueltos, los tres grupos de ausencias del
+§5.1 y la comprobacion de que ningun actor del §A quede declarado ausente
+por una falla de la busqueda quedan para el turno siguiente.
+
+
+============================================================================
+§C - LIMITROFES
+============================================================================
+
+PENDIENTE. Los departamentos limitrofes (Capital, Campo Santo, Rosario de
+Lerma y la provincia de Jujuy) aparecen constantemente; falta la ficha y la
+linea de cada uno. Se anota desde ya que la lista de circuitos de 944 h6
+pone a La Caldera entre la Capital (que termina en la Mesa N° 17, La
+Quesera) y Campo Santo (Colegio Electoral N° 4), y que el pedido de
+concesion de agua de 990 h13 menciona el camino nacional de Salta a Jujuy.
+
+
+============================================================================
+§P - PLANOS
+============================================================================
+
+El corpus no publica un solo plano: las 673 hojas son texto a dos columnas,
+sin laminas. Techo de resolucion del corpus: 150 ppi, de modo que aunque
+hubiera plano no habria cartela legible.
+
+Una remision a plano toca al departamento y se registra como citada y no
+acompanada: el croquis explicativo del recorrido de la acequia que Francisco
+S. Urquiza dice acompanar en su pedido de concesion de agua (990 h13). El
+conteo de las demas hojas que mencionan un plano queda pendiente.
+
+
+============================================================================
+§D - INDICE
+============================================================================
+
+PENDIENTE. Se arma al cierre, cuando el §A este completo.
+
+
+============================================================================
+§E - OBSERVACIONES
+============================================================================
+
+
+E.1 - Duplicacion y saldos
+--------------------------
+
+Sin las .jpg de lee_auto.py no hay md5 ni dhash: la duplicacion solo se
+puede controlar por texto, y ese control esta pendiente. Sin las .jpg
+tampoco hay medicion de tinta: las dos hojas sin una letra en la capa (946
+h16 y 973 h14) se declaran como hojas sin texto extraible y no como hojas en
+blanco, porque no se midio la tinta ni se miraron.
+
+Saldos: pendiente. Antes de prometer ninguna cadena hay que contar los
+resumenes de Tesoreria publicados en el ano, y ese inventario no esta hecho.
+
+
+E.2 - Cobertura
+---------------
+
+Hojas del corpus: 673. Hojas miradas en la imagen en este turno: 11 (942 h3,
+944 h6, 946 h8, 946 h9, 948 h8, 949 h3, 949 h7, 958 h4, 978 h2, 982 h11, 990
+h13, 990 h14 - doce recortes, once hojas distintas mas la continuacion).
+Columnas cotejadas contra la capa previa: 22 (las dos columnas de cada una
+de las once hojas).
+
+Pendientes, en el orden en que conviene hacerlos: (1) las seis hojas
+candidatas del anillo 1 que faltan; (2) el contexto de los 55 terminos del
+anillo 2; (3) el agrupamiento de apellidos sueltos y los tres grupos de
+ausencias; (4) autoridad, formulas, refrendos, <Es copia> e interinatos; (5)
+vecinos +-3 de cada acto del §A y del §B, que aqui si se pueden hacer porque
+hay numeracion; (6) inventario de cuadros publicados y recalculo de al menos
+un subtotal por cuadro; (7) cadena de saldos; (8) cotejo sumario/cuerpo en
+las ediciones que traen sumario; (9) repeticion de avisos comprobada por
+texto; (10) las 32 tapas cuya fecha no es legible en la capa; (11) el
+indice.
+
+Citados y no acompanados detectados hasta ahora: la nota 568 de la Jefatura
+de Policia (decreto N° 725, 949 h7); el expediente N° 4541 F y las
+presentaciones que piden la intervencion (decreto N° 1161, 978 h2); las
+instrucciones del articulo 2° del mismo decreto; el acto de designacion de
+Domingo Royo como miembro de la Comision Municipal, que el decreto N° 886 no
+cita (958 h4); el croquis de la acequia (990 h13); y el decreto de 24 de
+febrero de 1923 que el N° 725 dice haber dejado sin efecto, que no coincide
+en fecha con el N° 712.
+
+
+E.3 - Sin mencion y no mirado
+-----------------------------
+
+655 de las 673 hojas no dieron acierto en el anillo 1 y no se miraron. De
+ellas, las que tienen acierto de anillo 2 o de actores estan en la lista de
+trabajo del turno siguiente; el resto queda sin mirar y se declara asi. No
+se afirma que no contengan menciones: se afirma que las cuatro pasadas,
+corridas sobre la capa unida con la regla corregida del guion blando, no
+devolvieron nada en ellas.
+
+
+E.4 - Firmas y autoridad
+------------------------
+
+Gobernador: Dr. Adolfo Guemes, nombrado en el cabezal de la tapa todo el ano
+(<GOBIERNO DEL DR. ADOLFO GUEMES>). Firma GUEMES en todos los decretos
+leidos, de enero a octubre.
+
+Refrendos leidos en la imagen, sin normalizar: Rafael P. Sosa (942 h3,
+enero); Antonio Ortelli (942 h3, enero, dos decretos consecutivos con
+refrendo distinto en la misma hoja); Luis Lopez (948 h8, 949 h3, 949 h7, 958
+h4, 978 h2, de febrero a setiembre); Ricardo N. Messones, Sub-Secretario de
+Hacienda autorizado a refrendar por el decreto N° 702 (948 h8, febrero);
+Ortelli firmando solo la providencia ministerial de 990 h14 (enero).
+
+Formula de encabezado: conviven <El Poder Ejecutivo de la Provincia>, <El
+Gobernador de la Provincia> y <El Poder Ejecutivo de la Provincia en acuerdo
+de Ministros> (949 h3). No se normaliza.
+
+El decreto N° 702 (948 h8, 22 de febrero) concede un mes de licencia al
+Ministro de Hacienda Dr. Antonio Ortelli, encarga la cartera al Ministro de
+Gobierno Dr. Luis Lopez y autoriza al Sub-Secretario Messones a refrendar:
+es el comienzo de un interinato. No se busco todavia el decreto de
+reintegro, de modo que no se fija el dia (§2.5bis: interinato sin cierre).
+
+Sede de la direccion y administracion del Boletin, leida en la tapa:
+Secretaria de Policia (939 a 974), Dpto. Central de Policia (975 a 982) y
+Casa de Gobierno (983 a 990). Los limites exactos de cada tramo estan
+tomados de la capa previa y falta mirarlos en la imagen.
+
+
+E.5 - Cortes y columnas
+-----------------------
+
+Columna perdida: NO se encontro ninguna en las 22 columnas cotejadas contra
+la capa previa. Se declara sobre esas 22 columnas de 11 hojas, y sobre nada
+mas; 651 hojas no se miraron.
+
+Maqueta medida una vez por corpus con page.get_text(<words>): las hojas
+miden entre 460 y 505 pt de ancho por 691 a 727 pt de alto, y el cuerpo va a
+dos columnas que arrancan en torno a los 12 y los 222 pt. Las listas
+electorales de 946 h8 y h9 rompen esa maqueta y ocupan el ancho entero en
+tres columnas de tabulacion.
+
+Corte de renglon: el original NO imprime guion visible; la marca es solo el
+guion blando U+00AD, 10.554 veces. En 990, el aviso de concesion de agua
+parte la palabra legales entre dos hojas (lega- al pie de la 13, les en la
+cabeza de la 14) y ahi si el original imprime el guion.
+
+
+E.6 - Repeticiones
+------------------
+
+PENDIENTE. Todavia no se conto cuantos avisos llevan marca de publicacion ni
+se comprobo por texto si alguno se repite. Se anota que el aviso de remate
+N° 328 (982 h11) no lleva marca, y que el pedido de concesion de agua de 990
+h13-h14 trae una providencia que ordena publicar treinta dias en otro
+diario.
+
+
+E.7 - Falsos positivos y negativos
+----------------------------------
+
+Falsos positivos del anillo 1 juzgados en 1923, a reserva de mirar dos de
+ellos en la imagen: caldas en <riego y aprovechamiento de caldas> (977 h2),
+dentro de la reglamentacion del ejercicio de la ingenieria, ya en la lista
+del config; escalera (964 h6, 981 h14); calavera (945 h5, 945 h6, 963 h10);
+calera y caleras (944 h8, 945 h7, 970 h7, 985 h11, 986 h9); y en la banda
+ampliada cadillal, cuadra, cuadras, cadena, cadenas, curaderia, galeria,
+cartera, cardena, caneria, candena, calidad, cadaver, cabrera, cualquiera,
+cortaderas, catella, capilla, cerrrilloa, mercaderia y balderrama. Quedan
+por mirar calchera (945 h2) y cablera (981 h5).
+
+Como en 1911 y 1912, estos falsos positivos NO se agregan al config: un
+acierto del anillo 1 cuyo contexto contenga un falso positivo del config
+queda marcado fp_conocido y sin recorte, aunque sea real.
+
+Falso negativo de la busqueda, no del corpus: el churcal y el monte figuran
+como <sin acierto> en el anillo 2 y sin embargo estan impresos en la lista
+de circuitos de 944 h6. Ver B.2.
+
+
+E.8 - Fidelidad numerica
+------------------------
+
+PENDIENTE el inventario de cuadros. Cifras leidas en la imagen hasta ahora,
+todas de avisos y no de tablas: $ 7,000 de base para la finca Calderilla y $
+5,000 para la novena parte de la casa Boulevard Belgrano n° 666, mas
+doscientas diez y siete cabezas de ganado vacuno sin base (982 h11); cien
+litros por segundo y ciento noventa hectareas en el pedido de concesion de
+agua (990 h13). Ninguna es dudosa a 110 dpi.
+
+Advertencia de metodo para este ano: con techo de 150 ppi, una cifra dudosa
+no se puede resolver subiendo la resolucion del recorte. Si aparece una, se
+declarara dudosa y se escribiran las dos lecturas.
+
+
+E.9 - Contradicciones
+---------------------
+
+1. El decreto N° 620 (942 h3) imprime <Salta, Enero 18 de 1823>. Errata del
+original: los decretos vecinos N° 621 y N° 622, de la misma columna y del
+mismo dia, llevan 1923. Se transcribe con [sic] y no se corrige.
+
+2. El decreto N° 725 (949 h7) dice que el nombramiento de Juan de la Cruz
+Nogales fue <conferido por decreto de 24 de Febrero ppdo.>, mientras que el
+decreto N° 712 que lo confirio (949 h3) esta fechado el 26 de febrero de
+1923. No se concilia.
+
+3. El mismo acto de intervencion se nombra de tres maneras en dos hojas de
+la edicion 978: el sumario dice <comision municipal>, el epigrafe del cuerpo
+dice <Municipalidad> y el vistos vuelve a decir <Comision Municipal>
+mientras el articulo 1° dice <Municipalidad>.
+
+4. El pedido de concesion de agua de 990 h13-h14 lleva una providencia que
+ordena publicarlo <durante treinta dias en el diario La Provincia> y
+aparece, sin embargo, en el Boletin Oficial, y casi un ano despues de
+dictada.
+
+5. La lista de circuitos de 944 h6 imprime <El Monte Las Garrapatas> sin
+coma, uniendo dos nombres que el resto de la serie trae separados.
+
+6. Las dos listas de candidatos de la edicion 946 escriben el departamento
+de dos maneras: <La Caldera> en la de la Union Civica Radical Nacional (h8)
+y <Caldera> en la de la Union Provincial (h9).
+
+7. Falta el folio 3334 entre las ediciones 943 y 944, sin causa a la vista.
+Y la edicion 946 tiene 16 hojas pero solo 15 foliadas.
+
+8. La paginacion cambia de regimen dentro del ano, de corrida a por edicion,
+sin acto ni aviso que lo anuncie a la vista.
+
+
+E.10 - Limites
+--------------
+
+Son las cosas que este corpus y estos insumos no permiten hacer, y no
+trabajo pendiente:
+
+L1. No hay confianza por hoja ni lista de hojas <a ojos>: no llegaron los
+.tsv de lee_auto.py. Los umbrales del §3 no se pueden aplicar.
+
+L2. No hay deduplicacion por imagen: sin las .jpg no hay md5 ni dhash. La
+duplicacion solo se controla por texto.
+
+L3. No hay medicion de tinta: sin las .jpg no se puede decir si una hoja
+esta en blanco.
+
+L4. No hay segunda version del texto: tesseract no tiene spa en esta sesion,
+de modo que no hubo OCR propio y todo desempate es la imagen.
+
+L5. El techo de resolucion es 150 ppi. No hay recorte fino posible: una
+cifra que no se lee a 150 ppi no se lee.
+
+L6. No hay log de corrida: no hubo corrida.
+
+L7. El cotejo sumario/cuerpo no es aplicable a las ediciones 939 a 970
+aproximadamente, porque no traen sumario. En las que lo traen, el cotejo
+esta pendiente y si es aplicable.
+
+
+============================================================================
+§F - CORRECCION A LA RUBRICA (propuesta para v16)
+============================================================================
+
+F.1 - La epoca de 1908-1912 termina. La rubrica v15 habla de <1908-1912>
+como una sola epoca y de <esta epoca> para el corpus sin numeracion de
+actos. 1923 es otra cosa y hay que decirlo en el §2.5bis y en el §5.3: los
+actos llevan numero corrido entre anos, la tapa no declara paginas, y el
+§8.15 vuelve a ser aplicable. La regla general que conviene escribir no es
+<en 1908-1912 no hay numeracion> sino <el regimen de numeracion se mide en
+cada corpus con pares contiguos mirados>, que ya esta en la bitacora y hay
+que subir al cuerpo.
+
+F.2 - El techo de resolucion puede bajar al avanzar en el tiempo. La rubrica
+trae la serie 1909: 323-370 ppi; 1911: 329-370; 1912: 300-500, y de ahi se
+lee una tendencia que no existe. 1923 da 150 ppi parejos, la mitad. Conviene
+decir en el §8.10 que el techo NO se extrapola de un ano al siguiente y que
+hay que medirlo siempre, y agregar en el §4 que cuando el techo es de 150
+ppi la instruccion de <recorte chico a 400 o 600 dpi para cifras dudosas> no
+se puede cumplir y la cifra se declara dudosa con sus dos lecturas.
+
+F.3 - Cada hoja puede traer mas de una imagen incrustada, con resoluciones
+distintas. En 1923 son dos por hoja, una de 150 y otra de 75 ppi,
+superpuestas sobre el mismo rectangulo. La medicion del techo tiene que
+tomar el MAXIMO de las imagenes de la hoja, no la primera que devuelve el
+lector, porque tomar la primera daria 150 en unas hojas y 75 en otras segun
+el orden interno del PDF.
+
+F.4 - La paginacion puede cambiar de regimen DENTRO de un ano. v15 corrigio
+que la cadena de folios no se hereda entre anos; 1923 obliga a una
+correccion mas: tampoco es homogenea dentro del ano. Aca corre heredada de
+1922 hasta la edicion 970 y se reinicia por edicion despues. Conviene que el
+§2.5bis diga que el regimen se declara edicion por edicion en el §1 y que un
+corte de la cadena se busque como cambio de regimen antes de listarlo como
+hoja faltante.
+
+F.5 - El sumario puede aparecer a mitad de ano. La regla del §2.3 dice <si
+la edicion no tiene sumario ... se declara cotejo no aplicable>, y el §13 lo
+pide una vez por ano. En 1923 el cotejo es no aplicable en la primera mitad
+y aplicable en la segunda: la declaracion tiene que ser por tramo y no por
+ano.
+
+F.6 - La pasada laxa que devuelve cero variantes no siempre esta rota. v15
+manda probar toda pasada que devuelve cero. Conviene precisar como: la
+prueba barata es contar los aciertos TOTALES del patron, incluidas las
+formas exactas. Si el patron devuelve 24 coincidencias reales y ninguna
+variante, la pasada corre y el corpus no tiene variantes; si devolviera cero
+en total, estaria rota. Esa distincion no esta escrita y es la que hizo
+falta aca.
+
+F.7 - Un termino del anillo 2 puede perderse por como esta compuesto, no por
+como esta escrito. <El Churcal> y <El Monte> figuran como sin acierto y
+estan impresos en la lista de 944 h6. Conviene que el §5.1 agregue, junto a
+la busqueda sin puntuacion, la comprobacion inversa: todo termino del anillo
+2 que aparezca en una ficha del §A y figure como <sin acierto> en la pasada
+es una falla de la busqueda y se declara nombrandolo, igual que ya se hace
+con los actores.
+
+F.8 - El config del Release y el config del proyecto pueden discrepar.
+Conviene que el §14.2 diga que, cuando los dos estan presentes, se usa el
+mas nuevo, se dice cual es y se declara la diferencia contada por clave,
+como se hizo en el §0 de este informe.
+
+
+============================================================================
+RECUENTO
+============================================================================
+
+  Archivos y ediciones .......... 52 PDF / 52 ediciones (939-990)
+  Hojas presentes ............... 673
+  Hojas declaradas por las tapas. ninguna (la tapa no las declara)
+  Hojas ausentes ................ 1 sin resolver (folio 3334)
+  Reparto de confianza .......... no existe (limite L1)
+  Techo de resolucion ........... 150 ppi, uniforme
+  Imagenes miradas .............. 12 recortes / 11 hojas
+  Columnas cotejadas ............ 22
+  Anillo 1: aciertos literales ... 27 en 18 hojas
+  Anillo 1: fichas del §A ........ 11 (de 18 candidatos)
+  Anillo 2: terminos con acierto . 55 de 102
+  Actores: nombre completo ....... 27 de 280
+  Cuadros publicados ............. inventario pendiente
+  Subtotales recalculados ........ 0 (pendiente)
+  Saldos ......................... pendiente
+  Planos ......................... 0 publicados; 1 citado
+  Limites declarados ............. 7
+  Pendientes ..................... 11
+
+ESTADO: CON PENDIENTES.
+

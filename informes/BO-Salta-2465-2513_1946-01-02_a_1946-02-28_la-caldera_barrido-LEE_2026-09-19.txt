@@ -1,0 +1,758 @@
+================================================================================
+BARRIDO LEE (rubrica v5) -- BOLETIN OFICIAL DE LA PROVINCIA DE SALTA
+Ediciones N. 2465 a 2513 (2 de enero a 28 de febrero de 1946)
+Termino: LA CALDERA + vecindad (invocacion "LEE" por omision)
+Fecha del barrido: 19/09/2026
+================================================================================
+
+--------------------------------------------------------------------------------
+§0 -- ADVERTENCIA PRELIMINAR SOBRE EL CORPUS
+--------------------------------------------------------------------------------
+
+0.1 Que son los archivos. Los 49 archivos del proyecto (2465.pdf a 2513.pdf)
+    NO son PDF: `file` los da como "Zip archive data, compression
+    method=store" [verificado]. Cada uno trae, por hoja, N.jpeg + N.txt y un
+    manifest.json. Son ediciones del Boletin Oficial de Salta, ano XXXVII,
+    diarias en dias habiles, bajo la Intervencion Federal del Cnel. Angel
+    Washington Escalada (Gobierno: Dr. Rodolfo Marciano Lopez; Hacienda:
+    Dr. Mariano Miguel Lagraba). En este corpus el nombre del archivo SI
+    coincide con el numero de edicion impreso en la tapa [verificado en las
+    49 tapas por OCR y, en las 4 que el OCR no leyo -2466, 2474, 2483, 2508-,
+    por el encabezado de pagina o la imagen].
+
+0.2 Reglas de la rubrica que quedan sin objeto:
+    - §2.4 y §9 (pdffonts, pdftotext, pdfimages, pdftoppm): no hay contenedor
+      PDF. El .jpeg es techo absoluto de resolucion.
+    - §2bis (modo masivo): no aplica; son 49 ediciones subidas al proyecto.
+    - §6.4 (misma tabla en actos distintos): se aplico al unico juego de
+      cifras del termino (Balance 1452); no se repite en otro acto.
+    - lee_triage.py no esta en la sesion; se uso el diagnostico manual del
+      §2.1 (declarado).
+
+0.3 Entorno medido al empezar: 1 nucleo; tesseract 5.3.4 con eng y osd
+    solamente. Se bajo spa.traineddata del repositorio tessdata_FAST
+    (2,29 MB) y se copio al tessdata del sistema; no se toco
+    TESSDATA_PREFIX; la salida tsv se verifico existente.
+
+0.4 Estado de la capa de texto, hoja por hoja: las 506 hojas tienen
+    has_visual_content=true y N.txt no vacio (259 a 10.468 B; mediana
+    6.550 B). Son OCR PREVIO de la plataforma, no texto nativo (hay errores
+    tipicos de OCR: "N9" por "N.", "l9" por "1."). Clasificacion §2.2:
+    nativo 0 / ocr_previo 506 / a_ocrizar 0 / blanco 0.
+
+0.5 Validacion §2.3 de ese OCR previo:
+    - Densidad: una sola hoja < 500 B (2473 h12, 259 B): es la pagina 12
+      con el final del Balance 1452 y el colofon; hoja real, casi vacia.
+    - Ruido > 25 %: las 49 hojas 2 (sumarios, por las lineas de puntos
+      guia: falso ruido) y 2473 h12, 2478 h17 (tablas contables).
+    - COLUMNA PERDIDA: FALLA. Verificado en la convocatoria electoral
+      (2472 "LA CALD", 2473 "LA CA", 2478 "LA "): el OCR previo corta el
+      renglon en el medianil. Cotejo sumario/cuerpo: de 1.643 numeros de
+      acto listados en los sumarios, 135 (8,2 %) no aparecen en el cuerpo.
+    - Consecuencia (§2.3): OCR PROPIO encima del existente, sobre las 506
+      hojas, conservando las dos versiones. Ver §1 y E.2.
+
+0.6 Duplicacion: ninguna. md5 de contenedor: 0 repetidos; md5 de .jpeg
+    internos: 0 repetidos; dhash 256 bits sobre 497 hojas con tinta >= 5 %:
+    un par a distancia 15 (2495 h1 / 2497 h1), mirado: son dos tapas
+    distintas (6 y 8 de febrero) con la misma plantilla. No es duplicado.
+    49 archivos = 49 documentos reales = 506 hojas unicas.
+
+0.7 Paginacion: cada edicion pagina desde 1 (no hay paginacion anual
+    corrida). 16 ediciones traen UNA HOJA MENOS que la declarada en su
+    recuadro "EDICION DE N PAGINAS": 2467, 2470, 2471, 2472, 2476, 2479,
+    2480, 2481, 2485, 2486, 2492, 2493, 2495, 2496, 2506 y 2513. En todas,
+    la ultima hoja presente lleva el colofon (Talleres Graficos Carcel
+    Penitenciaria). Verificado con los ojos en 2470, 2480 y 2495: la ultima
+    hoja es la pagina impar N-1 ("PAG. 7" de 8; "PAG. 11" de 12). Falta, pues,
+    la pagina par final. INFERENCIA no verificable: que estuviera en blanco.
+
+0.8 Hueco de calendario: no hay edicion del miercoles 20/02/1946 (se pasa
+    de la 2506, martes 19, a la 2507, jueves 21, con numeracion continua).
+    La numeracion no salta: no falta ninguna edicion; ese dia no se publico.
+    Motivo no consta en el corpus.
+
+0.9 Hojas sin texto: ninguna. Hojas en blanco (tinta < 0,5 %): ninguna.
+    Hojas poco cargadas (< 5 %), miradas: 2473 h12, 2478 h16-h18, 2487 h9-
+    h10, 2502 h8, 2507 h13, 2511 h10; todas con tablas contables o colofon.
+--------------------------------------------------------------------------------
+§1 -- CORPUS REVISADO
+--------------------------------------------------------------------------------
+Formato real de los 49 archivos: ZIP sin compresion con extension .pdf.
+Metodo de lectura: OCR previo de la plataforma (506 hojas) + OCR PROPIO
+encima (506 hojas; tesseract 5.3.4, modelo spa de tessdata_fast, --psm 3,
+salida txt+tsv, sin preprocesado). Busqueda sobre la UNION de ambas
+versiones. Toda cita del §A y §B, transcripta mirando la imagen.
+Cobertura verificada: 506/506 hojas presentes leidas por las dos vias; 16
+paginas pares finales ausentes del corpus (§0.7).
+
+1.1 Ediciones (fecha tomada de la tapa; dia de la semana contrastado con
+    el calendario de 1946):
+  Edic.  Fecha(1946)  Bytes     Hojas  Decl.  Capa txt (B, min-max)
+  2465   mie 02/01     3666538    10     10   5037-9398
+  2466   jue 03/01     4316765    12     12   4178-9155
+  2467   vie 04/01     3970993    11     12   4973-9198
+  2468   sab 05/01     2854633     8      8   5332-9456
+  2469   lun 07/01     3568040    10     10   5684-9272
+  2470   mar 08/01     2488279     7      8   5137-9187
+  2471   mie 09/01     2982416     9     10   4147-8834
+  2472   jue 10/01     4447149    13     14   4999-9165
+  2473   vie 11/01     3830167    12     12   278-10580
+  2474   sab 12/01     3644545    10     10   4290-9084
+  2475   lun 14/01     4419664    12     12   3128-10294
+  2476   mar 15/01     3313039     9     10   4331-9772
+  2477   mie 16/01     3528035    10     10   3841-10244
+  2478   jue 17/01     5662839    18     18   1168-10614
+  2479   vie 18/01     3264031     9     10   4624-9963
+  2480   sab 19/01     2401256     7      8   4379-8301
+  2481   lun 21/01     3124233     9     10   4363-10169
+  2482   mar 22/01     3290935    10     10   2051-9383
+  2483   mie 23/01     4730265    14     14   2118-9588
+  2484   jue 24/01     3331491    10     10   2497-8116
+  2485   vie 25/01     3101664     9     10   4598-8908
+  2486   sab 26/01     3770178    11     12   4432-9034
+  2487   lun 28/01     2921065    10     10   1531-8286
+  2488   mar 29/01     1854100     6      6   2157-7828
+  2489   mie 30/01     4765097    14     14   4242-8664
+  2490   jue 31/01     2818701     8      8   4003-8496
+  2491   vie 01/02     3352933    10     10   2892-9426
+  2492   sab 02/02     2959838     9     10   4348-8414
+  2493   lun 04/02     3790702    11     12   4511-9435
+  2494   mar 05/02     3476979    10     10   4364-9332
+  2495   mie 06/02     3725316    11     12   4175-8238
+  2496   jue 07/02     4537165    13     14   4268-9144
+  2497   vie 08/02     4114080    12     12   3290-9140
+  2498   sab 09/02     3509703    10     10   4278-8566
+  2499   lun 11/02     3513229    10     10   4396-8768
+  2500   mar 12/02     2699847     8      8   4357-8249
+  2501   mie 13/02     2441779     8      8   2849-8039
+  2502   jue 14/02     2582861     8      8   2363-9231
+  2503   vie 15/02     3550320    10     10   4308-9477
+  2504   sab 16/02     3546174    10     10   4401-9590
+  2505   lun 18/02     3924544    12     12   2817-9261
+  2506   mar 19/02     4609130    13     14   4283-9716
+  2507   jue 21/02     4692671    14     14   1967-10008
+  2508   vie 22/02     3552358    10      ?   3263-9821
+  2509   sab 23/02     2335387     6      6   4238-10248
+  2510   lun 25/02     3408364    10     10   3970-9130
+  2511   mar 26/02     3068929    10     10   2279-9314
+  2512   mie 27/02     3384563    10     10   4015-9642
+  2513   jue 28/02     4611280    13     14   4356-8965
+
+1.2 Confianza del OCR propio (media por palabra, tsv), por edicion.
+    Umbrales §3.5: PUB >= 88 y <= 5 % bajo 60; VER 70-88; OJOS < 70.
+    Reparto total: PUB 25 / VER 446 / OJOS 35 = 506. Media global 78,5.
+  Edic.  hojas  conf.media  PUB VER OJOS   hojas OJOS
+  2465    10      73.6       0   5   5   1,2,5,6,10
+  2466    12      79.9       1  10   1   2
+  2467    11      79.7       1   9   1   1
+  2468     8      78.4       0   7   1   7
+  2469    10      73.4       0   6   4   1,2,4,10
+  2470     7      79.4       0   6   1   1
+  2471     9      80.2       0   9   0   -
+  2472    13      81.0       1  11   1   2
+  2473    12      78.1       0  10   2   2,12
+  2474    10      80.6       1   9   0   -
+  2475    12      80.4       1  11   0   -
+  2476     9      80.2       0   8   1   1
+  2477    10      80.4       1   9   0   -
+  2478    18      79.9       0  17   1   2
+  2479     9      81.8       1   8   0   -
+  2480     7      79.8       0   6   1   1
+  2481     9      80.6       0   9   0   -
+  2482    10      78.2       1   8   1   10
+  2483    14      80.0       0  13   1   14
+  2484    10      80.3       1   9   0   -
+  2485     9      81.1       1   8   0   -
+  2486    11      80.4       1  10   0   -
+  2487    10      77.4       1   8   1   9
+  2488     6      81.7       0   6   0   -
+  2489    14      79.0       1  11   2   2,5
+  2490     8      81.1       0   8   0   -
+  2491    10      80.3       1   9   0   -
+  2492     9      81.0       1   8   0   -
+  2493    11      82.1       1  10   0   -
+  2494    10      82.2       1   9   0   -
+  2495    11      81.1       1  10   0   -
+  2496    13      81.9       1  12   0   -
+  2497    12      80.1       1  10   1   2
+  2498    10      80.1       0   9   1   2
+  2499    10      82.3       1   9   0   -
+  2500     8      82.1       0   7   1   2
+  2501     8      80.0       0   8   0   -
+  2502     8      82.2       0   8   0   -
+  2503    10      80.7       1   9   0   -
+  2504    10      80.8       0  10   0   -
+  2505    12      79.2       1   9   2   5,6
+  2506    13      78.7       1  10   2   2,7
+  2507    14      79.5       1  13   0   -
+  2508    10      81.8       0  10   0   -
+  2509     6      83.2       0   6   0   -
+  2510    10      79.2       0   9   1   2
+  2511    10      75.9       0   8   2   9,10
+  2512    10      80.9       0   9   1   2
+  2513    13      79.8       0  13   0   -
+
+    Lectura: con el modelo fast a ~110 ppi casi todo el corpus cae en
+    "OCR + verificar cifras con los ojos". Las 35 hojas OJOS son sobre todo
+    tapas (h1) y sumarios (h2), por la tipografia de fantasia y las lineas
+    de puntos. Ninguna cifra del §A/§B se tomo de un OCR: todas de imagen.
+
+--------------------------------------------------------------------------------
+§2 -- CRITERIO DE BUSQUEDA
+--------------------------------------------------------------------------------
+2.1 Terminos. Anillo 1: "Caldera" (cubre "La Caldera", "Comuna
+    Departamento Caldera", "Caldera, <fecha>") y "Calderilla". Anillo 2: los
+    32 terminos del §B. Anillo 3: Campo Santo, Capital, Rosario de Lerma,
+    Cerrillos (sin busqueda propia: se leyeron dentro de los resultados).
+    Identificadores secundarios, para no declarar ausencias por un solo
+    identificador (§5.3): nombres de los actores hallados (Francisco
+    Mercado, Teofilo Reyes, Liborio Gerardo Guerrero, Antonio Vivas,
+    Mariano Sivila, Vico Gimena) y los numeros de decreto y expediente.
+2.2 Pasadas y su aporte:
+    - Literal + normalizada (NFD, sin tildes, espacios y puntos
+      tolerados): hallo 41 de las 45 apariciones de la convocatoria en el
+      OCR previo y todas las menciones del §A ("La .Calderá" en 2469 h2
+      incluida).
+    - Laxa por clases [rnm] [l1I|i] [o0q] [s5] [ec] [ceg] [gc] [ao]:
+      recupero 2504 ("GALDERA") tras agregar G/C; genero los falsos
+      positivos "Calderon", "pagara" (por Pacara), "Comisaria" (por
+      Cornisa) y "Vistcaideromuncio".
+    - Difusa (ratio >= 0,78, solo sobre OCR previo): no aporto ninguna
+      mencion real; solo ruido ("mercaderias", "escalera", ver E.7).
+    - OCR propio: recupero las 3 apariciones cortadas por columna perdida
+      (2472, 2473, 2478) y completo nombres y articulos cortados en A.2,
+      A.4 y A.7. A la inversa, el OCR previo leyo mejor algunos renglones
+      que el propio degrado (p. ej. "Mojotoro" en una de las dos lecturas
+      de 2499 h6). Ninguna version sola alcanza: se declara la union.
+2.3 Pasada de control de co-ocurrencia: en las 45 ediciones con la
+    convocatoria se verifico que los vecinos de lista (SANTA VICTORIA,
+    CAMPO SANTO) estan presentes; con eso se declaran las 45 apariciones
+    aunque en 4 el OCR previo no leyera "CALDERA" completo.
+--------------------------------------------------------------------------------
+§A -- MENCIONES EXPLICITAS (anillo 1: "La Caldera", "Caldera",
+      "Calderilla")
+--------------------------------------------------------------------------------
+Todas las transcripciones de esta seccion se hicieron MIRANDO LA IMAGEN
+(recorte ampliado 2,2x a 3x), no desde el OCR. Cifras verificadas a ojo.
+Donde el OCR previo difiere, se anota.
+
+A.1 CONVOCATORIA A ELECCIONES NACIONALES Y PROVINCIALES
+    FUENTE: 2465 h3 (pag. 3) y repeticiones (ver E.6).
+    FICHA: Ministerio de Gobierno, Justicia e Instrucción Pública.
+      Decreto N° 9686 G. -- Salta, Diciembre 15 de 1945. -- Expediente
+      N° 2949|945. Firmantes: Cnel. ANGEL W. ESCALADA, Rodolfo M. López,
+      Mariano M. Lagraba. Es copia: A. Nicolás Villada, Oficial 7º de
+      Gobierno, Justicia e I. Pública. Marca de publicacion:
+      "e|19|12|45 - v|23|2|46".
+    TEXTO (fragmento pertinente, art. 4):
+      "Art. 4º -- Convócase al pueblo de los Departamentos a elegir sus
+      representantes ante las Honorables Cámaras Legislativas, el día 24
+      de Febrero de 1946, en la proporción que establecen los artículos 59
+      y 67 de la Constitución de la Provincia y 11 de la Ley de Elecciones
+      N° 122, en la siguiente forma: [...]
+      Departamentos de: RIVADAVIA, LA CANDELARIA, IRUYA, SANTA VICTORIA,
+      LA CALDERA, CAMPO SANTO, CHICOANA, CERRILLOS, LA VIÑA, GUACHIPAS,
+      CAFAYATE, MOLINOS, SAN CARLOS, CACHI, LA POMA y LOS ANDES: un (1)
+      diputado titular y un (1) diputado suplente, un (1) senador titular
+      y un (1) senador suplente, por cada uno de los departamentos
+      nombrados."
+    NOTA DE LECTURA: el art. 13 manda publicarlo "hasta el día de la
+      elección" y "ser leído por los jueces de paz" donde no hubiera otro
+      medio. El OCR previo de 2473 lee el numero como "0686 G": errata de
+      OCR (la imagen dice 9686; 43 lecturas del OCR previo dicen 9686).
+
+A.2 RENUNCIA DEL INTERVENTOR DE LA COMUNA
+    FUENTE: 2469 h4 (pag. 4, col. 3); sumario en 2469 h2.
+    FICHA: Decreto N° 9908 G. -- Salta, Enero 5 de 1946. -- Expediente
+      N° 5055|946. Firmantes: Cnel. ANGEL W. ESCALADA, Rodolfo M. López.
+      Es copia: A. N. Villada.
+    TEXTO:
+      "Vista la renuncia al cargo de Interventor de la Comuna de La
+      Caldera, presentada por el señor Francisco Mercado, la que se funda
+      en el deseo del dimitente de intervenir en la actual campaña lectoral
+      y teniendo en cuenta las disposiciones existentes sobre prescindencia
+      política de los funcionarios y empleados de la Administración,
+      El Interventor Federal en la Provincia de Salta, DECRETA:
+      Art. 1º -- Acéptase la renuncia presentada por el señor FRANCISCO
+      MERCADO, al cargo de Interventor de la Comuna de LA CALDERA, y
+      dásele las gracias por los servicios prestados.
+      Art. 2º -- Encárgase provisoriamente, de la Comuna de La Caldera,
+      hasta tanto se provea en definitiva, al señor Secretario de la misma,
+      don Teófilo Reyes.
+      Art. 3º -- Comuníquese, publíquese, insértese en el Registro Oficial
+      y archívese."
+    NOTA DE LECTURA: "campaña lectoral" [sic] en el original. El OCR previo
+      perdio media columna y hace decir al art. 2 "en definitiva, al señor
+      don Teófilo Reyes": falsa lectura; la imagen dice "provisoriamente
+      [...] hasta tanto se provea en definitiva". Vease A.3 (Mercado firma
+      los balances) y A.5 (Reyes, encargado del Registro Civil).
+
+A.3 BALANCE DE LA COMUNA, CUARTO TRIMESTRE 1945
+    FUENTE: 2473 h11-h12 (pags. 11-12); sumario 2473 h3: "N° 1452 -- De la
+      Municipalidad de La Caldera".
+    FICHA: aviso N° 1452 (seccion BALANCES). Encabezado: "N° 1452 --
+      COMUNA DEPARTAMENTO CALDERA 1945 / BALANCE DEL MOVIMIENTO DE LA RENTA
+      DURANTE EL CUARTO TRIMESTRE". Firma de cada mes: "F. Mercado"; el
+      ultimo, "Con Cargo / F. Mercado". Lugar y fechas: "Caldera, Noviembre
+      1º de 1945", "Caldera, Diciembre 1º de 1945", "Caldera, Enero 1º de
+      1946".
+    TEXTO (tabla leida con los ojos, completa; $ m/n):
+      OCTUBRE -- Entradas
+        Oct. 1  A Saldo mes anterior ........................     18.15
+        Oct. 31   Despacho Bebidas ................... 75.--
+        Oct. 31   Boliches ...........................  5.--      80.--
+                                                                  98.15
+      OCTUBRE -- Salidas
+        Oct. 31 Por Alquiler campo 1 ......................  5.--
+        Oct. 31   Consejo General de Educación cp. 1 y 2 .. 19.70
+        Oct. 31   Dirección Provincial de Sanidad cp. 1 y 2 19.70
+        Oct. 31   Eventuales cp. 1 y 2 .................... 15.--
+        Oct. 31   Herramientas comp. 1 ....................  1.70
+        Oct. 31   Acequias compuestas .....................  3.--
+        Oct. 31   Gastos Oficina cp. 1 y 2 ................  3.45   67.63
+        Oct. 31   Saldo a Noviembre .............................  30.52
+                                                                   98.15
+      NOVIEMBRE 1945 -- Entradas
+        Nov. 7  A Saldo a la fecha según entrega de la
+                Municipalidad, por la administración anterior  2.02
+        Nov. 30 A Despacho Bebidas ........................ 50.--
+        Nov. 30   Despacho Bebidas ........................ 30.--
+        Nov. 30   Degolladura .............................  6.--
+        Nov. 30   Mat. de Abasto .......................... 10.--   98.02
+      NOVIEMBRE -- Salidas
+        Nov. 30 Por Alquiler campo 1 ...................... 10.--
+        Nov. 30   Consejo Educación 1 .....................  8.--
+        Nov. 30   Dirección Sanidad .......................  8.--
+        Nov. 30   Eventuales cp. 1, 2, 3, 4 y 8 ........... 26.50
+        Nov. 30   Un telegrama 5 ..........................  5.82
+        Nov. 30   Gastos Oficina cp. 6 ....................  7.20
+        "  "      Mecha lámparas 7 ........................  5.95   71.47
+        Nov. 30   Saldo al mes Diciembre ........................  26.55
+                                                                   98.02
+      DICIEMBRE DE 1945 -- Entradas
+        Dic. 1  A Saldo mes anterior ...................... 26.55
+        Dic. 1    Bar ..................................... 25.--
+        Dic. 6    Cementerio ..............................  2.--
+        Dic. 6    Cementerio ..............................  2.--
+        Dic. 11   Despacho Bebidas ........................ 30.--
+        Dic. 24   Bailes públicos ......................... 40.--  125.55
+      DICIEMBRE -- Salidas
+        Dic. 15 Por Por alquiler cp. 14 ................... 10.--
+        Dic. 16   Sueldos C. Municipal .................... 30.--
+        Dic. 16   C. General Educación ....................  5.50
+        Dic. 16   Dirección Sanidad .......................  5.50
+        Dic. 16   Jornales ................................  4.50
+        Dic. 16   Jornales ................................ 10.50
+        Dic. 16   Eventuales ..............................  5.95
+        Dic. 16   Eventuales-Noviembre ....................  7.--
+        Dic. 16   Secretario cp. 16 ....................... 30.--
+        Dic. 16   Gastos Oficina ..........................  2.90  111.85
+        Dic. 16   Saldo para Enero ..............................  13.70
+                                                                  125.55
+    NOTA DE LECTURA: sumas controladas una por una (ver E.8): cierran todas
+      menos las salidas parciales de octubre (suman 67.55; impreso 67.63).
+      "Por Por alquiler" [sic]. "Mat. de Abasto": abreviatura no
+      desarrollada (no se completa). El renglón de la columna de la
+      derecha dice "Eventuales cp. 1, 2, 3, 4 y 8"; el OCR previo omitio
+      "y 8". Techo de resolucion: 952x1288 px; los decimales de 19.70,
+      1.70 y 3.45 se leyeron a 2,2x y se ven nitidos, pero 110 ppi no
+      permite descartar del todo un 0/8 o un 5/3.
+
+A.4 RENUNCIA DEL JUEZ DE PAZ SUPLENTE
+    FUENTE: 2483 h6 (pag. 6, pie de col. 2 y cabeza de col. 3; corte de
+      columna reconstruido); sumario 2483 h2.
+    FICHA: Decreto N° 10062 G. -- Salta, Enero 19 de 1946. -- Expediente
+      N° 5207|946. Firmantes: Cnel. ANGEL W. ESCALADA, Rodolfo M. López.
+      Es copia: A. N. Villada.
+    TEXTO:
+      "Vista la renuncia elevada, El Interventor Federal en la Provincia de
+      Salta, DECRETA: Art. 1º -- Acéptase la renuncia presentada por el
+      señor LIBORIO GERARDO GUERRERO, al cargo de Juez de Paz Suplente del
+      Distrito Municipal de La Caldera. Art. 2.o -- Comuníquese,
+      publíquese, insértese en el Registro Oficial y archívese."
+    NOTA DE LECTURA: el OCR previo corto el nombre ("LIBORIO GER") y el
+      cargo ("Juez de Paz S"): columna perdida.
+
+A.5 REGISTRO CIVIL DE CAMPAÑA: ENCARGADOS
+    FUENTE: 2495 h4 (pag. 4, cols. 2 y 3).
+    FICHA: Decreto N° 10266 G. -- Salta, Febrero 4 de 1946. -- Expediente
+      N° 5175|1946. Firmantes: Cnel. ANGEL W. ESCALADA, Rodolfo M. López.
+      Es copia: A. Nicolás Villada.
+    TEXTO (pertinente):
+      "Visto el decreto N° 9848 de fecha 29 de diciembre de 1945 por el que
+      se prorroga para el año 1946, la vigencia del Presupuesto General de
+      Gastos [...] y siendo necesario confirmar en dicho Presupuesto al
+      personal del Registro Civil de Campaña, que se encuentra comprendido
+      en forma global en el Anexo C- Inciso 8 Item 1 Partida 1, [...]
+      Art. 1º -- Confírmase con anterioridad al día 1º de enero del año en
+      curso, en los puestos, categorías designaciones que se indican a
+      continuacion, al siguiente personal: Anexo C / INCISO VIII --
+      REGISTRO CIVIL DE CAMPAÑA [...]
+      Tercera Categoría (Asignación $ 60) Encargados [...]
+        La Caldera -- Teófilo Reyes [...]
+      Sexta Categoría (Asignación $ 30) Encargados [...]
+        Vaqueros (La Caldera) -- Vacante"
+    NOTA DE LECTURA: la oficina de Vaqueros figura como vacante. Teófilo
+      Reyes aparece en dos cargos a la vez: encargado provisorio de la
+      Comuna (A.2) y encargado del Registro Civil (A.5). No se concilia.
+
+A.6 JUECES DE PAZ: DESIGNACION
+    FUENTE: 2508 h4 (pag. 4, cols. 1-2).
+    FICHA: Decreto N.o 10469 G. -- Salta, Febrero 19 de 1946. --
+      Expedientes Nros. 5622|46; 5640|46; 5643|46; 5624|46; 5641|46;
+      5642|46; 5612|46; 5621|46; 5651|46; 5443|46; 8828|45; 5627|46;
+      5652|46 y 5654|46. Firmantes: Cnel. ANGEL W. ESCALADA, Rodolfo M.
+      López. Es copia: A. N. Villada.
+    TEXTO (pertinente):
+      "Vistos estos expedientes en lo que corren las ternas
+      correspondientes para la provisión de los cargos de jueces de paz
+      que se encuentran vacantes en las localidades de El Galpón, Seclantás
+      (Molinos), Río Piedras, Cachi, Angastaco, Cafayate, La Caldera,
+      Coronel Moldes, Campo Quijano (R. de Lerma) y La Candelaria; y
+      atento a la facultad que le confiere el artículo 165 de la
+      Constitución; [...] DECRETA: Art. 1.o -- Desígnanse por un período
+      legal de funciones (Art. 165, 2º apartado de la Constitución de la
+      Provincia), jueces de paz de los Distritos que a continuacion se
+      indican, a los siguientes ciudadanos: [...]
+      LA CALDERA: Propietario: Don ANTONIO VIVAS. [...]"
+    NOTA DE LECTURA: para La Caldera se designa solo propietario; la
+      suplencia vacante desde A.4 no se cubre en el corpus.
+
+A.7 JUEZ DE PAZ PROPIETARIO: RENUNCIA Y REEMPLAZO
+    FUENTE: 2511 h4 (pag. 4, col. 3); sumario 2511 h2 ("10520 [...] 23
+      [...] -- Acepta renuncia del Juez de Paz Propietario de La Caldera y
+      nombra reemplazante").
+    FICHA: Decreto N° 10520-G. -- Salta, Febrero 23 de 1946. --
+      Expediente N.o 5712|1946. Firmantes: Cnel. ANGEL W. ESCALADA, Rodolfo
+      M. López. Es copia: A. Nicolás Villada.
+    TEXTO:
+      "Vista la renuncia elevada, atento sus fundamentos, El Interventor
+      Federal en la Provincia de Salta, DECRETA: Art. 1º -- Acéptase la
+      renuncia presentada por el señor Antonio Vivas, del cargo de Juez de
+      Paz Propietario de La Caldera. Art. 2º -- Nómbrase, por un período
+      legal de funciones (Art. 165, 2.o apartado de la Constitución de la
+      Provincia), Juez de Paz Propietario de LA CALDERA, al señor MARIANO
+      SIVILA. Art. 3º -- Comuníquese, publíquese, insértese en el Registro
+      Oficial y archívese."
+    NOTA DE LECTURA: Vivas renuncia a los 4 días de designado (A.6), la
+      vispera de la elección del 24/02. Los "fundamentos" no se transcriben
+      en el decreto. El OCR previo corto el nombre ("MA SIVILA").
+--------------------------------------------------------------------------------
+§B -- VECINDAD (anillo 2)
+--------------------------------------------------------------------------------
+Vocabulario buscado (§5.1, 32 terminos): Vaqueros, Yacones, Wierna,
+Mojotoro, Trancas, Angostura, Lesser, Castellanos, Gallinato, Campo Alegre,
+Cornisa, La Calderilla, Mesa Redonda, El Durazno, Guaranguay, Santa Rufina,
+Cuchimayo, San Alejo, Las Chunas, Las Bandurrias, Potrero de Murua, La
+Holleada, Chaile, Pacara, Teodolinda, Isasmendi, Quintin, Los Nogales,
+El Cajon, El Manzano, Canada Oeste, Lagunilla, Río Blanco.
+Con resultado real: Vaqueros (3) y Mojotoro (2). El resto: 0 o solo
+falsos positivos (E.7).
+
+B.1 ESCUELA "DR. BERNABE LOPEZ" DE VAQUEROS: SANCION A LA DIRECTORA
+    FUENTE: 2472 h4 (pag. 4, cols. 2-3). Transcripto mirando la imagen.
+    FICHA: Decreto N.o 9956 G. -- Salta, Enero 8 de 1946. -- Expedientes
+      Nros. 8856|945 y 5092|946. En Acuerdo de Ministros. Firmantes: Cnel.
+      ANGEL W. ESCALADA, Rodolfo M. López, Mariano Miguel Lagraba. Es
+      copia: A. N. Villada.
+    TEXTO (pertinente):
+      "Vistas las actuaciones producidas por el H. Consejo General de
+      Educación en expediente N.o 1025 Letra 'I' del año ppdo., las que
+      dieron origen a la Resolución dictada por el Senor Interventor de
+      dicha Repartición el 5 de diciembre del mismo año, por cuyo motivo
+      recurre la Directora de la Escuela 'Dr. Bernabé López' de Vaqueros,
+      señora Leonor C. de Vico Gimena; [...]
+      Art. 1.o -- Confírmase la Resolución N° 1620 de fecha 5 de diciembre
+      ppdo., dictada por el señor Interventor del H. Consejo General de
+      Educación, por la cual se suspende a la Directora de la Escuela 'Dr.
+      Bernabé López' de Vaqueros, doña LEONOR C. DE VICO GIMENA, por el
+      término de quince (15) días sin goce de sueldo.
+      Art. 2.o -- Devuélvase a dicha señora Directora su presentación de
+      fojas 7 a 11 del expediente N.o 8856|945, de fecha 15 de diciembre
+      del mismo año, por no guardar estilo y contener apreciaciones
+      absolutamente extemporáneas. [...]
+      Art. 4.o -- [...] trasládase al señor Contador del Consejo General de
+      Educación don NICOLAS VICO GIMENA, a igual cargo en la Dirección
+      Provincial de Vialidad [...]"
+    POR QUE SE INCLUYE: Vaqueros es localidad del departamento La Caldera
+      (asi la rotula el propio corpus en A.5: "Vaqueros (La Caldera)").
+
+B.2 CANALIZACION DEL RIO MOJOTORO (COMUNA DE CAMPO SANTO)
+    FUENTE: 2499 h6 (pag. 6, col. 1). Transcripto mirando la imagen.
+    FICHA: Decreto N° 10346-G. -- Salta, Febrero 8 de 1946. -- Expediente
+      N.o 7876|945.
+    TEXTO:
+      "Visto este expediente en el que la Comuna de Campo Santo eleva a
+      conocimiento y aprobación del Poder Ejecutivo, la Resolución N° 209
+      del 24 de setiembre de 1945, ampliando la partida para atender los
+      gastos de canalización del Río Mojotoro; y CONSIDERANDO: Que dichas
+      obras han sido terminadas antes de contar con la correspondiente
+      autorización, debido a la urgencia que habia en la realización de las
+      mismas para aprovechar las aguas del rio para riego; [...] Artículo
+      1. -- Apruébase la Resolución N.o
+      209 de la MUNICIPALIDAD DE CAMPO
+      SANTO de fecha 24 de setiembre de 1945, en la parte que dispone la
+      inversión de $ 3.500.--, en la canalización del Río 'Siancas' o
+      'Mojotoro', debiendo imputarse el gasto con cargo a la citada
+      Resolución."
+    POR QUE SE INCLUYE: término del vocabulario de vecindad de la rubrica
+      (§5.1). El
+      acto es de Campo Santo, no de La Caldera. Cifra $ 3.500.-- verificada
+      a ojo. El emisor es "Comuna" en el visto y "MUNICIPALIDAD" en el
+      art. 1 (E.9).
+
+--------------------------------------------------------------------------------
+§C -- LIMITROFES (anillo 3)
+--------------------------------------------------------------------------------
+C.1 Campo Santo: ver B.2 (Río Mojotoro). Una linea: canalización para
+    riego aprobada ex post, dec. 10346-G del 08/02/1946.
+C.2 Capital, Rosario de Lerma, Cerrillos: sin actos que toquen el limite
+    con La Caldera en el corpus. (La Sub-Comisaria de "El Manzano" que
+    aparece en 2508 h3 es de Rosario de Lerma: ver E.7.)
+
+--------------------------------------------------------------------------------
+§P -- PLANOS Y MATERIAL GRAFICO
+--------------------------------------------------------------------------------
+Sin planos. El unico material grafico del corpus es el escudo y las
+cabeceras tipograficas de tapa y de ministerio, repetidos en todas las
+ediciones. No hay cartelas que inventariar. Techo de resolucion del
+corpus: 952x1288 px (449 hojas), 952x1260 (39), 924x1316 (13), 924x1288
+(3), 980x1232 (2): entre ~105 y ~115 ppi sobre la pagina impresa.
+--------------------------------------------------------------------------------
+§D -- INDICE DE UBICACION
+--------------------------------------------------------------------------------
+  Termino / acto                          Archivo  Hoja(s)   Seccion
+  Dec. 9686 G (convocatoria, art. 4)      2465-    3 (2 en    A.1, E.6
+                                          2509     2509)
+  Dec. 9908 G (Interventor Comuna)        2469     2 sum., 4  A.2
+  Balance N. 1452 Comuna Caldera          2473     3 sum.,    A.3
+                                                   11, 12
+  Dec. 10062 G (Juez de Paz Suplente)     2483     2 sum., 6  A.4
+  Dec. 10266 G (Reg. Civil: La Caldera,   2495     4          A.5
+    Vaqueros)
+  Dec. 10469 G (Jueces de Paz)            2508     4          A.6
+  Dec. 10520-G (Juez de Paz Propietario)  2511     2 sum., 4  A.7
+  Dec. 9956 G (Escuela de Vaqueros)       2472     4          B.1
+  Dec. 10346-G (Rio Mojotoro)             2499     6          B.2
+  Mercado, Francisco / "F. Mercado"       2469 h4; 2473 h11-12
+  Reyes, Teofilo                          2469 h4; 2495 h4
+  Guerrero, Liborio Gerardo               2483 h6
+  Vivas, Antonio                          2508 h4; 2511 h4
+  Sivila, Mariano                         2511 h4
+  Vico Gimena, Leonor C. de / Nicolas     2472 h4
+--------------------------------------------------------------------------------
+§E -- OBSERVACIONES
+--------------------------------------------------------------------------------
+
+E.1 NATURALEZA DE LOS ARCHIVOS Y DUPLICACION
+    49 ZIP con extension .pdf = 49 ediciones = 49 documentos reales = 506
+    hojas unicas. Duplicacion nivel 1 (md5 de .jpeg): 0. Nivel 2 (dhash):
+    1 par propuesto a distancia 15 (2495 h1 / 2497 h1), mirado y
+    descartado (tapas distintas, misma plantilla). Nivel 3 (misma tabla
+    en actos distintos): el Balance 1452 se publica una sola vez; ninguna
+    otra tabla del corpus reproduce sus cifras.
+
+E.2 COBERTURA VERIFICADA
+    506/506 hojas por OCR previo + OCR propio; busqueda sobre la union.
+    Cotejo sumario/cuerpo sobre la union: de 1.643 numeros de acto, 82 no
+    aparecen en el cuerpo (eran 135 con el OCR previo solo). De esos 82:
+    - 23 son el propio Dec. 9686 cuando la convocatoria va en la hoja 2
+      (misma hoja del sumario, excluida del cuerpo por el metodo):
+      artefacto del control, no ausencia.
+    - Muestreo a ojo (2506 h4, 2511 h4): 10430 y 10523 estan impresos; el
+      OCR los leyo mal ("10129", "110437"...). Las discrepancias restantes
+      son, en lo muestreado, ruido de digitos, no columna perdida.
+    - Ninguna de las 59 residuales tiene, en el sumario, descripcion que
+      toque La Caldera o su vecindad. Siete no tienen descripcion legible
+      en ninguna de las dos versiones: 2475:9983, 2489:10187,
+      2492:10223, 2494:10263, 2506:10427, 2510:10496, 2513:10561. NO se
+      miraron en la imagen (ver E.10).
+
+    DOCUMENTOS CITADOS Y NO ACOMPANADOS (solo los de actos del §A/§B):
+     1. Expte. N. 5055|946: la renuncia de Francisco Mercado (A.2).
+     2. Las "disposiciones existentes sobre prescindencia politica de los
+        funcionarios y empleados" invocadas en A.2: no identificadas.
+     3. El acto que designo a Mercado Interventor de la Comuna, y la
+        provision "en definitiva" que el art. 2 de A.2 deja pendiente: no
+        aparecen entre el 05/01 y el 28/02/1946 (buscados por "Comuna de
+        La Caldera", "Interventor" + "Caldera", "Teofilo Reyes", "Mercado").
+     4. Los balances de la Comuna anteriores al 4. trimestre de 1945 (de
+        donde viene el "Saldo mes anterior 18.15") y la rendicion de la
+        "administracion anterior" que entrega 2.02 (A.3).
+     5. Expte. N. 5207|946: la renuncia de Liborio Gerardo Guerrero (A.4).
+     6. Los 14 expedientes de ternas citados en A.6; y la designacion del
+        juez de paz propietario anterior, cuya vacante cubre A.6.
+     7. Expte. N. 5712|1946: la renuncia de Antonio Vivas y "sus
+        fundamentos" (A.7).
+     8. Res. N. 1620 del Interventor del H. Consejo General de Educacion
+        (05/12/1945), expte. N. 1025 letra "I", la nota del 22/12/1945 y la
+        presentacion de fs. 7 a 11 del expte. N. 8856|945 (B.1).
+     9. Res. N. 209 (24/09/1945) de la Comuna de Campo Santo (B.2).
+    Citado y §I acompanado: Dec. N. 9848 H (29/12/1945), invocado en A.5,
+    publicado en 2466 h4.
+    Cada "no aparece" se declara dentro del rango leido completo (49
+    ediciones, 02/01-28/02/1946, salvo las 16 paginas finales ausentes) y
+    con los identificadores indicados.
+
+E.3 EDICIONES SIN MENCION
+    - Sin ninguna mencion de La Caldera (ni siquiera la convocatoria):
+      2510, 2512 y 2513.
+    - Con la convocatoria como UNICA mencion: 2465-2468, 2470, 2471, 2474-
+      2482, 2484-2494, 2496-2507, 2509 (y 2472 y 2499, que tienen solo
+      vecindad ademas de la convocatoria).
+    - Hojas no leidas porque no estan en el corpus: la pagina par final de
+      2467, 2470, 2471, 2472, 2476, 2479, 2480, 2481, 2485, 2486, 2492,
+      2493, 2495, 2496, 2506 y 2513.
+    - Lineas de sumario no verificadas: las siete de E.2.
+
+E.4 FIRMAS Y SELLOS
+    Los actos traen firmas impresas en tipografia (Cnel. Angel W. Escalada;
+    Rodolfo M. Lopez; Mariano Miguel Lagraba; Felipe Aguilar en 10346-G;
+    "Es copia: A. Nicolas Villada, Oficial 7."). No hay firmas manuscritas
+    ni sellos: el corpus es la edicion impresa. El Balance 1452 lleva
+    "F. Mercado" y "Con Cargo" en tipografia.
+
+E.5 CORTES DE PAGINA RECONSTRUIDOS
+    - A.3: el Balance 1452 pasa de la pag. 11 a la 12 en las salidas de
+      diciembre (desde "Eventuales-Noviembre").
+    - A.4: el Dec. 10062 G empieza al pie de la col. 2 y sigue en la
+      cabeza de la col. 3 de la pag. 6.
+    - A.6: el Dec. 10469 G empieza al pie de la col. 1 y sigue en la col. 2
+      de la pag. 4.
+
+E.6 REGIMEN DE REPETICION
+    El Dec. 9686 G se publica en 45 ediciones consecutivas (2465 a 2509,
+    02/01-23/02/1946), segun su marca "e|19|12|45 - v|23|2|46" (comenzo en
+    diciembre, fuera del corpus). Pag. 3 salvo 2509 (pag. 2). La ultima
+    publicacion es la vispera de la eleccion (24/02, domingo), como manda
+    su art. 13. Los demas actos del §A/§B se publican una sola vez.
+
+E.7 FALSOS POSITIVOS Y FALSOS NEGATIVOS
+    Falsos positivos (descartados, con su razon):
+    - "MOTORES Y CALDERAS" (2487 h9): rubro 15 del aviso N. 1485,
+      Municipalidad de la Ciudad de Oran. [Corrige lo dicho en el chat:
+      no es de la Capital.]
+    - "Calderon" (2498 h2 y h8): apellido (sucesion de Gumersindo
+      Fernandez o Gumersindo Fernandez Calderon).
+    - "Vistcaideromuncio" (2465 h5, OCR propio): mirado en la imagen, es
+      "Vista la renuncia presentada" del Dec. 9852 G (29/12/1945, expte.
+      8983|945).
+    - Pasada difusa: "mercaderias", "escalera(s)", "Sobrestantes y
+      Capataces de cuadrilla" (por Calderilla): ruido.
+    - Laxa: "pagara" (por Pacara, 50 hojas, tarifas de tapa);
+      "Comisaria" (por Cornisa, 2511 h4).
+    - Chaile (2478 h4): apellido de un oficial de policia de El Potrero,
+      Rosario de la Frontera.
+    - Castellanos (2469 h5, 2491 h6, 2495 h7, 2506 h7): apellidos.
+    - "EL MANZANO" (2508 h3): Sub-Comisaria del departamento Rosario de
+      Lerma.
+    - Rio Blanco (2512 h6): sifones en Payogasta, departamento Cachi.
+    Falsos negativos (recuperados):
+    - Convocatoria en 2472 h3, 2473 h3 y 2478 h3: columna perdida en el
+      OCR previo; recuperada por el OCR propio y por co-ocurrencia.
+    - Convocatoria en 2504 h3: "GALDERA" en el OCR previo; recuperada por
+      la laxa ampliada con [gc] y por el OCR propio.
+    - Nombres y articulos cortados en A.2, A.4 y A.7: completados sobre
+      la imagen.
+
+E.8 FIDELIDAD NUMERICA
+    Todas las cifras del §A y §B se leyeron en la imagen (ampliada 1,7x a
+    3x). NO provienen de texto nativo: el corpus no tiene texto nativo.
+    Estan sujetas al techo de ~110 ppi.
+    - Suma que no cierra: A.3, salidas de octubre. Partidas: 5.-- + 19.70
+      + 19.70 + 15.-- + 1.70 + 3.-- + 3.45 = 67.55; el total impreso dice
+      67.63 (diferencia 0.08). El resto del balance cierra: 98.15; 98.02;
+      71.47; 125.55; 111.85 (+13.70 = 125.55). No se corrige.
+    - Errores de OCR sobre numeros, corregidos a ojo: "0686" por 9686
+      (2473, OCR previo); "1482" por 1452 (2473 h11, OCR propio); "9909"
+      por 9908 en la cercania de A.2; "10129", "110437" y otros en 2506.
+    - Fecha contra numeracion (§8 regla 15), contrastada con los actos
+      vecinos del mismo corpus: 9908 (05/01) entre 9905-9909 del 05/01;
+      9956 (08/01) tras 9946 del 07/01; 10062 (19/01) con 10059 y 10065 del
+      19/01; 10266 (04/02) con 10265 del 04/02; 10469 (19/02) con 10468 y
+      10470-10472 del 19/02; 10520 (23/02) tras 10517-10519 del 22/02 y con
+      10523 del 23/02. Todas coherentes. 10346-G (08/02): vecinos no
+      cotejados. La numeracion de decretos es comun a los ministerios
+      (G, H) y corre: 9876 H del 31/12/1945 precede a 9904 G del 05/01.
+    - Ediciones: numeracion 2465-2513 continua; los 49 dias de la semana
+      impresos coinciden con el calendario de 1946.
+
+E.9 CONTRADICCIONES SIN CONCILIAR
+     1. A.3: octubre cierra con "Saldo a Noviembre 30.52", pero noviembre
+        abre el dia 7 con "Saldo a la fecha segun entrega de la
+        Municipalidad, por la administracion anterior 2.02". Ambos meses
+        los firma "F. Mercado".
+     2. Denominacion del ente: "Comuna de La Caldera" (A.2), "Comuna
+        Departamento Caldera" (A.3), "Municipalidad de La Caldera"
+        (sumario de A.3), "Distrito Municipal de La Caldera" (A.4).
+     3. Teofilo Reyes aparece como Secretario y encargado provisorio de
+        la Comuna desde el 05/01/1946 (A.2) y, a la vez, confirmado con
+        anterioridad al 01/01/1946 como encargado del Registro Civil de La
+        Caldera (A.5).
+     4. A.3: la suma de las salidas de octubre (67.55) no coincide con el
+        total impreso (67.63).
+     5. B.2: el mismo emisor es "la Comuna de Campo Santo" en el visto y
+        "la MUNICIPALIDAD DE CAMPO SANTO" en el art. 1.
+
+E.10 LIMITE TEMPORAL Y MATERIAL
+    - Ventana: 02/01 a 28/02/1946 (49 ediciones). La convocatoria empezo el
+      19/12/1945 y la eleccion (24/02) y sus resultados quedan fuera o en
+      el borde del corpus: no hay escrutinio ni proclamacion.
+    - Faltan 16 paginas pares finales (§0.7).
+    - OCR propio con el modelo fast (no el completo): su perdida de
+      exactitud no esta medida. Media global 78,5.
+    - Siete lineas de sumario sin descripcion legible no se miraron en la
+      imagen (E.2). Tampoco se miraron con los ojos las 446 hojas VER que
+      no tuvieron resultados: el barrido de ausencias descansa en la union
+      de dos OCR, no en lectura visual completa.
+    - No hay planos.
+
+--------------------------------------------------------------------------------
+§F -- CORRECCION A LA RUBRICA
+--------------------------------------------------------------------------------
+F.1 Cuando falla el control de columna perdida (§2.3.3) y se re-OCRiza,
+    el OCR propio NO reemplaza al previo: cada uno pierde cosas distintas.
+    Buscar sobre la UNION de las dos versiones, y decirlo.
+F.2 El cotejo sumario/cuerpo por numeros tiene un artefacto: los actos
+    impresos en la misma hoja del sumario (aqui, la convocatoria en h2)
+    salen como ausentes. Excluir la hoja del sumario solo de la lista, no
+    del cuerpo. Y muestrear a ojo antes de atribuir las discrepancias a
+    columna perdida: aqui eran, en lo muestreado, ruido de digitos.
+F.3 Procesos largos: `nohup ... &` muere al terminar la llamada; `setsid
+    nohup ... < /dev/null &` sobrevive. Ritmo medido: ~7 hojas/min con
+    modelo fast, --psm 3 y salida txt+tsv en un nucleo (~8,5 s/hoja,
+    mas que los 5 s de v4). No leer un tsv mientras se escribe: 2479 h1
+    dio 0 palabras por eso y hubo que rehacerlo.
+F.4 Pasada laxa: agregar la clase [gc] ("GALDERA"). Las clases [ao] y [ce]
+    son las que mas falsos positivos generan ("pagara" por Pacara).
+F.5 Hoja faltante: comparar el "EDICION DE N PAGINAS" de la tapa con el
+    numero de hojas, y leer el "PAG." de la ultima hoja presente. Aqui,
+    16 de 49 ediciones pierden la pagina par final.
+--------------------------------------------------------------------------------
+RECUENTO
+--------------------------------------------------------------------------------
+  Archivos procesados ...................................... 49
+  Documentos reales (ediciones) ............................ 49
+  Hojas (unicas) ........................................... 506
+  Paginas declaradas y ausentes del corpus ................. 16
+  Hojas con OCR previo validado .............................. 506
+  Hojas OCRizadas por OCR propio ............................. 506
+    PUB 25 / VER 446 / OJOS 35; media 78,5
+  Hojas leidas con los ojos (imagen) ......................... 18
+    (2465 h3, h5; 2469 h4; 2472 h4; 2473 h11, h12; 2483 h6; 2495 h1,
+    h4; 2497 h1; 2499 h6; 2506 h4; 2508 h1, h4; 2511 h4; y encabezados
+    de 2470 h7, 2480 h7, 2495 h11)
+  Hojas poco cargadas miradas en montaje ..................... 9
+  Tablas leidas con los ojos ................................. 1
+    (Balance N. 1452, 2473 h11-h12)
+  Planos inventariados ....................................... 0
+  Menciones anillo 1 (actos distintos) ....................... 7
+    (una de ellas repetida en 45 ediciones)
+  Menciones anillo 2 ......................................... 2
+  Falsos positivos descartados ............................... 10 grupos
+  Falsos negativos recuperados ............................... 4 + 3
+  Contradicciones sin conciliar .............................. 5
+  Documentos citados y no acompanados ........................ 9
+================================================================================
+Fin del informe.

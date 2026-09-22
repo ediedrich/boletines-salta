@@ -1,0 +1,835 @@
+================================================================================
+BARRIDO LEE v10 — LA CALDERA Y VECINDAD
+Boletín Oficial de la Provincia de Salta, N° 2647 a 2674
+sábado 31 de agosto a viernes 4 de octubre de 1946
+Fecha del barrido: 19/09/2026 (repartido en cinco turnos)
+================================================================================
+
+Corpus: 28 ediciones, 455 hojas presentes, 468 páginas declaradas en las tapas.
+Término: La Caldera (anillo 1: «La Caldera», «La Calderilla», «Caldera» y
+variantes), su vecindad (anillo 2), limítrofes (anillo 3) y anillo de actores.
+Resultado en una línea: una entrada en §A (Ley N° 745, que nombra el
+departamento «Caldera» en el Grupo a) del sorteo de renovación de las Cámaras);
+dos en §B (Decs. N° 1392 G y 1668 G, por el actor arrastrado Santos Lázaro
+Barboza). Ningún acto del corpus nombra «La Caldera», Vaqueros ni otro lugar del
+anillo 2.
+
+
+--------------------------------------------------------------------------------
+§0 · ADVERTENCIA PRELIMINAR SOBRE EL CORPUS
+--------------------------------------------------------------------------------
+
+0.1 Qué son los archivos. Los 28 archivos «.pdf» del proyecto (2647.pdf a
+2674.pdf) son ZIP sin comprimir, no PDF (verificado con «file» al empezar). Cada
+uno trae, por hoja, N.jpeg + N.txt y un manifest.json. El nombre del archivo
+coincide con el número impreso en la tapa en las 28 ediciones (verificado sobre
+la franja de tapa de cada una). El §9 (pdfimages) y el §2.4 quedan sin objeto.
+
+0.2 Informes LEE anteriores. Estaban en el proyecto los informes de los barridos
+N° 2465–2513, 2514–2552, 2553–2583 y 2614–2646; este último es el inmediatamente
+anterior. No se barren: se usaron como referencia de actores y números de acto
+(§0 y §5.1 de la rúbrica). Falta el informe 2584–2613; sus actores y números se
+tomaron de lo que transcribe el informe 2614–2646.
+
+0.3 Diagnóstico. No estaba lee_triage.py en la sesión: se usó el diagnóstico
+manual del §2.1. Entorno medido al empezar: tesseract 5.3.4 sin modelo spa (se
+bajó el spa de tessdata_fast, 2.294.433 B, y se copió al tessdata del sistema y
+a la carpeta de trabajo), un núcleo, sin jq.
+
+0.4 Capa de texto. Las 455 hojas son has_visual_content = true con N.txt no
+vacío (970 a 10.428 B, mediana 7.435): OCR previo, sin confianza por palabra.
+Dimensiones: 952×1288 (415 hojas), 952×1260 (20), 924×1316 (17), 980×1232 (2),
+924×1288 (1); techo de resolución ~110 ppi. Los renglones del OCR previo
+terminan en CR+LF.
+
+0.5 Marca de corte U+0002 del OCR previo (§2.3). 11.147 apariciones: 11.111
+seguidas de letra (dentro de la palabra), 28 de otro signo, 8 de blanco, ninguna
+de salto de renglón. La unión de cortes quita la marca con el blanco que la
+siga, haya o no salto.
+
+0.6 Controles del §2.3 sobre el OCR previo.
+- Densidad: ninguna hoja por debajo de 500 B (mínimo 970 B).
+- Columna perdida: FALLA, confirmada sobre la imagen ANTES de lanzar el OCR
+  propio. En 2648 h7, aviso N° 2019 (posesión treintañal de Petrona Escalante de
+  Escalante), el OCR previo da «de siete metros y medio de / ta y cinco metros
+  de fon / siguientes límites: Sud, / Estero; Oeste, propiedad»; la imagen dice
+  «de siete metros y medio de frente por cuaren- / ta y cinco metros de fondo,
+  dentro de los / siguientes límites: Sud, calle Santiago del / Estero; Oeste,
+  propiedad del señor Alberto». El renglón se mostró entero con repr() y se miró
+  en la imagen al 75 %.
+- Ruido: no se usó como criterio (los sumarios con puntos guía dan ruido alto
+  con OCR sano); el control que decidió fue el de columna perdida.
+- Por el fallo se hizo OCR propio de las 455 hojas (§3.1: consecuencia del
+  control, no «por las dudas»). Otros renglones cortados del OCR previo
+  encontrados después: renglones truncados en los Decs. 1399 G (2651 h8) y 1458
+  G (2655 h4), completos en la imagen (mirada al 62 %). Los Decs. 1440 G y 1583
+  G también salen truncados en el previo; no se miraron en la imagen y no se
+  atribuye la falta a columna perdida.
+
+0.7 OCR propio. tesseract 5.3.4, modelo spa de tessdata_fast, --psm 3, txt+tsv
+en una corrida, escritura atómica .tmp+mv, lanzado con setsid nohup. Al empezar
+el segundo turno el proceso seguía vivo (el .tmp presente era la hoja en curso y
+no se borró); al empezar el tercero estaba muerto con 247 de 455 hojas, se borró
+el par .tmp de 2663/10 y se relanzó; terminó en el tercer turno. El barrido se
+repartió en cinco turnos: OCR, tapas, calendario, autoridad y balance en los
+tres primeros; búsquedas, cotejos y hojas «a ojos» en el cuarto; sumarios,
+cruces, deduplicación y redacción en el quinto. Toda búsqueda se corrió sobre
+las DOS versiones y se informa la unión (prev, prop, prev+prop).
+
+0.8 Cotejo sumario/cuerpo. Números del sumario tomados del OCR previo (renglones
+con ocho o más puntos de las hojas 1 a 4): 1.250. Cuerpo: la unión de las dos
+versiones, sin espacios y sin renglones de sumario. Discrepancias: 11.
+- Artefacto: 4 («20359», el renglón de sumario «N° 2035 — ... Exp. 1506—S» leído
+  como un número, en 2649, 2651, 2653 y 2654; el edicto de minas N° 2035 está en
+  el cuerpo).
+- Ruido de dígitos confirmado en la imagen: 2 (N° 1968 en 2656 h15, que el
+  previo lee «1868» y el propio «1068»; N° 2036 en 2648 h9, disolución de
+  «Empresa Constructora Kosiner y Vidizzoni»).
+- Ubicadas por el nombre de la línea de sumario, con el número mal leído: 5 (N°
+  1939 Josefa Rivas, 2653 h10; N° 2006 Elisa Tamayo de López, 2664 h9 y 2668
+  h11; N° 2080 Margarita Oliva de Matorras, 2664 h8; N° 2106 Antonio Yorio c/
+  Jorge R. Solá, 2664 h13).
+- Residuales: ninguna.
+
+0.9 Duplicación. Nivel 1: ningún .jpeg repetido por md5. Nivel 2: dhash de 256
+bits sobre las hojas con tinta ≥ 5 %: 37 pares a distancia ≤ 16, los 37 entre
+tapas; se descartaron de una vez con el montaje de franjas de tapa (número y
+fecha distintos). Ningún par fuera de las tapas. Los avisos repetidos se
+detectaron por texto (E.6).
+
+0.10 Paginación y calendario (§2.5bis).
+- 13 ediciones tienen una hoja menos que la declarada: 2647, 2650, 2651, 2655,
+  2657, 2658, 2659, 2663, 2665, 2666, 2667, 2668 y 2672. En las 13 la última
+  hoja presente es la página impar N−1 (leído el «PAG.» del encabezado en la
+  imagen) y trae el colofón. Falta la página par final. Que estuviera en blanco
+  es inferencia no verificable.
+- El colofón no aparece en el texto de la última hoja de 2666 (h23) ni de 2673
+  (h18) y sí en la imagen (mirado): «Tall. Gráf. Cárcel Penitenciaria — Salta» y
+  «Talleres Gráficos / CARCEL PENITENCIARIA / SALTA / 1946».
+- Ninguna edición con hojas de más; no hay anexos con paginación propia.
+- Día de la semana impreso en las 28 tapas cotejado con el calendario: coincide
+  en todas.
+- Días hábiles sin edición y sin salto de numeración: viernes 13 y sábado 14 de
+  setiembre de 1946 (entre la 2657 del jueves 12 y la 2658 del lunes 16). Se
+  buscó «feriado» en las dos versiones: sólo aparece en la fórmula de los
+  edictos; ningún acto declara feriados esos días. Hay actos sobre las fiestas
+  del Señor y la Virgen del Milagro (2650 h6, servicio de vigilancia; 2656 h5,
+  festividades «del 15 de setiembre»; 2658 h5; 2672 h5); que expliquen el hueco
+  es inferencia.
+- Las 28 tapas dicen «AÑO XXXVIII».
+
+0.11 Hojas en blanco y poco cargadas. Ninguna en blanco (tinta < 0,5 %). Cuatro
+por debajo del 5 % de tinta (sobre la imagen reducida a la mitad): 2672 h23
+(2,99 %, cierre de la nómina de deudores N° 2143), 2663 h17 (3,33 %, cierre del
+Balance N° 2110), 2662 h18 (3,75 %, cierre de un fallo) y 2661 h14 (4,57 %,
+cierre de Jurisprudencia). Las cuatro con colofón; miradas.
+
+0.12 Autoridad, en la tapa y por los firmantes.
+- Las 28 tapas nombran en el recuadro «PODER EJECUTIVO» al «GOBERNADOR DE LA
+  PROVINCIA Doctor D. LUCIO ALFREDO CORNEJO» (montaje de los 28 recuadros,
+  mirado).
+- Conteo por edición, sin la tapa, de las fórmulas «El Gobernador de la
+  Provincia» y «en Ejercicio del Poder Ejecutivo» en las dos versiones: la
+  segunda domina en 2647 a 2660 (8 a 20 apariciones por edición con decretos) y
+  la primera desde la 2661.
+- El Vicegobernador Roberto San Millán firma «en Ejercicio del Poder Ejecutivo»
+  los decretos publicados en 2647 a 2661, del 1322 G (28/8) al 1556 G (14/9). El
+  Dec. N° 1556 G (Salta, Setiembre 14 de 1946, 2661 h4, mirado al 200 %; el
+  número al 75 %), firmado por San Millán y José T. Solá Torino, dice: «Art. 1.o
+  — Reintégrase en la posesión del man-do gubernativo de la Provincia a S. E. el
+  señor Gobernador, Dr. LUCIO A. CORNEJO.» Desde el Dec. 1557 G (18/9, misma
+  hoja) firma «El Gobernador de la Provincia» / Lucio A. Cornejo. La tapa no
+  muestra el período del Vicegobernador.
+- San Millán aparece en otros papeles después del 14/9 (por ejemplo, «Vicente
+  San Millán» en la nómina de deudores N° 2143); se contó la fórmula, no sólo el
+  nombre.
+
+0.13 Numeración (§8, regla 15), medida en este corpus. Los decretos de Gobierno
+(G) y de Hacienda (H) llevan UNA SOLA SERIE COMÚN, corrida con la fecha, del
+1322 (28/8) al 1832 (2/10) (lista de decretos de las dos versiones). Pares
+contiguos de ministerios distintos mirados en la imagen: 1426 G, 1427 G, 1428 G
+y 1429 H, todos del 5/9 (2652 h6); 1413 H a 1417 H del 4/9 (2651 h11) seguidos
+de 1418 G del 4/9 (2652 h4); 1533 H y 1534 H con 1542 G, 1543 G y 1546 G, todos
+del 12/9 (2659 h5). El Vicegobernador en ejercicio no abre serie nueva (1556 G
+del 14/9 seguido de 1557 G del 18/9). Coincide con lo medido en julio–agosto
+(informe 2614–2646, §0.13).
+
+0.14 Encabezados de página. No se hizo un control sistemático de los encabezados
+de todas las hojas; en las que se miraron (más de 100) la fecha del encabezado
+coincide con la de la tapa.
+
+0.15 Reglas sin objeto. §9 y §P (no hay planos); §2.4 (no hay PDF reales); §2bis
+(no es modo masivo).
+
+
+--------------------------------------------------------------------------------
+§1 · CORPUS REVISADO
+--------------------------------------------------------------------------------
+
+Archivos 2647.pdf a 2674.pdf: ZIP con N.jpeg + N.txt (OCR previo) por hoja; una
+edición del Boletín por archivo, sin anexos. 455 hojas, 468 páginas declaradas,
+13 páginas pares finales ausentes (§0.10). Método de lectura: OCR previo
+validado y fallido (columna perdida), OCR propio encima sobre las 455 hojas,
+búsqueda sobre la unión, y lectura con los ojos de las tablas, las hojas «a
+ojos», los sumarios «a ojos», los actos del §A y el §B y sus vecinos.
+
+OCR propio: tesseract 5.3.4, spa de tessdata_fast, --psm 3, txt+tsv. Umbrales
+del §3.5: publicable (media ≥ 88 y ≤ 5 % de palabras con conf < 60), a verificar
+(70–88 y 5–30 %), a ojos (< 70 o > 30 %). Confianza media del corpus: 77,2.
+Ninguna hoja publicable: el OCR propio sirve para encontrar, no para citar.
+
+Edic.  Fecha       Decl.  Pres.  Media  Pub.  Verif.  Ojos
+-----  ----------  -----  -----  -----  ----  ------  ----
+2647   31/08/1946     16     15   79.2     0      14     1
+2648   02/09/1946     12     12   82.7     0      12     0
+2649   03/09/1946     12     12   82.2     0      12     0
+2650   04/09/1946     18     17   81.7     0      17     0
+2651   05/09/1946     18     17   78.8     0      16     1
+2652   06/09/1946     16     16   80.5     0      16     0
+2653   07/09/1946     14     14   79.0     0      13     1
+2654   09/09/1946     10     10   80.0     0      10     0
+2655   10/09/1946     16     15   79.7     0      14     1
+2656   11/09/1946     18     18   78.6     0      16     2
+2657   12/09/1946     16     15   78.4     0      14     1
+2658   16/09/1946     14     13   79.2     0      13     0
+2659   17/09/1946     18     17   79.2     0      16     1
+2660   18/09/1946     14     14   76.7     0      14     0
+2661   19/09/1946     14     14   76.4     0      12     2
+2662   20/09/1946     18     18   76.5     0      16     2
+2663   21/09/1946     18     17   75.6     0      16     1
+2664   23/09/1946     14     14   76.9     0      14     0
+2665   24/09/1946     20     19   76.1     0      16     3
+2666   25/09/1946     24     23   77.1     0      21     2
+2667   26/09/1946     14     13   76.2     0      12     1
+2668   27/09/1946     18     17   77.3     0      16     1
+2669   28/09/1946     18     18   76.3     0      17     1
+2670   30/09/1946     12     12   76.7     0      10     2
+2671   01/10/1946     22     22   71.9     0      14     8
+2672   02/10/1946     24     23   73.2     0      16     7
+2673   03/10/1946     18     18   72.3     0      11     7
+2674   04/10/1946     22     22   72.9     0      16     6
+-----  ----------  -----  -----  -----  ----  ------  ----
+Total                468    455   77.2     0     404    51
+
+Hojas «a ojos» (51), todas miradas enteras:
+- Sumarios (16): h2 de 2647, 2651, 2653, 2655, 2656, 2657, 2659, 2661, 2662,
+  2665, 2666, 2668, 2671, 2672 y 2674; y 2656 h3. Miradas al 62 % en montajes de
+  a dos, con cruce por acto (E.2).
+- Cuerpo (35): 2661 h14; 2662 h9; 2663 h9; 2665 h9, h12; 2666 h20; 2667 h7; 2669
+  h8; 2670 h6, h12; 2671 h4, h5, h8, h11, h14, h18, h22; 2672 h4, h6, h12, h18,
+  h21, h22; 2673 h4, h5, h9, h14, h15, h16, h18; 2674 h12, h14, h18, h19, h20.
+  Miradas al 62 % en montajes de a dos; las tablas y listas de localidades,
+  recortadas al 210–250 %. Son decretos con impresión empastada, edictos,
+  Jurisprudencia y la nómina de deudores N° 2143 (2672 h20–h23, repetida en 2673
+  h14–h16 y 2674 h18–h20).
+
+--------------------------------------------------------------------------------
+§2 · CRITERIO DE BÚSQUEDA
+--------------------------------------------------------------------------------
+
+2.1 Anillo 1. «La Caldera», «La Calderilla», «Caldera» y variantes. Las cuatro
+pasadas del §5.2 sobre las dos versiones, después de unir los cortes (U+0002 con
+el blanco siguiente; guion + salto) y normalizar (NFD sin diacríticos,
+minúsculas).
+- Literal/normalizada («cald»): 2652 h4, Ley N° 745 (prev+prop; el propio lee
+  «candelasia» por Candelaria, el previo «ley n’ 746» por 745). El resto son
+  falsos positivos (E.7): «caldas» en 26 hojas (prev+prop), «localde la» y
+  «recalda» (prop).
+- Laxa ([gc][ao][l1i|][dcl][ec][rn][ao], con espacio sólo donde el término lo
+  tiene): sólo la Ley N° 745 y un artefacto, «cal deno» por «fiscal denominado»
+  (2655 h8, prev+prop).
+- Difusa (ratio ≥ 0,78, todas las palabras de la hoja filtradas por largo,
+  excluida sólo la forma exacta): devolvió «caldera» frente a «calderilla» (2652
+  h4) y formas vecinas: «valedera», «valodera», «caleras», «alderate»,
+  «aldereta», «clera». Ninguna mención nueva. La pasada funciona.
+
+2.2 Anillo 2 (vocabulario por omisión del §5.1: Vaqueros, Yacones, Wierna,
+Mojotoro, Siancas, Trancas, Angostura, Lesser, Castellanos, Gallinato, Campo
+Alegre, Cornisa, La Calderilla, Mesa Redonda, El Durazno, Guaranguay, Santa
+Rufina, Cuchimayo, San Alejo, Las Chuñas, Las Bandurrias, Potrero de Murúa, La
+Holleada, Chaile, Pacará, Teodolinda, Isasmendi, Quintín, Los Nogales, El Cajón,
+El Manzano, Cañada Oeste, Lagunilla, Río Blanco), sobre las dos versiones.
+Ningún resultado es vecindad. Sólo dieron resultados Murúa, Isasmendi, El
+Manzano y Río Blanco, todos falsos positivos (E.7); el resto del vocabulario no
+aparece en ninguna versión.
+
+2.3 Anillo de actores.
+- Arrastrados de los barridos anteriores: Nicolás Ramón Oliva, Ángel Santos
+  Núñez, Norberto Luis Zerega, Arturo Alemán, Manuel Patrón, Rosendo G. J.
+  Saravia, Néstor Magno, Teófilo Reyes, Mariano Sivila, Francisco Mercado,
+  Antonio Vivas, José Luis Alvarez, Darío Arias, Santos Lázaro Barboza, Enrique
+  García de Las Heras, Vicente Paúl Prieto, Francisco Mario López, Abraham
+  Daher; y, del informe 2614–2646, Julia R. de Regis, Gerardo Guerrero, Tomás
+  Medrano, Liborio Castillo, Nicolás Mejías, Santos Sarapura.
+- Surgidos en este corpus: ninguno (la Ley N° 745 no nombra personas vinculadas
+  al término; sus firmantes son las autoridades de la Legislatura y del
+  Ejecutivo).
+- Búsqueda laxa (nombre y apellido con hasta cuatro caracteres entre medio) y
+  por apellido suelto (Alemán, Patrón, Guerrero, Castillo, Regis), filtrando
+  homónimos con los ojos o por el contexto.
+- Fórmulas de reemplazo buscadas: «plaza que ocupaba», «en reemplazo de»,
+  «vacante producida», «vacante dejada», «y nó en lugar de», «vacante por
+  traslado». Seis resultados, ninguno vinculado a La Caldera; el del Dec. 1668 G
+  nombra a Barboza (§B.2).
+
+2.4 Números de acto arrastrados, buscados con y sin punto de miles en las dos
+versiones: 9908, 10062, 10220, 10266, 10469, 10520, 10642, 10775, 10810, 10910,
+11043, 11102, 11198, 11226, 11322, 11449, 318, 320, 322, 324, 325, 455, 539,
+756, 809, 827, 915, 956, 979, 1452, 1797 y 2010. Ninguno aparece como el acto
+arrastrado; los que aparecen son otros actos o cifras (E.7).
+
+2.5 Identificadores de las ausencias. Para afirmar que el término no aparece en
+una hoja o un acto se usaron: la unión de las dos versiones con las cuatro
+pasadas; los nombres de los actores; los números de acto arrastrados; el cruce
+por acto de las líneas de sumario y la extracción de destinos (E.2); las 51
+hojas «a ojos» miradas enteras; y la lectura completa de las listas de
+localidades (licitación de Vialidad N° 2070, Ley N° 745).
+
+
+--------------------------------------------------------------------------------
+§A · MENCIONES EXPLÍCITAS (anillo 1)
+--------------------------------------------------------------------------------
+
+Una entrada. Transcripción mirando la imagen (ZIP, ~110 ppi, vista al 75 % y
+recortes al 200 %), con la ortografía del original. Los guiones de fin de
+renglón se conservan.
+
+A.1 ····························································
+
+FUENTE: 2652 h4 (pág. 4, viernes 6/9/1946), columna 1 desde la mitad de la hoja
+y columna 2 arriba; versión: prev+prop (el término, «caldera»). Línea de
+sumario: 2652 h2 (OCR previo, no mirada): «N° 745 — Promulgada el 4 de setiembre
+en curso. Establece fecha de comienzo del mandato de los miembros del actu[al
+Poder Legislativo]» (el final se toma del OCR, cortado).
+FICHA: Ley N° 745. Sancionada por la Legislatura el 29 de agosto de 1946 («a los
+veintinueve días del mes de agosto»). Promulgada: Ministerio de Gobierno,
+Justicia e Instrucción Pública, Salta, Setiembre 4 de 1946. Firmantes: Carlos
+Outes (Presidente del H. Senado), Tomás Ryan (Presidente de la H. C. de
+Diputados), Alberto A. Díaz (Secretario del H. Senado), Meyer Abramovich
+(Secretario de la H. C. de Diputados); promulgación: Roberto San Millán, José T.
+Solá Torino; Es copia: A. N. Villada.
+TEXTO ÍNTEGRO:
+    LEYES
+    LEY Nº 745
+    Por cuanto:
+    El Senado y la Cámara de Diputados de la Provincia de Salta, Sancionan con
+    fuerza de
+    L E Y :
+    Art. 1º — Establécese que el manda-to de los miembros del actual Poder
+    Le-gislativo se inició el 26 de abril de 1946.
+    Art. 2º — A los fines de la renova-ción de ambas Cámaras prevista por los
+    artículos 60 y 70 de la Constitución de la Provincia se practicará un
+    sorteo, cons-tituyéndose dos grupos de departamentos, a saber:
+    GRUPO a)'Capital, Caldera, Candela-ria, Cafayate, Chicoana, Cachi, Molinos,
+    La Poma, San Carlos, Campo Santo y Los Andes.
+    GRUPO b) Rosario de Lerma, Rosa-rio de la Frontera, Metán, Anta, Orán,
+    Iruya, Santa Victoria, La Viña, Cerrillos y Rivadavia.
+    Art. 3º — El sorteo previsto en el artículo anterior será practicado en acto
+    público, en el Salón de la Legislatura, dentro del primer período de
+    sesiones ordinarias, por una comisión integrada por dos Senadores y dos
+    Diputados nom-brados por simple mayoría por las Cá-maras respectivas. Al
+    efecto, se fijará fecha y hora que se publicará durante tres días en dos
+    diarios de la Capital y se invitará con la debida anticipación a los
+    miembros de la Legislatura.
+    Art. 4º — Reunida la Comisión de Sorteo, uno de los Senadores elegirá dos
+    bolillas que serán marcadas con las letras A y B correspondientes a los
+    gru-pos departamentales establecidos en el artículo 2º, colocándolas en un
+    bolillero. Un Diputado elegirá otras dos bolillas, las que después de
+    marcarse con los nú-meros dos y cuatro, que significan el tér-mino del
+    mandato, serán colocadas en otro bolillero.
+    Luego se extrae una bolilla de cada bolillero, estableciéndose así el
+    término del mandato de los legisladores corres-pondientes a cada grupo
+    departamental.
+    Art. 5º — Practicado el sorteo se la-brará un acta, por la Comisión,
+    comuni-cándose el resultado, a sus efectos, a cada una de las Cámaras, con
+    la nómina de los legisladores y duración de sus respectivos mandatos.
+    Artículo 6º — Comuníquese, etc.
+    Dada en la Sala de Sesiones de la Ho-norable Legislatura de la Provincia de
+    Salta, a los veintinueve días del mes de agosto del año mil novecientos
+    cuarenta y seis.
+    CARLOS OUTES
+    Presidente del H. Senado
+    TOMAS RYAN
+    Presidente de la H. C. de Diputados
+    ALBERTO A. DIAZ
+    Secretario del H. Senado
+    MEYER ABRAMOVICH
+    Secretario de la H. C. de Diputados
+    Por tanto:
+    Ministerio de Gobierno, Justicia e Instrucción Pública
+    Salta, Setiembre 4 de 1946.
+    Téngase por Ley de la Provincia, cúm plase, comuníquese, publíquese,
+    insérte-se en el Registro de Leyes y archívese.
+    ROBERTO SAN MILLAN
+    José T. Solá Torino
+    Es copia:
+    A. N. Villada.
+    Oficial 7º de Gobierno, Justicia e I. Pública
+NOTA DE LECTURA: La ley escribe «Caldera», sin «La»; se transcribe así. Tras
+«GRUPO a)» hay una marca impresa semejante a un apóstrofo, transcripta tal cual.
+«cúm plase», con un espacio en medio de la palabra, está así en el original
+[sic]. Se contaron los departamentos: once en el Grupo a) y diez en el Grupo b).
+La ley no dice qué grupo resultó sorteado ni el término de mandato que
+corresponde a cada uno; el acta del sorteo del artículo 5º no está en el corpus
+(E.2). El OCR previo lee «ley n’ 746» en el encabezado; la imagen dice «LEY Nº
+745» (E.7). Vecinos: Ley N° 746 (sancionada el 4/9, promulgada el 11/9) y Ley N°
+747 (sancionada el 3/9, promulgada el 11/9), en 2660 h4, miradas al 70 %; la
+numeración sigue la promulgación, coherente con el 4/9 de la 745 (E.8). En la
+misma hoja, Decs. 1418 G (Setiembre 4) y 1419 G (Setiembre 5).
+
+
+--------------------------------------------------------------------------------
+§B · VECINDAD (anillo 2 y anillo de actores)
+--------------------------------------------------------------------------------
+
+B.1 ····························································
+
+POR QUÉ SE INCLUYE: anillo de actores (Santos Lázaro Barboza, arrastrado de los
+barridos anteriores).
+FUENTE: 2651 h7 (pág. 7, jueves 5/9/1946), columna 2 arriba; versión: prev+prop.
+Línea de sumario: 2651 h2 («1392 — Aprueba Resolución de Jefatura de Policía
+disponiendo un traslado»), mirada al 62 %.
+FICHA: Decreto Nº 1392 G, Salta, Setiembre 3 de 1946, Expediente N.o 7975|946.
+Firmantes (mirados al 75 %): Roberto San Millán (Vicegobernador en ejercicio del
+Poder Ejecutivo), José T. Solá Torino; Es copia: A. N. Villada.
+TEXTO ÍNTEGRO (mirado al 200 %; firmas al 75 %):
+    Decreto Nº 1392 G.
+    Salta, Setiembre 3 de 1946.
+    Expediente N.o 7975|946.
+    Vista la nota Nº 2463 de Jefatura de Policía, con la que eleva para su
+    aprobación la Re-solución dictada con fecha 28 de agosto ppdo.; y atento a
+    lo dispuesto en la misma,
+    El Vice - Gobernador de la Provincia
+    en Ejercicio del Poder Ejecutivo,
+    D E C R E T A :
+    Art.' 1.o — Apruébase la Resolución dicta-da por Jefatura de Policía con
+    fecha 28 de agosto ppdo., por la que se dispone que el Sub - Comisario de
+    2da. categoría de CAIPE (Los Andes), don SANTOS LAZARO BARBOZA, pase a
+    prestar servicio en la Sub - Comisaría de SANTA ROSA DE TASTIL (Rosario de
+    Ler-ma), a partir del día 1º de setiembre en curso.
+    Art. 2º — Comuníquese, publíquese, insér-tese en el Registro Oficial y
+    archívese.
+    ROBERTO SAN MILLAN -
+    José T. Solá Torino
+    Es copia:
+    A. N. Villada.
+    Oficial 7º de Gobierno, Justicia e I. Pública
+NOTA DE LECTURA: Tras «Art.» hay una marca impresa semejante a un apóstrofo, y
+una mancha sobre la «r» de «curso»; se transcriben lo primero tal cual y «curso»
+como se lee. El guion tras «ROBERTO SAN MILLAN» está impreso. El decreto no
+nombra a La Caldera. En el informe 2614–2646 (§A.2), el Dec. 956 G ubicaba a
+Barboza como Sub Comisario de 2a. en Caipe (Personal Superior del Departamento
+de Los Andes). Vecinos en la misma hoja: 1390 G, 1391 G, 1393 G y 1394 G
+(Setiembre 3), 1395 G y 1396 G (Setiembre 4); fecha coherente con la numeración
+(E.8).
+
+B.2 ····························································
+
+POR QUÉ SE INCLUYE: anillo de actores (Santos Lázaro Barboza) y fórmula de
+reemplazo («en reemplazo del anterior titular, don Santos Lázaro Barboza»).
+FUENTE: 2666 h10 (pág. 10, miércoles 25/9/1946), columna 1 al pie y columna 2
+arriba; versión: prev+prop. Línea de sumario: 2666 h2 («1668 — Acepta una
+renuncia y efectúa tres designaciones de personal policial»), mirada al 62 %.
+FICHA: Decreto Nº 1668 G, Salta, Setiembre 24 de 1946, Expediente N.o 8237|946.
+Firmantes (mirados al 75 %): Lucio A. Cornejo, José T. Solá Torino; Es copia: A.
+N. Villada.
+TEXTO ÍNTEGRO (número y fecha mirados al 250 %; el resto al 200 %; firmas al 75
+%):
+    Decreto Nº 1668 G.
+    Salta, Setiembre 24 de 1946.
+    Expediente N.o 8237|946.
+    Vista la renuncia elevada y atento a lo so-licitado por Jefatura de Policía
+    en nota Nº 2639 del 18 del actual,
+    El Gobernador de la Provincia
+    D E C R E T A :
+    Art. 1.o — Acéptase la renuncia al cargo de Comisario de 2a. categ. de la
+    localidad de CERRILLOS, presentada por el señor ANTONIO NUÑEZ; y desígnase
+    en su lugar, en carácter de ascenso, Comisario de 3ra. categ. al actual
+    Subcomisario de 2a. de la citada localidad, don EDUARDO J. PORCEL.
+    Art. 2.o — Nómbrase Subcomisario de 2a. ca-tegoría de "BETANIA" (Campo
+    Santo), al señor VICTOR ZENON BRAVO, en reemplazo de don Jorge A. Larrán,
+    quién conservando su catego-ría de Subcomisario de Ira., fué trasladado a la
+    dependencia de Cerrillos.
+    Art. 3.o — Nómbrase Subcomisario de Poli-cía de 2a. categ. de "CAIPE" (Dpto.
+    de Los An-des), al señor JUAN NICANOR REALES, en reemplazo del anterior
+    titular, don Santos Lá-zaro Barboza que fué trasladado a otro des-tino.
+    Art. 4.o — Comuníquese, publíquese, insér-tese en el Registro Oficial y
+    archívese.
+    LUCIO A. CORNEJO
+    José T. Solá Torino
+    Es copia:
+    A. N. Villada.
+    Oficial 7º de Gobierno, Justicia e I. Pública
+NOTA DE LECTURA: «Ira.» se transcribe como se ve al 300 %; a ~110 ppi la letra
+inicial puede ser «I» o «1» [sic]. «quién» con tilde y «fué» están así en el
+original. Hay un punto suelto entre «trasladado» y «a otro», que no se
+transcribe como signo. El decreto no dice a qué destino pasó Barboza; que sea el
+traslado del Dec. 1392 G (B.1) es inferencia. Antonio Núñez (Cerrillos) figura
+entre los homónimos ya juzgados del actor Ángel Santos Núñez (E.7). El decreto
+no nombra a La Caldera. Vecinos: 1666 G, 1667 G y 1669 G (Setiembre 24) en la
+misma hoja; 1665 G (Setiembre 24, 2666 h9); 1651 H y 1652 H (Setiembre 23, 2666
+h10). Fecha coherente con la numeración (E.8). El Dec. 1669 G (misma hoja)
+aprueba el traslado de Jorge M. Larrán de Betania a Cerrillos.
+
+AUSENCIAS DEL ANILLO DE ACTORES. No aparecen en el corpus, en ninguna versión:
+Nicolás Ramón Oliva, Ángel Santos Núñez, Norberto Luis Zerega, Arturo Alemán,
+Manuel Patrón, Rosendo G. J. Saravia, Néstor Magno, Teófilo Reyes, Mariano
+Sivila, Francisco Mercado, Antonio Vivas, José Luis Alvarez, Darío Arias,
+Enrique García de Las Heras, Vicente Paúl Prieto, Francisco Mario López, Abraham
+Daher, Julia R. de Regis, Gerardo Guerrero, Tomás Medrano, Liborio Castillo,
+Nicolás Mejías y Santos Sarapura. Los apellidos aparecen sólo en homónimos o en
+coincidencias de texto (E.7). Aparece sólo en los actos del §B: Santos Lázaro
+Barboza.
+Nota: el Dec. 1639 G (21/9, 2665 h5, mirado al 62 %) acepta la renuncia de
+Pascual Guzmán como Sub-comisario de 1ra. de Kilómetro 1115 (Piquete Cabado,
+Anta) y nombra a Moisés Avila; Guzmán había sido nombrado allí en reemplazo del
+actor Arturo Alemán por el Dec. 915 G (informe 2614–2646, §B.2). No nombra a
+Alemán ni a La Caldera y no se incluye en §B; se deja constancia de la cadena.
+
+
+--------------------------------------------------------------------------------
+§C · LIMÍTROFES (anillo 3)
+--------------------------------------------------------------------------------
+
+Sin actos que nombren a jurisdicciones limítrofes con efecto sobre La Caldera.
+Campo Quijano, Santa Rosa de Tastil y El Manzano (Rosario de Lerma), Cerrillos y
+La Merced (Cerrillos) y General Güemes (Campo Santo) aparecen en actos de
+policía, jueces de paz, registro civil, minas y transporte sin relación con el
+término (E.2, E.7).
+
+--------------------------------------------------------------------------------
+§P · PLANOS
+--------------------------------------------------------------------------------
+
+El corpus no tiene planos ni material gráfico fuera de las viñetas de la tapa y
+el recuadro de propaganda del IV Censo General de la Nación (aviso N° 1639 s/c).
+Techo de resolución: los .jpeg de los ZIP, ~110 ppi; el §9 (pdfimages) no es
+aplicable.
+
+--------------------------------------------------------------------------------
+§D · ÍNDICE DE ENTRADAS
+--------------------------------------------------------------------------------
+
+Entr.  Edic.  Hoja      Fecha acto  Acto                         Versión
+-----  -----  --------  ----------  ---------------------------  ---------
+A.1    2652   h4 (h2)   04/09/1946  Ley N° 745 (sanc. 29/08)     prev+prop
+B.1    2651   h7 (h2)   03/09/1946  Dec. N° 1392 G               prev+prop
+B.2    2666   h10 (h2)  24/09/1946  Dec. N° 1668 G               prev+prop
+
+
+--------------------------------------------------------------------------------
+§E · OBSERVACIONES
+--------------------------------------------------------------------------------
+
+E.1 NATURALEZA DE LOS ARCHIVOS Y DUPLICACIÓN
+
+28 ZIP con OCR previo, uno por edición (§0.1). Nivel 1: ningún .jpeg repetido
+por md5. Nivel 2: 37 pares de dhash ≤ 16, todos entre tapas, descartados por
+número y fecha (§0.9). Nivel 3 (misma tabla en actos distintos): el Balance N°
+2110 no se repite en el corpus (se buscaron sus importes no redondos en las dos
+versiones: «10.566,94» aparece sólo en 2663 h14, prop; «1.083.926,37» no aparece
+en ninguna versión, por mala lectura del OCR; el balance se reconoce además por
+su encabezado, que sólo está en 2663). Saldos entre balances sucesivos (§6.4):
+el saldo inicial del Balance N° 2110 («Saldo del mes de Julio de 1946»,
+10.566,94) no pudo cotejarse con el saldo final del Balance N° 2012 (julio de
+1946): ese balance está en la edición 2641, que no está en este proyecto, y el
+informe 2614–2646 no transcribe su saldo final. Queda sin cotejar.
+
+E.2 COBERTURA VERIFICADA
+
+- Rango leído: las 455 hojas presentes, en las dos versiones, con las cuatro
+  pasadas; las 51 hojas «a ojos», miradas enteras.
+- Cruce por acto de las líneas de sumario (§4.7). Se miraron los 16 sumarios «a
+  ojos» y se cruzaron con el cuerpo (unión de versiones, y la imagen donde el
+  OCR estaba roto) todas las líneas de policía de campaña, registro civil de
+  campaña, jueces de paz, receptores de rentas y comunas de las 28 ediciones: 52
+  decretos y 2 resoluciones.
+  Registro civil: 1374 G (Nazareno, Santa Victoria), 1393 G (Embarcación), 1440
+  G («El Vencido»), 1454 G (Payogasta), 1505 G (Pichanal y «Árbol Solo», Orán),
+  1543 G (Cachi), 1562 G (San Antonio de los Cobres), 1569 G, 1573 G («Las
+  Conchas», Cafayate), 1640 G (Metán), 1665 G (Seclantas, Molinos).
+  Policía: 1337 G (ropa para «diversos departamentos», sin lista), 1390 G y 1391
+  G (Anta), 1392 G (§B.1), 1399 G (Sección Primera), 1455 G (Yuchán, Orán), 1458
+  G, 1459 G, 1507 G, 1542 G y 1571 G (División de Investigaciones), 1460 G (El
+  Jardín y Santa Rosa de Tastil), 1558 G (Vespucio, Embarcación), 1579 G
+  (Sección Segunda), 1638 G (Guardia Cárcel), 1639 G (Kilómetro 1115, Anta),
+  1641 G (Destacamento Norte), 1642 G (Sección Primera), 1648 G (planilla de
+  personal de campaña no publicada: «que se detalla en la misma»), 1663 G
+  (General Güemes), 1668 G (§B.2), 1669 G (Betania, Cerrillos), 1676 G (Ignacio
+  Bejarano, comisario de campaña, sin localidad), 1678 G (plaza de agente en
+  Capitán Page, Rivadavia), 1681 G (Seclantas), 1707 G (Las Costas, Capital),
+  1759 G (Río Grande y Tolar Grande, Los Andes), 1807 G (San Antonio de los
+  Cobres, Río Grande, Tolar Grande).
+  Jueces de paz y comunas: 1456 G (La Candelaria), 1484 G (Rivadavia Banda
+  Norte), 1570 G y 1574 G (El Galpón), 1576 G (El Carril), 1582 G y 1806 G (La
+  Merced), 1583 G (Campo Santo), 1584 G (Santa Victoria), 1659 G (Tartagal),
+  1805 G (Río Piedras).
+  Receptores de rentas: 1515 H (aguas corrientes de Chicoana), 1653 H (Joaquín
+  V. González), Res. 117 H (Coronel Solá, Morillo) y Res. 134 H (El Potrero,
+  Rosario de la Frontera), estas dos por el OCR, sin mirar.
+  Ninguno nombra a La Caldera. Los Decs. 1337, 1399, 1458, 1507, 1579, 1642,
+  1663 a 1665, 1676, 1678 y 1759 G se leyeron en la imagen (62–70 %) porque el
+  OCR estaba cortado o el número no se encontró.
+- Extracción de destinos del cuerpo (§4.7), sobre la unión: 335 combinaciones de
+  rótulo (Comisaría, Sub-Comisaría, Registro Civil, Juez/Juzgado de Paz,
+  Receptor de Rentas, Comuna, Municipalidad, Multas Policiales) y destino.
+  Ninguna es La Caldera, Vaqueros ni Mojotoro. Los truncados se buscaron
+  completos: «Juez de Paz P. o S. de Cafayate» (fórmula de posesiones), «multas
+  policiales de t…» = Tartagal (2664 h7, prop), «Registro Civil … Árbol Solo»,
+  «… San José de Cachi», «… El Manzano» (Rosario de Lerma). «Calayate» es
+  Cafayate mal leído por el propio.
+- Listas de localidades leídas enteras: Ley N° 745 (21 departamentos, §A.1);
+  licitación pública N° 3 de Vialidad (aviso N° 2070, 2666 h20 y 2671 h22,
+  recortada al 210 %): quince líneas de transporte, ninguna a La Caldera ni a
+  Vaqueros; nómina de deudores de pavimento N° 2143 (calles de la ciudad de
+  Salta).
+- Discrepancias residuales del cotejo sumario/cuerpo: ninguna (§0.8).
+
+DOCUMENTOS CITADOS Y NO ACOMPAÑADOS
+- Acta del sorteo previsto por el art. 5º de la Ley N° 745 (a labrarse por la
+  Comisión de Sorteo): no está en el corpus (buscados «sorteo» y «bolilla» en
+  las dos versiones: «bolilla» sólo en la ley; «sorteo» además en fallos de la
+  Corte de Justicia —orden de votación— y en un sorteo de títulos, 2652 h13).
+- Resolución de Jefatura de Policía del 28 de agosto de 1946 aprobada por el
+  Dec. 1392 G y nota N° 2463: no publicadas en el corpus.
+- Nota N° 2639 de Jefatura de Policía (18/9/1946), citada por el Dec. 1668 G: no
+  publicada.
+- Decreto N° 562 (28/6/1946), citado por el Dec. 1390 G (vecino de B.1): no está
+  en este corpus (fuera del rango).
+- Artículos 60 y 70 de la Constitución de la Provincia, citados por la Ley N°
+  745: no acompañados.
+
+E.3 EDICIONES Y PÁGINAS SIN MENCIÓN
+
+- Sin mención del término ni de actores: todas las ediciones salvo 2651 (B.1),
+  2652 (A.1) y 2666 (B.2).
+- Páginas declaradas y ausentes (13, pares finales): 2647 p.16, 2650 p.18, 2651
+  p.18, 2655 p.16, 2657 p.16, 2658 p.14, 2659 p.18, 2663 p.18, 2665 p.20, 2666
+  p.24, 2667 p.14, 2668 p.18, 2672 p.24. No leídas; que estuvieran en blanco es
+  inferencia.
+- Hojas «a ojos» no miradas: ninguna.
+
+E.4 FIRMAS Y SELLOS
+
+Los actos del §A y el §B no llevan sellos. Las firmas se leyeron impresas en la
+imagen (Outes, Ryan, Díaz, Abramovich, San Millán, Solá Torino, Cornejo,
+Villada). Cambio de firmante del Poder Ejecutivo: §0.12.
+
+E.5 CORTES DE PÁGINA RECONSTRUIDOS
+
+- A.1: la ley pasa del pie de la columna 1 a la cabeza de la columna 2 de 2652
+  h4; la promulgación sigue en la columna 2.
+- B.2: el Dec. 1668 G empieza al pie de la columna 1 de 2666 h10 (número, fecha,
+  expediente y Visto) y sigue en la columna 2 desde «El Gobernador de la
+  Provincia»; los dos tramos se recortaron y apilaron en una sola vista.
+- Dec. 1337 G: pasa de 2647 h5 a 2647 h6 (leído el final en las dos versiones).
+
+E.6 RÉGIMEN DE REPETICIÓN
+
+No hay avisos repetidos en el §A ni el §B. Avisos repetidos del corpus que tocan
+las búsquedas (E.7): posesión treintañal N° 2019 (Petrona Escalante de
+Escalante; colindante Ángel J. Caldas), 26 hojas de 2647 a 2672; sucesión N°
+1938 (María Fanny Ovejero de Murúa), 2647 a 2653; sucesión N° 2011 (Elisa/Elisea
+Isasmendi de Ortiz), 2647 a 2670; edicto de minas del cerro del Manzano (finca
+Río Blanco de Ricardo Solá, Rosario de Lerma), 2647 a 2656; licitación de
+Vialidad N° 2070 (e|11|9|46 — v|3|10|46); nómina N° 2143 (2672, 2673, 2674);
+aviso N° 2094 (2665, 2666, 2667).
+
+E.7 FALSOS POSITIVOS Y FALSOS NEGATIVOS
+
+Falsos positivos (leído el contexto de cada uno):
+- «Caldas»: Ángel J. Caldas, colindante del terreno del aviso N° 2019
+  (prev+prop, 26 hojas). Apellido.
+- «recalda» por «recaída» (2663 h12, 2666 h19, 2669 h9, prop); «localde la» por
+  «el local de la» (2659 h5, prop); «cal deno» por «fiscal denominado» (2655 h8,
+  laxa, prev+prop).
+- Difusa: «valedera»/«valodera» (2647 h15; 2672 h17, prop); «caleras» (caleras
+  del río Caraparí, «El Chorro», Dec. 1797 H, 2674 h3 y h9);
+  «alderate»/«aldereta» (el juez César Alderete, 2662 h15; César Aldereta en la
+  nómina N° 2143, 2674 h19, prop); «clera» por «financiera» (2672 h7, prop).
+- Anillo 2: Murúa (sucesión de María Fanny Ovejero de Murúa; «María F. de Murúa»
+  en la nómina N° 2143): apellido. Isasmendi (sucesión de Elisa Isasmendi de
+  Ortiz; Secundino/Segundino Isasmendi, Oficial Meritorio de la Comisaría de El
+  Quebrachal, Dec. 1376 G, 2650 h7, mirado): apellido. El Manzano de Rosario de
+  Lerma (cerro del Manzano y lugar El Manzano, edicto de minas repetido;
+  Registro Civil de «El Manzano», 2652 h5) y Río Blanco (finca del general
+  Ricardo Solá en el mismo edicto).
+- Anillo de actores (homónimos): Alemán (Oscar M. Aráoz Alemán, escribano de
+  minas y de gobierno; Raúl E. Arias Alemán, secretario; Pedro C. Hessling
+  Alemán, 2649 h4; Mariano Alemán Echazú, nómina N° 2143; el tipo de fiambre
+  «alemán», 2650 h7); Patrón (Néstor, Luis, Robustiano y Roberto Patrón Costas;
+  Patrón Uriburu; María Patrón de Santa Cruz, Dec. 1417 H, 2651 h11; «Néstor
+  Patrón (Hoy Elsa P. C. de Alsina)», nómina N° 2143; «patrón» como sustantivo);
+  Medrano (Bernardino Medrano, colindante, 2647 a 2650; María Esther Medrano de
+  Sueldo, 2671 h8); Castillo (Dina y Paula Castillo, colindantes; Oscar
+  Castillo, transferencia, 2655 a 2659; Dionisio Castillo, Río Pescado, Dec.
+  1558 G, 2661 h4; Alcalá-Zamora y Castillo); Guerrero (María Guerrero, Dec.
+  1741 H; Hipólito Guerrero, 2672 h5–h6); Saravia («Julia G. de Messón (Hoy
+  Lisardo Saravia T.)», nómina N° 2143); Núñez (Antonio Núñez, Comisario de
+  Cerrillos, Dec. 1668 G); Magno (herederos Magno, colindantes, aviso repetido
+  2647 a 2660); Rosendo Aguirre (2669 h17); calle Las Heras; «regis» en
+  «registro».
+- Números arrastrados que coinciden con otros actos: 1452 = Dec. 1452 H
+  (6/9/1946, 2653 h7), no el Balance N° 1452; 1797 = Dec. 1797 H (2/10/1946,
+  2674 h9), no el aviso N° 1797; 756 = Ley N° 756 (2669 h5, distrito de La
+  Merced), no el Dec. 756 G; 318, 320, 322, 324, 325, 455 = importes, calles,
+  resoluciones de la Dirección Provincial de Sanidad o renglones de listas; 809,
+  827, 956, 979 = ruido del propio o art. 979 del Código Civil.
+- Fórmulas de reemplazo ajenas: Dec. 1390 G (Ramón Valor, General Pizarro);
+  Adolfo Eduardo Laspiur (2653 h6); Sabino Coppola / Segundo L. Adanto (Metán,
+  2664 h5); Larrán y Porcel (Betania y Cerrillos, 2666 h10); Aníbal Carreras /
+  José D. Gauna (Bomberos, 2669 h6); elección del Colegio de Escribanos (2674
+  h20).
+Falsos negativos:
+- El OCR previo lee «ley n’ 746» en 2652 h4 donde la imagen dice «LEY Nº 745»
+  (el propio lee 745).
+- El OCR propio lee «candelasia» por Candelaria en la misma lista de la Ley N°
+  745 (no afecta al término).
+- Números de aviso mal leídos por una u otra versión: N° 1968 («1868» prev,
+  «1068» prop) y N° 2036 (§0.8).
+Ningún falso negativo del término: la única mención la leen las dos versiones.
+
+E.8 FIDELIDAD NUMÉRICA
+
+Todas las cifras son de OCR (previo o propio) y se verificaron en la imagen;
+ninguna proviene de texto nativo.
+
+Tablas encontradas. Se buscaron por palabras de cabecera («balance», «resumen
+del movimiento», «cálculo de recursos», «activo… pasivo») en las dos versiones,
+excluyendo antes el recuadro fijo «A LAS MUNICIPALIDADES» y las tarifas, y por
+el recuento de cifras con decimales por hoja (las 45 hojas más cargadas del
+previo). Resultaron: un balance (N° 2110); listas de precios máximos sin totales
+(Dec. 1373 G, fiambres, 2650 h7; Dec. 1388 G, ropa, 2651 h6; Dec. 1389 G, arroz,
+2651 h6; Dec. 1400 G, comestibles, 2651 h8); la tabla de producción forestal del
+Dec. 1719 H (2671 h8, sin totales); la nómina de deudores N° 2143 (sin
+importes); y tablas cortas dentro de decretos y avisos.
+
+- Balance N° 2110, Contaduría General, «Resumen del movimiento que ha tenido
+  Tesorería General de la Provincia desde el 1º al 31 de agosto de 1946» (2663
+  h14 a h17), recalculado entero en ocho recortes a 1,25× con -normalize y
+  relecturas al 250–400 %.
+  Ingresos: 12 renglones de la columna de totales (Saldo del mes de Julio
+  10.566,94; Cálculo de Recursos 720.588,04; Cuentas Especiales 70.753,05;
+  Valores a devolver 19.308,41; Pagos por Presupuesto 1.454,59; Valores a
+  reintegrar 104,10; Fondos disponibles 1.083.926,37; Fondos con afectación
+  especial 23.430,44; Recursos no presupuestados de reparticiones autárquicas
+  8.559,62; Obligaciones a cobrar 527,10; Recursos no presupuestos 1.145,35;
+  Reparticiones autárquicas, cuentas corrientes 688.758,93) = 2.629.122,94. El
+  total de ingresos no está impreso. Todos los subtotales cierran.
+  Egresos: 14 renglones = 2.629.122,94, igual al total impreso. Cierran todos
+  los subtotales salvo uno: el grupo «Decreto Ley Nº 10598|1946» (7.039.—;
+  559.50; 270.—; 3.000.—; 376.18; 1.030.—; 5.000.—) suma 17.274,68 y el subtotal
+  impreso dice 27.274,68 (mirado al 400 %): NO CIERRA por 10.000,00. Se
+  releyeron las cifras con dígito ambiguo: sobre «7.039.—» hay dos puntos de
+  tinta, no se lee un «1»; «3.000.—» leído como «8.000.—» daría 22.274,68,
+  tampoco. El total del rubro «Por Cuentas Especiales» (84.573,18) cierra con el
+  subtotal impreso. No se corrige (E.9).
+  Rótulos: en ese rubro hay cuatro rótulos («Obras Hospitalarias — Dec. Nac.
+  12699 y 16400|1944», «Sueldos Renunciados», «Deuda Flotante Créditos
+  Reconocidos», «Dirección General de Centrales Eléctricas») para tres cifras
+  (10.947.68, 145.50, 10.000.—); el primero queda sin cifra en su renglón. En
+  «Recursos no presupuestos», «95.35» lleva una raya delante y suma como
+  positivo. «Gobierno de la Nación — Exprop. Plaza de Arma» [sic].
+  Saldo en caja que pasa a septiembre: 3.763,58. Firman Rafael del Carlo,
+  Contador General, y Manuel L. Albeza, Tesorero General (Salta, 16 de
+  septiembre de 1946); aprobación del Ministro Juan W. Dates, «Despacho,
+  setiembre 18 de 1946».
+- Aviso N° 2094 (quiebra de María Cruz, hotel en Orán, 2666 h19, mirado al 250
+  %): 13.534,80 + 603,60 = 14.138.40, CIERRA.
+- Dec. 1635 H (2665 h9, 220 %): 430.— + 310.— + 88.— + 910.— = 1.738.—, CIERRA.
+  Dec. 1634 H: 10.95 + 46.10 = 57.05, CIERRA.
+- Decs. 1771 G (45,95 + 23,10 = 69,05), 1772 G (28.— + 11.95 = 39.95), 1774 G
+  (132.25 + 31.20 = 163.45), 1776 G (18.45 + 24.— = 42.45) y 1679 G (45.— + 60.—
+  = 105.—): CIERRAN (leídos al 62 %, sin ampliar).
+
+Fecha contra numeración (serie común G/H, §0.13), vecinos mirados:
+- Dec. 1392 G (3/9): 1390, 1391, 1393, 1394 G (3/9), 1395, 1396 G (4/9), misma
+  hoja. Coherente.
+- Dec. 1668 G (24/9): 1665, 1666, 1667, 1669 G (24/9); 1651, 1652 H (23/9).
+  Coherente.
+- Ley N° 745 (promulgada 4/9): Leyes 746 y 747 (promulgadas 11/9). Coherente con
+  la promulgación; la 747 se sancionó antes que la 746 (3/9 contra 4/9).
+
+E.9 CONTRADICCIONES SIN CONCILIAR
+
+- Balance N° 2110: el subtotal impreso del grupo «Decreto Ley Nº 10598|1946»
+  (27.274,68) no es la suma de sus renglones (17.274,68); el total del rubro
+  cierra con el subtotal impreso.
+- Dec. 1668 G nombra a «Jorge A. Larrán»; el Dec. 1669 G, en la misma hoja, a
+  «Jorge M. Larrán», los dos como Sub-comisario de 1ra. de Betania trasladado a
+  Cerrillos.
+- Ley N° 747 sancionada el 3/9 y Ley N° 746 el 4/9: el número sigue la
+  promulgación (ambas el 11/9), no la sanción.
+
+E.10 LÍMITE TEMPORAL Y MATERIAL
+
+Ediciones N° 2647 (31/8/1946) a 2674 (4/10/1946). Material: los .jpeg de los ZIP
+(~110 ppi) y dos capas de OCR. Quedan fuera: las 13 páginas pares finales
+ausentes, los días sin edición (13 y 14 de setiembre), la edición 2641 (Balance
+N° 2012) y el informe del barrido 2584–2613. La Ley N° 745 fija sólo el
+procedimiento del sorteo; su resultado queda fuera del corpus.
+
+
+--------------------------------------------------------------------------------
+§F · CORRECCIÓN A LA RÚBRICA
+--------------------------------------------------------------------------------
+
+F.1 §5.1 (anillo 1). El término puede aparecer sin el artículo: la Ley N° 745
+    nombra el departamento como «Caldera». La búsqueda de «cald» lo encuentra,
+    pero una búsqueda literal de «La Caldera» no. Agregar al anillo 1 la forma
+    «Caldera» sin artículo, y leer toda lista de departamentos entera (aquí la
+    encontró el anillo 1; en una lista mal leída sólo la habría encontrado la
+    lectura).
+
+F.2 §2.5bis (autoridad). El ejercicio del Vicegobernador puede terminar por un
+    decreto propio («Reintégrase en la posesión del mando gubernativo…», Dec.
+    1556 G del 14/9/1946). Buscar «reintegrase» / «posesion del mando» en las
+    dos versiones: ubica el cambio de firmante en un paso, antes del conteo por
+    edición.
+
+F.3 §4.7 (sumarios). La lectura del sumario al 62 % confunde números contiguos:
+    la línea «Crea una plaza de agente de policía de campaña» (2668 h2) se leyó
+    a esa escala como del 1679; el OCR propio la lee 1678, que es el decreto del
+    cuerpo (2668 h6). El cruce por acto se hace por el texto de la línea y el
+    cuerpo, no sólo por el número leído a esa escala.
+
+F.4 §6.4 (saldos entre balances sucesivos). Cuando el balance anterior está en
+    una edición que no está en el proyecto y el informe anterior no transcribe
+    su saldo final, el cotejo queda sin hacer. Pedir que cada informe
+    transcriba, de todo balance de Tesorería, el saldo inicial y el que pasa al
+    mes siguiente.
+
+F.5 §8, regla 15 (numeración). En agosto–octubre de 1946 la serie común G/H se
+    confirmó por segunda vez (1322 a 1832). Se mantiene la regla de medirla en
+    cada corpus.
+
+F.6 §3.6bis (OCR vivo o muerto). Se repitió el caso de v10: al segundo turno el
+    proceso seguía vivo y el .tmp era la hoja en curso; al tercero estaba
+    muerto. Comprobar con pgrep antes de borrar el .tmp sigue siendo necesario.
+
+F.7 §2.3.3 (columna perdida). Un decreto truncado en el OCR previo cuyo final
+    aparece en otra columna no se atribuye a columna perdida sin mirar la imagen
+    (aquí, 1440 G y 1583 G quedaron sin atribuir).
+
+
+--------------------------------------------------------------------------------
+RECUENTO
+--------------------------------------------------------------------------------
+
+Archivos: 28 (ZIP con extensión .pdf). Documentos reales: 28 ediciones del
+Boletín Oficial, sin anexos.
+Hojas: 455 presentes; 468 páginas declaradas; 13 ausentes (pares finales).
+OCR propio: 455 hojas; media 77,2; publicables 0; a verificar 404; a ojos 51.
+Hojas leídas con los ojos (enteras o en la parte pertinente): las 51 «a ojos»;
+2648 h7, h9; 2650 h7; 2651 h6, h7, h8, h11; 2652 h4, h6; 2655 h4; 2656 h15; 2657
+h5; 2659 h5; 2660 h4; 2661 h4; 2662 h6; 2663 h14, h15, h16, h17; 2665 h5; 2666
+h9, h10, h19; 2668 h6; 2671 h7; 2672 h23; 2673 h18 (colofón); 2666 h23
+(colofón); 2662 h18; las 28 tapas (franjas y recuadro del Poder Ejecutivo); las
+13 últimas hojas de las ediciones incompletas (encabezado).
+Tablas leídas con los ojos: 1 balance recalculado entero (N° 2110; no cierra un
+subtotal); 4 listas de precios y 1 tabla forestal sin totales; 1 nómina sin
+importes (N° 2143); 8 tablas cortas en decretos y avisos, todas cierran.
+Planos: 0.
+Entradas: §A 1; §B 2; §C 0.
+
+================================================================================

@@ -1,0 +1,1138 @@
+================================================================================
+BARRIDO LEE v10 — LA CALDERA Y VECINDAD
+Boletín Oficial de la Provincia de Salta, N° 2675 a 2701
+sábado 5 de octubre a sábado 9 de noviembre de 1946
+Fecha del barrido: 20/09/2026 (repartido en seis turnos)
+================================================================================
+
+Corpus: 27 ediciones, 437 hojas presentes, 444 páginas declaradas en las tapas.
+Término: La Caldera (anillo 1: «La Caldera», «Caldera» sin artículo, «La
+Calderilla» y variantes), su vecindad (anillo 2), limítrofes (anillo 3) y anillo
+de actores.
+Resultado en una línea: tres entradas en §A (Dec. N° 1922 G, que fija el límite
+norte de la nueva Seccional Tercera de Policía de la Capital en «la
+Sub-Comisaría de Vaqueros (Departamento de la Caldera)»; Dec. N° 1966 H, que
+reparte el agua del sistema Wierna–La Caldera–Mojotoro y nombra a la
+Municipalidad de La Caldera; Res. N° 165 H, fianza de Darío Arias a favor de
+Gerardo Guerrero como Receptor de Rentas de La Caldera) y tres en §B (Dec. N°
+2000 H y aviso N° 2220, defensas en el río Mojotoro; Dec. N° 1914 G, por el
+actor Ángel S. Núñez).
+
+
+--------------------------------------------------------------------------------
+§0 · ADVERTENCIA PRELIMINAR SOBRE EL CORPUS
+--------------------------------------------------------------------------------
+
+0.1 Qué son los archivos. Los 27 archivos «.pdf» del proyecto (2675.pdf a
+2701.pdf) son ZIP sin comprimir, no PDF (verificado con «file» al empezar). Cada
+uno trae, por hoja, N.jpeg + N.txt y un manifest.json. El nombre del archivo
+coincide con el número impreso en la tapa en las 27 ediciones (verificado sobre
+la franja de tapa de cada una). El §9 (pdfimages) y el §2.4 quedan sin objeto.
+
+0.2 Informes LEE anteriores. Estaban en el proyecto los informes de los seis
+barridos anteriores de la serie: N° 2465–2513, 2514–2552, 2553–2583, 2584–2613,
+2614–2646 y 2647–2674; este último es el inmediatamente anterior. No se barren:
+se usaron como referencia de actores, números de acto y saldos de balances (§0 y
+§5.1 de la rúbrica).
+
+0.3 Diagnóstico. No estaba lee_triage.py en la sesión: se usó el diagnóstico
+manual del §2.1. Entorno medido al empezar: tesseract 5.3.4 sin modelo spa (se
+bajó el spa de tessdata_fast, 2.294.433 B, y se copió al tessdata del sistema y
+a la carpeta de trabajo), un núcleo, sin jq.
+
+0.4 Capa de texto. Las 437 hojas son has_visual_content = true con N.txt no
+vacío (1.134 a 10.475 B, mediana 7.884): OCR previo, sin confianza por palabra.
+Dimensiones: 952×1288 (409 hojas), 952×1260 (21), 924×1316 (7); techo de
+resolución ~110 ppi. Los renglones del OCR previo terminan en CR+LF.
+
+0.5 Marca de corte U+0002 del OCR previo (§2.3). 12.372 apariciones: 12.335
+seguidas de letra (dentro de la palabra), 32 de otro signo, 5 de blanco, ninguna
+de salto de renglón. La unión de cortes quita la marca con el blanco que la
+siga, y también los CR.
+
+0.6 Controles del §2.3 sobre el OCR previo.
+- Densidad: ninguna hoja por debajo de 500 B (mínimo 1.134 B).
+- Columna perdida: FALLA, confirmada sobre la imagen ANTES de lanzar el OCR
+  propio. En 2686 h5, columna 3 (Dec. N° 1966 H), el OCR previo da «o sea una do
+  / constata de lo. / los regantes / el uso di / de la c»; la imagen dice «Que
+  por tanto se constata de lo expuesto precedentemente que los regantes de aguas
+  abajo (zona III) padecen de una marcada escasez…». El renglón se mostró entero
+  con repr() y se miró en la imagen al 75 %.
+- Ruido: no se usó como criterio (sumarios con puntos guía); decidió el control
+  de columna perdida.
+- Por el fallo se hizo OCR propio de las 437 hojas (§3.1: consecuencia del
+  control, no «por las dudas»). Otros renglones del OCR previo cortados y
+  confirmados en la imagen: Dec. N° 1922 G (2681 h8, columna 3), Dec. N° 1914 G
+  (2681 h7, columna 3), Res. N° 165 H (2695 h6, columna 3) y aviso N° 2220 en
+  cinco ediciones (E.6).
+- Impresión desvaída: 2695 h9, columna 2, casi ilegible en la imagen; ninguna de
+  las dos versiones la lee (E.2, E.3).
+
+0.7 OCR propio. tesseract 5.3.4, modelo spa de tessdata_fast, --psm 3, txt+tsv
+en una corrida, escritura atómica .tmp+mv, lanzado con setsid nohup en el primer
+turno. Al empezar el segundo turno seguía vivo (el .tmp era la hoja en curso y
+no se borró); al empezar el tercero estaba muerto con 360 de 437 hojas: se borró
+el par .tmp de 2696/11 y se relanzó; terminó en el tercer turno. Reparto: OCR,
+tapas, calendario, autoridad, anillo 1 y transcripciones del §A en los tres
+primeros turnos; búsquedas en dos versiones, cotejos y tablas en el tercero y el
+cuarto; hojas «a ojos», sumarios, duplicación y redacción en el quinto y el
+sexto. Toda búsqueda se corrió sobre las DOS versiones y se informa la unión
+(prev, prop, prev+prop).
+
+0.8 Cotejo sumario/cuerpo. Números del sumario tomados del OCR previo (renglones
+con ocho o más puntos de las hojas 1 a 4): 1.497. Cuerpo: la unión de las dos
+versiones, sin espacios y sin renglones de sumario. Discrepancias: 16.
+- Artefactos: 3 («1639» en 2677, el recuadro del Censo impreso en la h4 en un
+  renglón con puntos, y el mismo número en un renglón de Jurisprudencia;
+  «21121», que es la línea del Dec. N° 2112 leída con un dígito de más, 2697;
+  «45127», importe de la línea del Dec. N° 2138, 2699).
+- Ruido de dígitos confirmado en la imagen: 2 (Dec. N° 1861 G, 2677 h4; recuadro
+  N° 1639 del Censo en 2684 h3).
+- Ubicadas por el nombre de la línea de sumario, con el número mal leído: 10 (N°
+  2126 Carmen Tacsara de Blytmann, 2677 h11; N° 2196 Martín Montoya, 2687 h4,
+  2688 h8, 2689 h7; N° 2216 Elina Méndez de Méndez, 2693 h6; N° 2135 Juan Carlos
+  Rivero, 2693 h11 —el sumario dice «Rivero», mirado—; N° 2212 Juan Agripino y
+  Celso Barroso, 2699 h10; Dec. N° 2157 H, arriendo a Juan Elías, 2700 h5; Dec.
+  N° 1958 H, $ 411,70 a la Municipalidad de Salta, 2683 h7).
+- Impresión desvaída: 1 (N° 2177, Rosendo Alzogaray, 2695: su texto está en 2695
+  h9, columna 2, casi ilegible; el mismo aviso se lee en 2693 h9 y 2699 h11 y no
+  toca el término).
+- Residuales: ninguna.
+
+0.9 Duplicación. Nivel 1: ningún .jpeg repetido por md5. Nivel 2: dhash de 256
+bits sobre las hojas con tinta ≥ 5 % (imagen reducida a la mitad): 52 pares a
+distancia ≤ 16, los 52 entre tapas; se descartaron de una vez con el montaje de
+franjas de tapa (número y fecha distintos). Ningún par fuera de las tapas. Los
+avisos repetidos se detectaron por texto (E.6).
+
+0.10 Paginación y calendario (§2.5bis).
+- 7 ediciones tienen una hoja menos que la declarada: 2676 (22/21), 2678
+  (18/17), 2692 (14/13), 2693 (16/15), 2694 (16/15), 2696 (22/21) y 2700
+  (14/13). En las 7 la última hoja presente es la página impar N−1 (leído el
+  «PAG.» del encabezado en la imagen: 21, 17, 13, 15, 15, 21 y 13). Falta la
+  página par final. Que estuviera en blanco es inferencia no verificable.
+- El colofón está en el texto de la última hoja de todas las ediciones salvo
+  2680 h16 y 2690 h16, donde está en la imagen (mirado): «Tall. Gráf. Cárcel
+  Penitenciaria — Salta».
+- Ninguna edición con hojas de más; no hay anexos con paginación propia.
+- Día de la semana impreso en las 27 tapas cotejado con el calendario: coincide
+  en todas. Las 27 tapas dicen «AÑO XXXVIII».
+- Días hábiles sin edición y sin salto de numeración: sábado 12/10, jueves 17 y
+  viernes 18/10, y viernes 1/11 de 1946. Se buscó «feriado» en las dos
+  versiones; casi todos los resultados son la fórmula de los edictos. Dos actos
+  declaran feriados: el Dec. N° 1974 G (Salta, Octubre 16 de 1946; 2685 h7, pie
+  de la columna 1 y columna 2, mirado al 150–180 %) adhiere a los actos «del día
+  17 de Octubre, declarado
+  feriado por Ley Nacional Nº 12868 y denominado "DIA DEL PUEBLO"»; el Dec. N°
+  2007 G (Octubre 18; 2686 h4, mirado al 200 %) adhiere al decreto nacional del
+  17 de octubre que declara feriado «el día de la fecha» (el sumario dice
+  «feriado del día 18»; E.9). Que esos feriados expliquen el hueco del 17 y el
+  18 es inferencia. Para el 12/10 y el 1/11 el corpus no da el motivo.
+
+0.11 Hojas en blanco y poco cargadas. Ninguna en blanco (tinta < 0,5 %). Dos por
+debajo del 5 %: 2685 h22 (3,61 %, cierre de Jurisprudencia N° 532, con colofón)
+y 2694 h15 (4,98 %, Haber del Balance N° 2226 de Orán). Las dos miradas.
+
+0.12 Autoridad, en la tapa y por los firmantes.
+- Las 27 tapas nombran en el recuadro «PODER EJECUTIVO» al «GOBERNADOR DE LA
+  PROVINCIA Doctor D. LUCIO ALFREDO CORNEJO», al Ministro de Gobierno, Justicia
+  e Instrucción Pública «Doctor D. JOSE T. SOLA TORINO» y al Ministro de
+  Hacienda, Obras Públicas y Fomento «Ing. D. JUAN W. DATES» (montaje de los 27
+  recuadros, mirado al 70 %).
+- Conteo por edición, sin la tapa, de «El Gobernador de la Provincia» y «en
+  Ejercicio del Poder Ejecutivo» en el OCR previo: la primera fórmula en 2675 a
+  2686; la segunda domina en 2687 a 2696 (5 a 10 apariciones por edición con
+  decretos; en 2694 no aparece ninguna de las dos fórmulas); en 2697 las dos (9
+  y 3); desde la
+  2698 sólo la primera.
+- Dec. N° 2005 G (Salta, Octubre 18 de 1946; 2686 h4, mirado al 70 %), firmado
+  por Lucio A. Cornejo y José T. Solá Torino: ante la ausencia del Gobernador,
+  que viaja a la Capital Federal para la reunión del lunes 21 en el Congreso,
+  «Queda en ejercicio del Poder Ejecutivo de la Provincia, S. E. el señor
+  Vice-Gobernador, doctor D. ROBERTO SAN MILLAN, mientras dure la ausencia del
+  Excmo. señor Gobernador».
+- Dec. N° 2111 G (Salta, Octubre 29 de 1946; 2697 h4, mirado al 70 %), firmado
+  por Roberto San Millán: «Reintégrase en la posesión del mando gubernativo de
+  la Provincia, a S. E. el señor Gobernador, doctor D. LUCIO A. CORNEJO». El
+  Dec. N° 2112 G, del mismo 29 de octubre, ya lo firma Cornejo.
+- El mismo 18 de octubre hay decretos de los dos firmantes: el Dec. N° 2000 H lo
+  firma Cornejo; el Dec. N° 2007 G, San Millán. La tapa no muestra el período
+  del Vicegobernador.
+- San Millán aparece en otros papeles (Presidente del H. Senado en las Leyes N°
+  759 a 761 y en una ley de jubilaciones de 2696 h11); se contó la fórmula, no
+  sólo el nombre.
+
+0.13 Numeración (§8, regla 15), medida en este corpus. Los decretos de Gobierno
+(G) y de Hacienda (H) llevan UNA SOLA SERIE COMÚN, corrida con la fecha, del
+1827 H (Octubre 3) al 2168 G (Noviembre 7) (lista de decretos de las dos
+versiones). Pares contiguos de ministerios distintos mirados en la imagen: 1997
+H, 1998 H, 1999 H, 2000 H y 2001 H (Octubre 18, 2686 h7) con 2005 G y 2007 G
+(Octubre 18, 2686 h4); 1966 H (Octubre 16, 2686 h5) con 1967 G a 1970 G (Octubre
+16, 2685 h6); 2109 H (Octubre 29, 2697 h5, OCR) con 2111 G y 2112 G (Octubre 29,
+2697 h4, mirados). El Vicegobernador en ejercicio no abre serie nueva. Coincide
+con lo medido en julio–agosto y agosto–octubre.
+
+0.14 Encabezados de página. No se hizo un control sistemático de los encabezados
+de todas las hojas; en las que se miraron (más de 60) la fecha del encabezado
+coincide con la de la tapa.
+
+0.15 Reglas sin objeto. §9 y §P (no hay planos); §2.4 (no hay PDF reales); §2bis
+(no es modo masivo).
+
+
+--------------------------------------------------------------------------------
+§1 · CORPUS REVISADO
+--------------------------------------------------------------------------------
+
+Archivos 2675.pdf a 2701.pdf: 27 ZIP (formato real), una edición cada uno, 10 a
+22 hojas por edición, 437 hojas en total. Método de lectura: OCR previo (N.txt)
++ OCR propio de todas las hojas (§0.6), búsqueda sobre la unión, lectura con los
+ojos de las hojas «a ojos», de las tablas y de todo resultado del término, la
+vecindad y los actores. Cobertura: las 437 hojas presentes; las 7 páginas pares
+finales ausentes no se leyeron (E.3).
+
+OCR propio: tesseract 5.3.4, spa de tessdata_fast, --psm 3, sin preprocesado,
+sobre los .jpeg originales (~110 ppi). Confianza media del corpus: 78,3.
+Publicables (media ≥ 88 y ≤ 5 % de palabras bajo 60): 3; a verificar: 409; a
+ojos (media < 70 o > 30 % bajo 60): 25. Por edición:
+
+
+Edic.  Hojas  Media  Public.  A verif.  A ojos  Hojas a ojos
+-----  -----  -----  -------  --------  ------  ----------------------
+2675      12   76.9        0        10       2  h6,h12
+2676      21   75.8        0        18       3  h2,h4,h6
+2677      22   78.1        0        21       1  h2
+2678      17   78.0        0        16       1  h2
+2679      22   76.6        0        21       1  h14
+2680      16   76.7        0        16       0  -
+2681      22   77.8        0        21       1  h21
+2682      16   77.9        0        15       1  h2
+2683      20   78.4        0        18       2  h18,h19
+2684      12   78.8        0        12       0  -
+2685      22   77.3        0        21       1  h2
+2686      18   79.1        0        17       1  h2
+2687      12   78.1        0        11       1  h2
+2688      16   77.6        0        15       1  h2
+2689      14   77.9        0        14       0  -
+2690      16   78.1        0        15       1  h2
+2691      14   76.7        0        13       1  h11
+2692      13   78.0        0        12       1  h2
+2693      15   77.5        0        15       0  -
+2694      15   79.2        0        13       2  h11,h15
+2695      14   81.6        0        14       0  -
+2696      21   82.2        3        17       1  h11
+2697      16   81.3        0        16       0  -
+2698      12   80.7        0        12       0  -
+2699      16   77.8        0        14       2  h2,h11
+2700      13   77.7        0        12       1  h5
+2701      10   78.9        0        10       0  -
+
+
+Las 25 hojas «a ojos» son 11 sumarios (h2), 5 tablas o balances (2676 h6, 2681
+h21, 2683 h18, 2683 h19, 2694 h15), 4 hojas de edictos y avisos (2675 h6, 2679
+h14, 2691 h11, 2699 h11), 1 de leyes y sumario (2676 h4), 1 de contrato social
+(2694 h11), 1 de colofón y licitaciones (2675 h12) y 2 de decretos (2696 h11,
+2700 h5). Las 25 se miraron enteras (E.2). Ninguna cifra ni transcripción del
+informe se toma del OCR sin decirlo.
+
+--------------------------------------------------------------------------------
+§2 · CRITERIO DE BÚSQUEDA
+--------------------------------------------------------------------------------
+
+2.1 Anillo 1. «La Caldera», «Caldera» sin artículo (F.1 del informe anterior),
+«La Calderilla» y variantes. Las cuatro pasadas del §5.2 sobre las dos
+versiones, después de unir los cortes (U+0002 con el blanco siguiente; guion +
+salto; CR) y normalizar (NFD sin diacríticos, minúsculas).
+- Literal/normalizada («cald»): 2681 h8 (Dec. N° 1922 G; prev lee «caldera).—»,
+  prop «(departamento de la / caldera)»), 2686 h5–h6 (Dec. N° 1966 H; prev+prop,
+  cinco apariciones), 2695 h6 (Res. N° 165 H; «pueblo de la caldera» prev+prop,
+  «localidad de la caldera» sólo prop) y 2694 h14 («motores y calderas», falso
+  positivo). El resto son falsos positivos del propio (E.7).
+- Laxa ([gc][ao][l1i|][dcl][ec][rn][ao] y «l[ao] …» con espacio sólo donde el
+  término lo tiene): los mismos resultados; ninguno nuevo.
+- Difusa (ratio ≥ 0,78 contra «caldera» y «calderilla», todas las palabras de la
+  hoja filtradas por largo, excluida sólo la forma exacta): devolvió «calder»
+  (2686 h6, prev = «la calder.a»), «caderias» (mercaderías), «caderas» (2694
+  h11, prop, basura) y «alder» (2688 h14, prev = «C. Alderete»). Ninguna mención
+  nueva. La pasada funciona.
+
+2.2 Anillo 2 (vocabulario por omisión del §5.1), sobre las dos versiones. Es
+vecindad real sólo en: Dec. N° 1966 H (Wierna, Mojotoro/Siancas, Castellanos,
+Vaqueros, Yacones; también Las Mesadas, Villar Urquiza y Entre Ríos), Dec. N°
+1922 G (Vaqueros; Lagunilla, sólo prop, como lugar de La Peña), Dec. N° 2000 H y
+aviso N° 2220 (río Mojotoro). Dieron además resultados ajenos Castellanos, El
+Durazno, Isasmendi, Murúa, Chaile, Los Nogales y Río Blanco (E.7). El resto del
+vocabulario no aparece en ninguna versión.
+
+2.3 Anillo de actores.
+- Arrastrados de los barridos anteriores: Nicolás Ramón Oliva, Ángel Santos
+  Núñez, Norberto Luis Zerega, Arturo Alemán, Manuel Patrón, Rosendo G. J.
+  Saravia, Néstor Magno, Teófilo Reyes, Mariano Sivila, Francisco Mercado,
+  Antonio Vivas, José Luis Alvarez, Darío Arias, Santos Lázaro Barboza, Enrique
+  García de Las Heras, Vicente Paúl Prieto, Francisco Mario López, Abraham
+  Daher, Julia R. de Regis, Gerardo Guerrero, Tomás Medrano, Liborio Castillo,
+  Nicolás Mejías y Santos Sarapura.
+- Surgidos en este corpus (actos del §A): Silvano Murúa, los regantes «Bruzzo,
+  Duran, herederos de Solá y C. Arias» (Dec. N° 1966 H). Sus resultados fuera
+  del §A son homónimos o coincidencias (E.7).
+- Búsqueda laxa (nombre y apellido con hasta tres caracteres cualesquiera entre
+  medio, incluido el salto de renglón) y por apellido suelto (Zerega, Sivila,
+  Magno, Daher, Regis, Sarapura, Mejías, Medrano, Barboza, Guerrero, Arias,
+  Alemán, Patrón, Saravia, Oliva, Núñez, Vivas, Reyes, Mercado, Prieto, Álvarez,
+  Castillo, Heras), filtrando homónimos por el contexto.
+- Fórmulas de reemplazo buscadas en las dos versiones: «plaza que ocupaba», «en
+  reemplazo de», «vacante producida», «vacante dejada», «y no en lugar de»,
+  «vacante por traslado». Todos los resultados son ajenos (E.7).
+
+2.4 Números de acto arrastrados, buscados con y sin punto de miles en las dos
+versiones: 9908, 10062, 10220, 10266, 10469, 10520, 10642, 10775, 10810, 10910,
+11043, 11102, 11198, 11226, 11322, 11449, 318, 320, 322, 324, 325, 455, 539,
+756, 809, 827, 915, 956, 979, 1452, 1797, 2010, 745, 1392 y 1668. Ninguno
+aparece como el acto arrastrado; los que aparecen son otros actos o cifras
+(E.7). Se buscaron también los citados por actos de este corpus: 1613 (sólo en
+el Dec. N° 1914 G y su línea de sumario) y 1654 (sólo en el Dec. N° 1966 H).
+
+2.5 Identificadores de las ausencias. Para afirmar que el término no aparece en
+una hoja o un acto se usaron: la unión de las dos versiones con las cuatro
+pasadas; los nombres de los actores; los números de acto arrastrados; el cruce
+por acto de las líneas de sumario y la extracción de destinos (E.2); las 25
+hojas «a ojos» miradas enteras; y la lectura completa de las listas de
+localidades y lugares (E.2).
+
+
+--------------------------------------------------------------------------------
+§A · MENCIONES EXPLÍCITAS (anillo 1)
+--------------------------------------------------------------------------------
+
+Tres entradas. Transcripción mirando la imagen (ZIP, ~110 ppi), con la
+ortografía del original; las escalas se dicen en cada ficha. Los guiones de fin
+de renglón del original no se conservan en las palabras que el renglón partió.
+
+A.1 ····························································
+
+FUENTE: 2681 h8 (pág. 8, lunes 14/10/1946), columna 2 al pie y columna 3 entera;
+sigue en 2681 h9, columna 1 arriba. Versión: prev+prop (prev «comisaria de
+vaqueros / caldera).—», con la columna 3 cortada; prop «sub-comisaria de
+vaqueros (departamento de la / caldera)»). Línea de sumario: 2681 h2 (OCR
+previo, no mirada): «1922 — Crea la Seccional 3ra. de Policía y fija límites
+jurisdiccionales de las respectivas Sec[ciones]».
+FICHA: Decreto Nº 1922 G, Ministerio de Gobierno, Justicia e Instrucción
+Pública, Salta, Octubre 9 de 1946, Expediente Nº 8392|946. Firmantes: Lucio A.
+Cornejo, José T. Solá Torino; Es copia: A. Nicolás Villada.
+TEXTO ÍNTEGRO (encabezado y Visto al 220 %; columna 3 y cierre al 200 %):
+    Decreto Nº 1922 G.
+    Salta, Octubre 9 de 1946.
+    Expediente Nº 8392|946.
+    Visto este expediente en el que Jefatura de Policía solicita la creación de
+    una nueva Sección en la zona norte de la Capital, dada la necesidad
+    reclamada por el vecindario de tan populoso barrio.
+    Por ello, y teniendo en cuenta las circunstancias de imprescindible
+    necesidad de la creación de la Sèccional de Policía de referencia,
+    El Gobernador de la Provincia
+    D E C R E T A :
+    Art. 1º — Créase la SECCIONAL TERCERA de Policía de la Capital que tendrá a
+    su cargo los servicios de la zona norte de la Capital.
+    Art. 2º — El límite de las jurisdicciones de las secciones de Policía de la
+    Capital será el siguiente:
+    SECCION PRIMERA:
+    AL NORTE: Calle Entre Ríos y su línea de prolongación, desde la calle
+    Balcarce hacia el Este, incluída la calzada y vereda norte, hasta la línea
+    de edificios con numeración par, que será el deslinde con la Sección°
+    Tercera. AL ESTE: Hasta el deslinde con la jurisdicción de las
+    Sub-Comisarías de La Peña y La Quesera.— AL SUD: Hasta el deslinde con la
+    jurisdicción de la Sub-Comisaría de La Isla y Comisaría de Cerrillos.— AL
+    OESTE: Calle Balcarce, desde Entre Ríos a Caseros y calle Florida y su línea
+    de prolongación al Sud, hasta la línea de edificios (inclusive) de
+    numeración par de la calle Balcarce y de numeración impar de la calle
+    Florida, que será el deslinde con la Sección Segunda.
+    SECCION SEGUNDA:
+    AL NORTE: Calle Entre Ríos y su línea de prolongación, desde Balcarce al
+    Oeste, que será el deslinde con la Sección Tercera, incluyéndose la calzada
+    y vereda norte, hasta la línea de edificios de numeración par.— AL ESTE:
+    Calle Balcarce, desde Entre Ríos hasta Caseros y calle Florida y su línea de
+    prolongación hacia el Sud, incluyéndose calzada y veredas, hasta la línea de
+    edificios de numeración par de la calle Balcarce e impar de la calle
+    Florida, que será el deslinde con la Sección Primera.— AL SUD: Hasta el
+    deslinde con las jurisdicciones de las Comisarías de General Alvarado y
+    Cerrillos.— AL OESTE: Hasta el deslinde con las jurisdicciones de las
+    Comisarías de San Lorenzo, Las Costas y Alvarado.
+    SECCION TERCERA:
+    AL NORTE: Hasta el deslinde con la Sub-Comisaría de Vaqueros (Departamento
+    de la Caldera).— AL ESTE: Hasta el deslinde judicial de la finca Castañares,
+    Tres Cerritos y Candelaria, con Lagunilla, jurisdicción de la Sub-Comisaría
+    de La Peña.— AL SUD: Calle Entre Ríos y sus líneas de prolongaciones al Este
+    y Oeste, hasta la línea de edificios (inclusive) de numeración par, que
+    constituirán el deslinde con las Secciones Primera y Segunda. AL OESTE:
+    Hasta el deslinde con la jurisdicción de la Comisaría de San Lorenzo.
+    Art. 3º — Asígnase el siguiente personal a cada SECCION DE POLICIA:
+    Un Comisario; Tres Sub-Comisarios; Tres Oficiales Inspectores; Tres
+    Oficiales de Guardia; Tres Oficiales Meritorios; Tres Oficiales
+    Escribientes; Tres Sargentos; Tres Cabos; cien plazas de agentes.
+    Art. 4º — Suprímense los actuales Destacamentos Norte, Sud y Oeste, cuyos
+    efectivos mobiliarios serán distribuídos en la nueva asignación del personal
+    a las Secciones.
+    Art. 5º — El servicio de Mataderos será atendido por un Comisario de Tablada
+    y personal de servicio de la Sección Primera, que tendrá jurisdicción en los
+    hechos que ocurrieren.
+    Art. 6º — La Sección Segunda funcionará en el local actual, hasta tanto se
+    obtenga otro mejor ubicado, en la parte más central de su jurisdicción, para
+    el mejor desenvolvimiento y atención de los servicios.
+    Art. 7.o — Comuníquese, publíquese, insértese en el Registro Oficial y
+    archívese.
+    LUCIO A. CORNEJO
+    José T. Solá Torino
+    Es copia:
+    A. Nicolás Villada
+    Oficial 7º de Gobierno, Justicia e I. Pública
+NOTA DE LECTURA: El decreto escribe «Departamento de la Caldera», con «la» en
+minúscula; se transcribe así. «Sèccional» lleva una marca impresa semejante a un
+acento grave y «Sección° Tercera» una marca semejante a un «º» pequeño tras
+«Sección»; se transcriben tal cual [sic]. «efectivos mobiliarios» y
+«distribuídos» están así en el original. El decreto no dice que la Sub-Comisaría
+de Vaqueros sea de La Caldera más allá del paréntesis citado, ni fija su
+jurisdicción. «Lagunilla» (anillo 2) aparece aquí como lugar de la jurisdicción
+de La Peña. Vecinos mirados en la imagen al 75 %: 1916 G, 1917 G, 1920 G y 1921
+G (Octubre 9, 2681 h8); 1923 G a 1927 G (Octubre 9, 2681 h9). Fecha coherente
+con la numeración (E.8).
+
+A.2 ····························································
+
+FUENTE: 2686 h5 (pág. 5, martes 22/10/1946), columna 2 desde la mitad y columna
+3 entera; sigue en 2686 h6, columna 1 hasta las firmas. Versión: prev+prop (el
+término, cinco veces en las dos; la columna 3 de h5 está cortada en el previo,
+§0.6). Línea de sumario: 2686 h2, mirada al 80 %: «Nº 1966 de Octubre 16 de 1946
+— (A. M.) Limita el uso del agua del caudal del Río Wierna».
+FICHA: Decreto Nº 1966 H, Ministerio de Hacienda, Obras Públicas y Fomento,
+Salta, Octubre 16 de 1946, Expediente Nº 8045|1946, en Acuerdo de Ministros.
+Firmantes: Lucio A. Cornejo, José T. Solá Torino, Juan W. Dates; Es copia:
+Emidio Héctor Rodríguez.
+TEXTO ÍNTEGRO (recortes al 180–185 %; los tramos del borde derecho de la columna
+1 de h6 se recortaron de nuevo más anchos):
+    MINISTERIO DE HACIENDA / OBRAS PUBLICAS / Y FOMENTO
+    Decreto Nº 1966 H.
+    Salta, Octubre 16 de 1946.
+    Expediente Nº 8045|1946.
+    Visto: La nota de fs. 1 del expediente citado en el epígrafe; la nota de fs.
+    2 y 3 del mismo expediente, por la que se presentan ante el Ministerio de
+    Gobierno, Justicia e Instrucción Pública los regantes del río Siancas o
+    Mojotoro del Departamento de Campo Santo; finalmente la nota de fs. 15, en
+    la que la Municipalidad de Campo Santo reitera la nota anteriormente citada
+    en las que pone de manifiesto la desigual distribución del agua en los ríos
+    Wierna y Mojotoro con relación a las superficies que tienen derecho de
+    riego; y atento al informe de fs. 20 a 28 inclusive, de la Dirección General
+    de Hidráulica; y
+    CONSIDERANDO:
+    Que el Río Mojotoro o Siancas forma su caudal con el proveniente de los ríos
+    Wierna, La Caldera y Castellanos;
+    Que para el mejor estudio de la distribución de caudales es conveniente
+    dividir ese sistema hidrográfico en tres zonas;
+    a) Zona 1— Río Wierna, La Caldera y sus afluentes;
+    b) Zona II— que abarca desde la confluencia de los ríos La Caldera y
+    Vaqueros hasta aguas arriba de la pirmera toma del sistema de riego de Campo
+    Santo, mencionado a continuación y
+    c) Zona III— que corresponde al sistema de riego del Río Mojotoro basado en
+    el Reglamento de Irrigación del Departamento de Campo Santo, de fecha 16 de
+    noviembre de 1886;
+    Que del informe de Dirección General de Hidráulica, con respecto a los
+    aforos practicados en el Río Wierna y en el Río Mojotoro, comparados con la
+    superficie bajo riego en cada una de las zonas antes calificadas, se
+    desprende del mismo lo siguiente:
+    En la zona 1 existen 6 tomas que irrigan en total 760 has. para las cuales
+    en la fecha de la inspección, se levantaban del río un caudal de 1123 litros
+    por segundo, o sea que se asignan una dotación de 1,46 1/s Has.
+    En la zona II existen 4 tomas con las que se riegan 46 Hs. para las cuales
+    eran levantados 236 litros por segundo, o sea una dotación de 5,12 1/s Hs.
+    En la zona III, existen 7057 Hs. cultivadas, para las cuales se deriva un
+    caudal de 1196 litros por segundo, o sea una dotación de 0,16 1/s. hs.
+    Que por tanto se constata de lo expuesto precedentemente que los regantes de
+    aguas abajo (zona III) padecen de una marcada escasez en relación a las
+    necesidades de las superficies cultivadas y que esta escasez tiene por causa
+    fundamental el uso discrecional del agua por los regantes de la cuenca
+    superior (Zona I y Zona II) en igual cantidad que en épocas normales;
+    Que se agrava la situación constatada porque existe actualmente, además, un
+    extraordinario y notorio estiaje en todas las aguas de los ríos de la
+    Provincia;
+    Que es injusto se perjudiquen exageradamente algunos usuarios de las aguas
+    públicas, con el estiaje, mientras que otras mantengan íntegramente el
+    privilegio de usarlas en su totalidad como en años normales;
+    Que no existiendo caudal suficiente es incuestionable qué debe ponerse en
+    igualdad de condiciones a todos los usuarios ajustando sus dotaciones a sus
+    reales necesidades y al estiaje existente;
+    Que, en la legislación vigente en la Provincia, los derechos al uso del agua
+    lo son, sin perjuicio de terceros o de otros de igual o mejor derecho;
+    Que es facultad propia de las Provincias dentro del régimen Constitucional
+    vigente, el ejercicio del poder de policía sobre las personas y las cosas;
+    Que "la tutela jurídica de las aguas públicas como en general las de las
+    cosas dedependiente del dominio público, está a cargo de la Administración
+    Pública en su calidad de órgano gestor de los intereses del pueblo tutelar
+    del dominio sobre dichas aguas" (Conf. Marienhoff "Aguas Públicas y
+    Privadas", Págs. 116º);
+    Que en tal orden de ideas "con el fin de hacer cesar cualquier avance de los
+    particulares contra las aguas públicas en ejercicio del poder de policía que
+    le es inherente y como principio general en materia de dominio público la
+    administración procede por sí, sin necesidad de recurrir a la vía judicial"
+    (Conf. Marienhoff Op. cit. pág. 117º);
+    Que por Decreto Nº 1654—H— del 23 de setiembre ppdo., ante un problema
+    semejante existente en el río Rosario de la Frontera u Horcones, se procedió
+    a distribuir un porcentaje del caudal del río, en forma proporcional a las
+    superficies cultivadas, lo cual es precedente del valor para la solución del
+    caso que nos ocupa;
+    Por todo ello y teniendo en cuenta lo aconsejado por la Dirección General de
+    Hidráulica,
+    El Gobernador de la Provincia
+    en Acuerdo de Ministros
+    D E C R E T A :
+    Art. 1º — Mientras el caudal del río Wierna, aguas arriba de su confluencia
+    con el río de La Caldera (Zona I) se mantenga inferior a 2500 litros por
+    segundo, prohíbese a los regantes de las fincas Las Mesadas, Vaqueros,
+    Villar Urquiza, Entre Ríos, Yacones, y la de propiedad del señor Silvano
+    Murúa, derivar un caudal superior a 382 litros por segundo para el regadío
+    de las 760 hs. actualmente existentes bajo cultivo.
+    Art. 2º — Los regantes de la Zona II, señores Bruzzo, Duran, herederos de
+    Solá y C. Arias no derivarán del río Mojotoro una cantidad superior a 24
+    litros por segundo para el regadío de las 46 hs. existentes bajo cultivo.
+    Art. 3º — Los regantes de la zona III, dependientes de las acequias
+    denominadas de La Viña, El Bordo, de San Miguel, La Población, El Bordo de
+    San José, El Carmen, La Ramada, San Isidro, La Abra y Cobos, podrán derivar
+    hasta 1893 litros por segundo del río Mojotoro para el regadío de las 7057
+    Hs. existentes bajo cultivo.
+    Art. 4º —Apruébase el cuadro de distribución, de fs. 28, preparado por la
+    Dirección General de Hidráulica, el que se tendrá como base para el reparto
+    de las aguas a los usuarios que se surten de cada acueducto. Esta adoptará
+    además todas las medidas necesarias para garantir una estricta igualdad
+    ajustadas a las necesidades de cada uno.
+    Art. 5º — Las Municipalidades de Campo Santo y de La Caldera, prestarán a la
+    Dirección General de Hidráulica la colaboración necesaria para la ejecución
+    del presente decreto.
+    Art. 6º — Facúltase a la Municipalidad mencionada en el artículo anterior y
+    a la Dirección General de Hidráulica, para solicitar directamente el apoyo
+    de la fuerza pública si fuere menester para el mejor cumplimiento del
+    presente Decreto.
+    Art. 7º — Comuníquese, publíquese, etc.
+    LUCIO A. CORNEJO
+    José T. Solá Torino
+    Juan W. Dates
+    Es copia:
+    Emidio Héctor Rodríguez
+    Oficial Mayor de Hacienda, O. P. y Fomento
+NOTA DE LECTURA: En la zona a) el original imprime «Zona 1» con el dígito 1, y
+en el texto posterior «zona 1»; la zona b) y la c) llevan números romanos. Se
+conservan: «pirmera» [sic], «qué debe» [sic], «dedependiente» [sic], «Págs.
+116º» y «pág. 117º» (ésta con un signo impreso tras «pág» que no se transcribe
+como letra), «Duran» sin tilde, «1/s» (unidad impresa con un trazo que a ~110
+ppi puede ser «1» o «l»), «Art. 4º —Apruébase» sin espacio. El art. 6º nombra en
+singular «la Municipalidad mencionada» después de nombrar dos (E.9). El decreto
+no dice a cuál municipio pertenecen las fincas del art. 1º ni que La Caldera
+tenga Municipalidad propia fuera del art. 5º. Las tres dotaciones impresas no
+son el cociente exacto de sus datos (E.8). El Dec. Nº 1654 H y el cuadro de fs.
+28 no están en el corpus (E.2). «C. Arias» (art. 2º) no se identifica con el
+actor Darío Arias: el corpus no lo dice (E.7). Vecinos: 1967 G a 1970 G (Octubre
+16, 2685 h6, mirados al 70 %) y 1953 G, 1954 G (Octubre 11, misma hoja); 1991 H
+(Octubre 16, 2686 h6, mirado). Fecha coherente con la numeración (E.8).
+
+A.3 ····························································
+
+FUENTE: 2695 h6 (pág. 6, sábado 2/11/1946), columna 2 al pie y columna 3 arriba.
+Versión: prev+prop para «pueblo de La Caldera» (Visto); sólo prop para
+«localidad de La Caldera» (art. 1.o), cortado en el previo («fin de q»). Línea
+de sumario: 2695 h2 (OCR previo, no mirada): «Nº 165 de Octubre 30 de 1946 —
+Acepta fianza dada a favor de un recaudador fiscal».
+FICHA: Resolución Nº 165 H, Ministerio de Hacienda, Obras Públicas y Fomento,
+Salta, Octubre 30 de 1946, Expediente N.o 18964|946. Firmante: Evaristo M. Piñón
+(Sub-Secretario a cargo de la Cartera); Es copia: Emidio Héctor Rodríguez.
+TEXTO ÍNTEGRO (vista de la hoja al 75 %; encabezado y Visto al 220 %; resolutivo
+y firmas al 200 %):
+    RESOLUCIONES / MINISTERIO DE HACIENDA
+    Resolución Nº 165 H.
+    Salta, Octubre 30 de 1946.
+    Expediente N.o 18964|946.
+    Visto este expediente al cual a fs. 1 corre el acta de fianza suscripta por
+    el señor Darío Arias a favor del señor Gerardo Guerrero, a fin de que este
+    último pueda ejercer los cargos de Receptor de Rentas y Expendedor de Guías,
+    transferencia de Cueros, Marcas y Multas Policiales del pueblo de La
+    Caldera; atento a lo informado por Dirección General de Inmuebles, Dirección
+    General de Rentas y. Contaduría General de la Provincia,
+    El Sub - Secretario de Hacienda, O. Públicas y Fomento interinamente a cargo
+    de la Cartera
+    R E S U E L V E :
+    .1.o — Acéptase la fianza que por $ 3.000.— (TRES MIL PESOS M|N.), suscribió
+    el señor Darío Arias, a favor de don Gerardo Guerrero, a fin de que este
+    último desempeñe los cargos de Receptor de Rentas y Expendedor de Guías,
+    Transferencia de Cueros, Marcas y Multas Policiales de la localidad de La
+    Caldera.
+    2.o — Tome razón Dirección General de Rentas y pase a Contaduría General a
+    sus efectos.
+    3º — Comuníquese, publíquese etc.
+    EVARISTO M. PIÑON
+    Es copia:
+    Emidio Héctor Rodríguez
+    Oficial Mayor de Hacienda O. P. y Fomento
+NOTA DE LECTURA: «Rentas y. Contaduría» lleva un punto impreso tras «y» [sic];
+«.1.o» lleva un punto impreso delante. Los dos actores vienen de barridos
+anteriores: el Dec. N° 809 H (informe 2614–2646, §A.1) designó a Gerardo
+Guerrero Receptor de Rentas de La Caldera en reemplazo de Julia R. de Regis, y
+dispuso que prestara fianza; un Darío Arias figura como Diputado Titular por La
+Caldera en la convocatoria del informe 2553–2583 (§A). Que sean las mismas
+personas es coincidencia de nombre y cargo; la resolución no lo dice. Vecinos:
+Res. N° 166 H (Octubre 30, misma hoja, columna 3); la Res. N° 164 H es del 25 de
+octubre (sumario de 2690 h2, mirado). Coherente.
+
+
+--------------------------------------------------------------------------------
+§B · VECINDAD (anillo 2 y anillo de actores)
+--------------------------------------------------------------------------------
+
+B.1 ····························································
+
+POR QUÉ SE INCLUYE: vocabulario del anillo 2 (río Mojotoro).
+FUENTE: 2686 h7 (pág. 7, martes 22/10/1946), columna 3. Versión: prev+prop.
+Línea de sumario: 2686 h2, mirada al 80 %: «2000 — Autoriza a Dirección de
+Hidráulica a formular un llamado a licitación pública».
+FICHA: Decreto Nº 2000 H, Salta, Octubre 18 de 1946, Expediente N.o 18398|1946.
+Firmantes: Lucio A. Cornejo, Juan W. Dates; Es copia: Emidio Héctor Rodríguez.
+TEXTO ÍNTEGRO (190 %):
+    Decreto Nº 2000 H.
+    Salta, Octubre 18 de 1946.
+    Expediente N.o 18398|1946.
+    Visto este expediente en el cual corren agregadas las actuaciones relativas
+    a las defensas a efectuarse en el Río Mojotoro; atento a lo solicitado por
+    Dirección General de Hidráulica,
+    El Gobernador de la Provincia
+    D E C R E T A :
+    Art. 1.o — Autorízase a Dirección General de Hidráulica a llamar a
+    licitación pública para las obras de construcción de defensas en el Río
+    Mojotoro, en base al presupuesto que corre agregado a fs. 7 de estas
+    actuaciones, por un valor de $ 17.478.06 (DIEZ Y SIETE MIL CUATROCIENTOS
+    SETENTA Y OCHO PESOS CON SEIS CENTAVO M|N.).
+    Art. 2.o — El gasto que demande el cumplimiento del presente Decreto, se
+    imputará a la partida 41 de la Ley 441.
+    Art. 3.o — Comuníquese, publíquese, etc..
+    LUCIO A. CORNEJO
+    Juan W. Dates
+    Es copia:
+    Emidio Héctor Rodríguez
+    Oficial Mayor de Hacienda O. P. y Fomento
+NOTA DE LECTURA: «CENTAVO» en singular y «etc..» con doble punto están así en el
+original. El decreto no dice en qué tramo del río se harán las defensas; el
+aviso N° 2220 (B.2) dice «(Betania)». No nombra a La Caldera. Es del mismo día
+en que el Dec. N° 2005 G deja al Vicegobernador en ejercicio (§0.12) y lo firma
+el Gobernador. Vecinos en la misma hoja, mirados al 70 %: 1997 H, 1998 H, 1999 H
+y 2001 H (Octubre 18); 2005 G y 2007 G (Octubre 18, 2686 h4). Coherente (E.8).
+El presupuesto de fs. 7 no está en el corpus (E.2).
+
+B.2 ····························································
+
+POR QUÉ SE INCLUYE: vocabulario del anillo 2 (río Mojotoro); aviso que cumple el
+Dec. N° 2000 H (B.1).
+FUENTE: primera publicación del corpus: 2692 h11 (pág. 11, martes 29/10/1946),
+columna 3 al pie, y 2692 h12, columna 1 arriba. Versión en esa hoja: prop (el
+previo corta el renglón). Repeticiones: E.6. Línea de sumario: 2693 h3, mirada
+al 70 %: «Nº 2220 — De la Dirección General de Hidráulica, para obras de
+construcción de defensas en el Río Mojotoro (Betania)».
+FICHA: Aviso Nº 2220, Ministerio de Hacienda, Obras Públicas y Fomento —
+Dirección General de Hidráulica, licitación pública, Salta, octubre 28 de 1946.
+Firmantes: Ing. Francisco Artacho (Director General de Hidráulica), Carlos
+Conedera (Secretario). «152 palabras $ 20.80 e|29|10|46 — v|15|11|46».
+TEXTO ÍNTEGRO (180 %):
+    Nº 2220 — MINISTERIO DE HACIENDA, OBRAS PUBLICAS Y FOMENTO — DIRECCION
+    GENERAL DE HIDRAULICA.
+    De conformidad con lo dispuesto por el decreto Nº 2000 del 18 de octubre de
+    1946, llámase a licitación pública para las obras de construcción de
+    defensas en el Río Mojotoro (Betania), cuyo presupuesto asciende a la suma
+    de $ 17.478,06 M|N. (DIEZ Y SIETE MIL CUATROCIENTOS SETENTA Y OCHO PESOS CON
+    CERO SEIS CENTAVOS M|N.).
+    Los pliegos de condiciones y especificaciones se hallan a disposición de los
+    interesados en la Secretaría de la Dirección General de Hidráulica, Caseros
+    1615, donde podrán ser consultados o adquiridos al precio de $ 10,00 %.
+    (DIEZ PESOS M|N.).
+    Las propuestas deberán consignarse a la misma oficina hasta el día 15 de
+    noviembre de 1946, a horas 11, las que serán abiertas en presencia del señor
+    Escribano de Gobierno y los interesados que concurran.
+    Salta, octubre 28 de 1946.
+    Ing. Francisco Artacho — Director General de Hidráulica.
+    Carlos Conedera — Secretario.
+    152 palabras $ 20.80 e|29|10|46 — v|15|11|46.
+NOTA DE LECTURA: Tras «$ 10,00» hay un signo impreso de moneda abreviada que a
+~110 ppi se ve como «%»; se transcribe así. El decreto dice «$ 17.478.06» y el
+aviso «$ 17.478,06»; es la misma cifra con otra puntuación. Betania es del
+departamento de Campo Santo según el Dec. N° 1668 G (informe 2647–2674, §B.2:
+«"BETANIA" (Campo Santo)»); este aviso no nombra el departamento. «Conedera» no
+es una variante del término. El período de publicación impreso termina después
+del final del corpus (E.6, E.10).
+
+B.3 ····························································
+
+POR QUÉ SE INCLUYE: anillo de actores (Ángel Santos Núñez, arrastrado: el Dec.
+N° 10642 G lo designó «afectado al servicio de La Caldera», informe 2514–2552,
+§A.1).
+FUENTE: 2681 h7 (pág. 7, lunes 14/10/1946), columna 3. Versión: prev+prop (el
+previo corta los renglones de la columna 3). Línea de sumario: 2681 h2 (OCR
+previo, no mirada): «1914 — Deja sin efecto el Art. 1º del decreto 1613 del 20
+de Setiembre ppdo., y designa un em[pleado]».
+FICHA: Decreto Nº 1914 G, Salta, Octubre 9 de 1946, Expediente Nº 8381|946.
+Firmantes: Lucio A. Cornejo, José T. Solá Torino; Es copia: A. Nicolás Villada.
+TEXTO ÍNTEGRO (texto al 190 %; número y firmas al 70 %):
+    Decreto Nº 1914 G.
+    Salta, Octubre 9 de 1946.
+    Expediente Nº 8381|946.
+    Vista la nota Nº 2767 de fecha 4 de octubre en curso, de Jefatura de
+    Policía; y atento a lo solicitado en la misma,
+    El Gobernador de la Provincia
+    D E C R E T A :
+    Art. 1º — Déjase sin efecto el Art. 1º del decreto Nº 1613 de fecha 20 de
+    setiembre ppdo., por el que se nombra Oficial Inspector de la Comisaría de
+    Policía Sección Primera, al señor ANGEL S. NUÑEZ.
+    Art. 2º — Nómbrase, con anterioridad al día 20 de setiembre ppdo., Oficial
+    Meritorio de la Policía de la Capital, al señor ANGEL S. NUÑEZ, con la
+    asignación mensual de $ 150.
+    Art. 3º — Comuníquese, publíquese, insértese en el Registro Oficial y
+    archívese.
+    LUCIO A. CORNEJO
+    José T. Solá Torino
+    Es copia:
+    A. Nicolás Villada
+    Oficial 7º de Gobierno, Justicia e I. Pública
+NOTA DE LECTURA: El decreto no nombra a La Caldera. Que Ángel S. Núñez sea el
+Ángel Santos Núñez del Dec. N° 10642 G es coincidencia de nombre; el corpus no
+lo dice. El Dec. N° 1613 del 20/9/1946 cae en el período del barrido 2647–2674,
+cuyo informe da a Núñez por ausente (su §B, «Ausencias del anillo de actores»);
+no se puede comprobar si ese decreto estaba en aquel corpus, porque sus
+ediciones no están en este proyecto (E.2, §F). Vecinos mirados al 70 %: 1913 G y
+1915 G (Octubre 9, misma hoja), 1916 G y 1917 G (Octubre 9, 2681 h8). Coherente.
+
+AUSENCIAS DEL ANILLO DE ACTORES. No aparecen en el corpus, en ninguna versión:
+Nicolás Ramón Oliva, Norberto Luis Zerega, Arturo Alemán, Manuel Patrón, Rosendo
+G. J. Saravia, Néstor Magno, Teófilo Reyes, Mariano Sivila, Francisco Mercado,
+Antonio Vivas, José Luis Alvarez, Santos Lázaro Barboza, Enrique García de Las
+Heras, Vicente Paúl Prieto, Francisco Mario López, Abraham Daher, Julia R. de
+Regis, Tomás Medrano, Liborio Castillo, Nicolás Mejías y Santos Sarapura. Los
+apellidos aparecen sólo en homónimos o en coincidencias de texto (E.7). Aparecen
+sólo en los actos del §A y el §B: Darío Arias y Gerardo Guerrero (A.3), Ángel S.
+Núñez (B.3). Los actores surgidos en el Dec. N° 1966 H (Silvano Murúa, Bruzzo,
+Duran, herederos de Solá, C. Arias) no aparecen fuera de él salvo en homónimos
+(E.7).
+
+--------------------------------------------------------------------------------
+§C · LIMÍTROFES (anillo 3)
+--------------------------------------------------------------------------------
+
+Sin actos que nombren jurisdicciones limítrofes con efecto sobre La Caldera
+fuera de los ya fichados. El Dec. N° 1966 H (A.2) nombra al departamento de
+Campo Santo y a su Municipalidad junto a la de La Caldera; el aviso N° 2220
+(B.2) nombra Betania. La Peña, Castañares, Tres Cerritos, Candelaria y Lagunilla
+(Capital) aparecen sólo en los límites de la Seccional Tercera (A.1). Campo
+Santo y General Güemes aparecen además en actos de registro civil, policía,
+vialidad y transporte sin relación con el término (E.2).
+
+--------------------------------------------------------------------------------
+§P · PLANOS
+--------------------------------------------------------------------------------
+
+El corpus no tiene planos ni material gráfico fuera de las viñetas de la tapa y
+el recuadro de propaganda del IV Censo General de la Nación (aviso N° 1639 s|c).
+Techo de resolución: los .jpeg de los ZIP, ~110 ppi; el §9 (pdfimages) no es
+aplicable.
+
+--------------------------------------------------------------------------------
+§D · ÍNDICE DE ENTRADAS
+--------------------------------------------------------------------------------
+
+Entr.  Edic.  Hoja         Fecha acto  Acto                          Versión
+-----  -----  -----------  ----------  ----------------------------  ---------
+A.1    2681   h8–h9 (h2)   09/10/1946  Dec. N° 1922 G                prev+prop
+A.2    2686   h5–h6 (h2)   16/10/1946  Dec. N° 1966 H (A. M.)        prev+prop
+A.3    2695   h6 (h2)      30/10/1946  Res. N° 165 H                 prev+prop
+B.1    2686   h7 (h2)      18/10/1946  Dec. N° 2000 H                prev+prop
+B.2    2692   h11–h12      28/10/1946  Aviso N° 2220 (licitación)    prop
+B.3    2681   h7 (h2)      09/10/1946  Dec. N° 1914 G                prev+prop
+
+
+--------------------------------------------------------------------------------
+§E · OBSERVACIONES
+--------------------------------------------------------------------------------
+
+E.1 NATURALEZA DE LOS ARCHIVOS Y DUPLICACIÓN
+
+27 ZIP con OCR previo, uno por edición (§0.1). Nivel 1: ningún .jpeg repetido
+por md5. Nivel 2: 52 pares de dhash ≤ 16, todos entre tapas, descartados por
+número y fecha (§0.9). Nivel 3 (misma tabla en actos distintos): los tres
+balances del corpus son de organismos o períodos distintos y no se repiten (se
+reconocen por su encabezado, que está en una sola edición cada uno). Saldos
+entre balances sucesivos (§6.4):
+- Balance N° 2170 (La Candelaria, tercer trimestre): «Saldo que pasa del 30 de
+  Junio» 1.200,02 = saldo del Resumen de junio del Balance N° 2005 (informe
+  2614–2646, E.8): COINCIDE.
+- Balance N° 2179 (Tesorería General, septiembre): el saldo inicial está impreso
+  «3.763.5» seguido de un dígito corrido e ilegible (mirado al 300 %). El total
+  de ingresos cierra con 3.763,58, que es el saldo que el Balance N° 2110 pasaba
+  a septiembre (informe 2647–2674, E.8). La coincidencia vale con esa salvedad:
+  el último dígito no se lee.
+- Balance N° 2226 (Orán, tercer trimestre): «Saldo de Junio 1946» 2.231,99. El
+  informe 2614–2646 da del Balance N° 1958 (segundo trimestre) sólo el total de
+  saldos disponibles (28.674,29), sin el saldo de caja: queda sin cotejar.
+
+E.2 COBERTURA VERIFICADA
+
+- Rango leído: las 437 hojas presentes, en las dos versiones, con las cuatro
+  pasadas; las 25 hojas «a ojos», miradas enteras.
+- Sumarios «a ojos» (11: h2 de 2676, 2677, 2678, 2682, 2685, 2686, 2687, 2688,
+  2690, 2692 y 2699), mirados al 80 % desde el título «SUMARIO».
+- Cruce por acto de las líneas de sumario (§4.7): se extrajeron del OCR previo
+  las 63 líneas de sumario que nombran policía, registro civil, jueces de paz,
+  comunas, municipalidades o rentas, y se agregaron las de escuelas, arriendos,
+  intendentes y listas vistas en los sumarios mirados. Se cruzaron con el cuerpo
+  (unión de versiones; imagen donde el OCR estaba roto):
+  Policía: 1868 G (Oficial Meritorio, General Güemes), 1870 G (cesantía del
+  Sub-Comisario de campaña Martín Canchi, sin localidad), 1871 G y 2143 G
+  (Investigaciones), 1913 G a 1917 G, 1920 G, 1946 G (Comisario Inspector de la
+  3ra. zona, Molinos), 1967 G (Santo Domingo, Rivadavia), 2021 G, 2032 G
+  (traslado del asiento de la Sub-Comisaría de «Paso de la Cruz», Anta, a «Las
+  Víboras»), 2048 G (El Tabacal), 2049 G (Orán), 2058 G (ascenso de Martín
+  Alemán, Rosario de Lerma), 2065 G (Talapampa, La Viña), 2112 G (Nogales,
+  Anta), 2116 G (Metán), 2147 G (Coronel Juan Solá, Rivadavia), 2148 G (Joaquín
+  V. González, Anta), 1922 G (§A.1), 1914 G (§B.3).
+  Registro civil: 1841 G (Río Piedras), 1867 G (Campo Santo), 1891 G (La
+  Montaña, Capital; mirado al 180 %) y 2053 G, que lo deja sin efecto, 1892 G
+  (El Galpón), 1978 G (Nazareno y Macapillo), 2117 G (Colonia Santa Rosa), 2142
+  G (El Sauzal), 2146 G (Cachi).
+  Comunas, municipalidades e intendentes: 1863 G (Angastaco), 1864 G (Comuna de
+  Cachi), 1885 G (Metán), 1886 G (Rosario de la Frontera), 1926 G (Cerrillos),
+  1945 G (Rosario de la Frontera y Angastaco), 1947 G (La Poma), 1973 G
+  (Güemes), 2072 G, 2084 G y 2145 G (Metán).
+  Rentas: 1838 H (Morillo, Rivadavia), 1957 H (Colonia Santa Rosa, Orán), 2109 H
+  (Coronel Moldes), 2125 H (recaudador fiscal, Capital), Res. 156 H
+  (Sub-Director de Rentas), Res. 165 H (§A.3).
+  Escuelas: 1840 G (El Durazno, Guachipas), 1842 G (Villa Oliva, Rivadavia),
+  1847 G (Santa Rosa, Rivadavia), escuela de «La Toma» (Rivadavia, 2679 h6).
+  Arriendos de tierras fiscales: 1937 H, 1938 H, 2040 H a 2043 H, 2137 H, 2140
+  H, 2157 H (Anta, Rivadavia, Orán).
+  Ninguno nombra a La Caldera ni a Vaqueros.
+- Extracción de destinos del cuerpo (§4.7), sobre la unión: 422 combinaciones de
+  rótulo (Comisaría, Sub-Comisaría, Registro Civil, Juez/Juzgado de Paz,
+  Receptor de Rentas, Comuna, Comisión Municipal, Municipalidad, Multas
+  Policiales, Policía de Campaña) y destino. Sólo «Sub-Comisaría de Vaqueros (La
+  Caldera)» (A.1) toca el término. Los truncados («la localidad de», «pueblo de
+  la», «de la») quedan cubiertos por la búsqueda del anillo 1 en las dos
+  versiones y por las hojas miradas.
+- Listas de localidades y lugares leídas enteras en la imagen: límites de las
+  tres Secciones de Policía (A.1); zonas, fincas y acequias del Dec. N° 1966 H
+  (A.2); Dec. N° 1941 G, sesiones extraordinarias: 52 proyectos de ley, 1º a 39º
+  en 2682 h4 (75 %) y 40º a 50º en 2682 h5 (130 %); 51º y 52º sólo por OCR de
+  las dos versiones; Dec. N° 2009 H, Plan de Obras de Vialidad 1947 (5 caminos,
+  200 %); Dec. N° 2097 H, licitación de 8 líneas de transporte (190 %: El Galpón
+  a Metán; Campo Santo a Güemes; Alemanía a San Carlos; Salta a San Lorenzo;
+  Salta a Guachipas; Salta a Cerrillos; Saucelito a Colonia Santa Rosa; Tartagal
+  a San Pedrito). Ninguna nombra a La Caldera ni a Vaqueros.
+- Discrepancias residuales del cotejo sumario/cuerpo: ninguna (§0.8).
+- 2695 h9, columna 2: impresión desvaída, mirada con -normalize al 150 %; se
+  reconocen los avisos N° 2177 (Rosendo Alzogaray, «Chivo Huerto», Rivadavia) y
+  N° 2176 (Silveria Aquino de Clemente, El Barrial, San Carlos), legibles en
+  otras ediciones (2693 h9, 2699 h11). La ausencia del término en esa columna
+  descansa en esas otras publicaciones.
+
+DOCUMENTOS CITADOS Y NO ACOMPAÑADOS
+- Decreto N° 1654 H del 23/9/1946 (río Rosario de la Frontera u Horcones),
+  citado por el Dec. N° 1966 H: no está en el corpus (buscado «1654» con y sin
+  punto en las dos versiones: sólo en la cita) ni en el informe 2647–2674, cuyo
+  período lo incluye.
+- Cuadro de distribución de fs. 28 e informe de fs. 20 a 28 de la Dirección
+  General de Hidráulica (Dec. N° 1966 H): no publicados.
+- Presupuesto de fs. 7 de las defensas del río Mojotoro (Dec. N° 2000 H) y
+  pliegos del aviso N° 2220: no publicados.
+- Decreto N° 1613 del 20/9/1946, citado por el Dec. N° 1914 G: no está en el
+  corpus (buscado «1613»: sólo en la cita y su línea de sumario). Su período
+  corresponde al barrido 2647–2674 (§B.3, §F).
+- Nota N° 2767 (4/10/1946) de Jefatura de Policía (Dec. N° 1914 G): no
+  publicada.
+- Acta de fianza de fs. 1 del Expte. N° 18964|946 (Res. N° 165 H): no publicada.
+- Reglamento de Irrigación del Departamento de Campo Santo del 16/11/1886 (Dec.
+  N° 1966 H): no acompañado.
+- Ley nacional N° 12.868 (feriado del 17 de octubre) y decreto nacional del
+  17/10/1946 (feriado del día): citados por los Decs. N° 1974 G y 2007 G; no
+  acompañados.
+- Citados en las notas, no por los actos: Dec. N° 809 H (informe 2614–2646,
+  §A.1), Dec. N° 10642 G (informe 2514–2552, §A.1), Dec. N° 1668 G (informe
+  2647–2674, §B.2).
+
+E.3 EDICIONES Y PÁGINAS SIN MENCIÓN
+
+- Sin mención del término ni de actores: todas las ediciones salvo 2681 (A.1,
+  B.3), 2686 (A.2, B.1), 2692 a 2701 (aviso N° 2220, B.2) y 2695 (A.3).
+- Páginas declaradas y ausentes (7, pares finales): 2676 p.22, 2678 p.18, 2692
+  p.14, 2693 p.16, 2694 p.16, 2696 p.22, 2700 p.14. No leídas; que estuvieran en
+  blanco es inferencia.
+- Hojas «a ojos» no miradas: ninguna.
+- 2695 h9, columna 2: legible sólo en parte (E.2).
+
+E.4 FIRMAS Y SELLOS
+
+Los actos del §A y el §B no llevan sellos. Las firmas se leyeron impresas en la
+imagen (Cornejo, Solá Torino, Dates, Piñón, Villada, Rodríguez, Artacho,
+Conedera). Cambio de firmante del Poder Ejecutivo: §0.12.
+
+E.5 CORTES DE PÁGINA RECONSTRUIDOS
+
+- A.1: el Dec. N° 1922 G empieza al pie de la columna 2 de 2681 h8, ocupa la
+  columna 3 y termina en la columna 1 de 2681 h9 (arts. 6º y 7.o y firmas).
+- A.2: el Dec. N° 1966 H empieza en la columna 2 de 2686 h5, ocupa la columna 3
+  y termina en la columna 1 de 2686 h6.
+- A.3: la Res. N° 165 H pasa del pie de la columna 2 a la cabeza de la columna 3
+  de 2695 h6.
+- B.2: el aviso N° 2220 pasa del pie de 2692 h11 a la cabeza de 2692 h12.
+- Tablas: el Balance N° 2179 ocupa 2683 h18 a h20; el Balance N° 2226, 2694 h14
+  (Debe) y h15 (Haber); la Ley N° 761 empieza en 2676 h5 y su tabla está en h6;
+  la lista del Dec. N° 1982 G pasa de 2685 h8 a h9.
+
+E.6 RÉGIMEN DE REPETICIÓN
+
+Aviso N° 2220 (B.2), «e|29|10|46 — v|15|11|46»: cuerpo en 10 ediciones, en todas
+con su línea de sumario. Versión que lee «Mojotoro» en el cuerpo: 2692 h11 prop;
+2693 h13 prev+prop; 2694 h10 prop; 2695 h13 prop; 2696 h21 prev+prop; 2697 h14
+prop; 2698 h12 prev+prop; 2699 h15 prev; 2700 h13 prev+prop; 2701 h10 prop
+(«mojptoro», laxa). El previo corta el renglón en 2692, 2694, 2695, 2697 y 2701.
+Ninguna hoja depende de co-ocurrencia. El período sigue después del final del
+corpus (9/11); diez ediciones del 29/10 al 9/11 es coherente con el período.
+Otros avisos repetidos que tocan las búsquedas (E.7): sucesión de Francisco
+Aráoz Castellanos (N° 2190), posesión de «Paso del Durazno» (Metán, N° 2172),
+posesión con colindante Estela Viñuales de Isasmendi (2699 a 2701), licitación
+de sifones en el Río Blanco y arroyo Laxi de Payogasta (N° 2221), posesiones N°
+2177 y 2176, sucesión de Margarita Oliva de Matorras, asambleas de sociedades
+con la fórmula «en reemplazo de».
+
+E.7 FALSOS POSITIVOS Y FALSOS NEGATIVOS
+
+Falsos positivos (leído el contexto de cada uno):
+- «motores y calderas»: capítulo 15º del Balance N° 2226 de la Municipalidad de
+  Orán (2694 h14, prev+prop), ya juzgado.
+- Del OCR propio: «caldos» por «caídos» (2679 h2, h5),
+  «recalda»/«urecalda»/«secalda» por «recaída» (2680 h5, 2689 h6, 2690 h15, 2695
+  h12, 2696 h20, 2699 h13), «ubicaldo» por «ubicado» (2686 h14), «pacalda» (2691
+  h10, basura de una hoja mal leída).
+- Difusa: «caderias» por «mercaderías» (2678 h14 prev; 2681 h21 prop), «caderas»
+  (2694 h11 prop, contrato social mal leído), «alder» = «C. Alderete», juez
+  firmante de un edicto (2688 h14).
+- Anillo 2: Castellanos (sucesión de Francisco Aráoz Castellanos, N° 2190,
+  repetida; Silvano Santiago Castellanos y Teresa Castillo, casa fiscal de la
+  Capital, Dec. N° 2055 H; Franciniano Castellanos, colindante; Miguel Ángel
+  Gallo Castellanos, Dec. N° 1995 H; «Castellanos» como variante del camino de
+  Lumbrera a Rivadavia, Dec. N° 2009 H). El Durazno (escuela de El Durazno,
+  Guachipas, Dec. N° 1840 G; «Paso del Durazno», Metán, aviso repetido).
+  Isasmendi (Amalia Lucía Isasmendi, 2677 h8; Estela Viñuales de Isasmendi,
+  colindante). Murúa (Marios Murúa, depositario judicial, 2683 h17); Silvano
+  Murúa es del §A. Chaile (Camilo Chaile, querellante, 2689 h14). Los Nogales /
+  Nogales (Sub-Comisaría de Nogales, Anta, Dec. N° 2112 G). Río Blanco (sifones
+  de Payogasta, Cachi, aviso N° 2221). Todos apellidos o lugares de otros
+  departamentos.
+- Anillo de actores (homónimos): Arias (Ricardo R. Arias, secretario judicial;
+  Raúl E. Arias Alemán; José M. Arias Uriburu; Miguel Ángel Arias Figueroa; Luis
+  F. Arias; Arias López; Lucas Francisco Javier Arias, Dec. N° 1991 H; Otilde
+  del Carmen Fernández Arias, Dec. N° 1867 G; «C. Arias», Dec. N° 1966 H, no
+  identificado); Alemán (Amadeo Alemán, remate; Oscar M. Aráoz Alemán; Martín
+  Alemán, Rosario de Lerma, Dec. N° 2058 G); Patrón (Néstor y Roberto Patrón
+  Costas; José M. Risso Patrón); Saravia (José María Saravia; Pedro Saravia
+  Cánepa; David Saravia Castro; Martín Saravia; Lía Saravia de Escobar; Adolfo
+  Saravia Valdez); Oliva (Margarita Oliva de Matorras; Cecilio Oliva; Carlos
+  Oliva Aráoz; Villa Oliva, Rivadavia); Núñez (Raymunda Núñez, Balance N° 2170;
+  José Máximo Núñez; María Clotilde Franco de Núñez); Reyes (Agustina Reyes de
+  Marocco; Romelia Cáceres de Reyes; Armando E. Reyes); Álvarez (Álvarez
+  Cuéllar; Timoteo Álvarez; Sigifredo José Álvarez); Castillo (Alcalá-Zamora y
+  Castillo; Teresa Castillo); Barboza (Saturnino Barboza, cabo de Guardia
+  Cárcel, Dec. N° 2033 G, ya juzgado); Mercado (mercado municipal); «regis» en
+  «registro»; «prieto» y «heras» (2694 h11, 2696 h20, prop, basura). Bruzzo:
+  José Atilio Bruzzo, contratista (2686 h7, 2691 h5); que sea el regante Bruzzo
+  del Dec. N° 1966 H no lo dice el corpus.
+- Números arrastrados: 318, 320, 324, 325, 455, 539, 756, 809, 956, 979 =
+  importes, fojas, calles, artículos de códigos, la Sentencia N° 539 de la Corte
+  y listas; 2010 = Dec. N° 2010 H (21/10/1946) y la nota N° 2010, no el edicto
+  N° 2010.
+- Fórmulas de reemplazo ajenas: Juan Carlos Pérez (2675 h4); Manuel Ernesto
+  Bavio (2677 h7); Luis Guillermo Liendro (2681 h10); Rafael José López (2685
+  h12); Francisco Offredi (Joaquín V. González, Dec. N° 2148 G); Juan F. A.
+  Torres (Dec. N° 2143 G); asambleas de sociedades (Urrestarazu, Manero y
+  otros).
+Falsos negativos:
+- OCR previo, por columna perdida: la segunda mención de la Res. N° 165 H
+  («localidad de La Caldera»); la columna 3 del Dec. N° 1966 H y del Dec. N°
+  1922 G (el término se conservó en otras líneas); «Mojotoro» en cinco
+  publicaciones del aviso N° 2220.
+- OCR propio: «mojptoro» (2701 h10); no lee el término en el aviso N° 2220 de
+  2699 h15. En la Res. N° 165 H lee «miltas» por «multas».
+- Ninguna mención del término depende de una sola versión, salvo la segunda de
+  la Res. N° 165 H (sólo prop, confirmada en la imagen).
+
+E.8 FIDELIDAD NUMÉRICA
+
+Todas las cifras son de OCR (previo o propio) y se verificaron en la imagen
+salvo donde se dice; ninguna proviene de texto nativo.
+
+Tablas encontradas. Se buscaron por las hojas «a ojos», por palabras de cabecera
+(«balance», «resumen del movimiento», «debe», «haber») en las dos versiones,
+excluyendo antes el recuadro fijo «A LAS MUNICIPALIDADES», y por el recuento de
+cifras con decimales por hoja (las 45 hojas más cargadas del previo). Se miró la
+hoja anterior y la siguiente de cada tabla.
+
+- Balance N° 2179, Contaduría General, «Resumen del movimiento que ha tenido
+  Tesorería General de la Provincia desde el 1º al 30 de setiembre de 1946»
+  (2683 h18 a h20), recalculado entero en recortes a 1,15× con -normalize.
+  Ingresos: 15 renglones de la columna de totales (saldo del mes de agosto
+  3.763,5[ilegible]; Cálculo de Recursos 1.025.448,66; Cuentas Especiales
+  18.925,15; Valores a devolver 18.249,25; Pagos por Presupuesto 2.556,74;
+  Valores a reintegrar 1.600,40; Fondos disponibles 1.368.925,64; Fondos con
+  afectación especial 63.498,90; Recursos no presupuestados de reparticiones
+  autárquicas 4.255,98; Obligaciones a cobrar 104,50; Recursos no presupuestos
+  119,—; Reparticiones autárquicas 430.752,92; Gobierno de la Nación, Letras de
+  Tesorería 488.750,—; Títulos Empréstito Ley 712 304.243,58; Devoluciones FF.
+  CC. 692,70): los 14 legibles suman 3.728.123,42; el total impreso 3.731.887,—
+  cierra con un saldo de 3.763,58 (inferencia sobre el dígito ilegible). Todos
+  los subtotales CIERRAN. Egresos: 13 renglones = 3.731.887,00, igual al total
+  impreso; todos los subtotales CIERRAN. Saldo en caja que pasa a octubre:
+  3.506,77. Rótulos sin cifra: en «Cuentas Especiales», «Obras Hospitalarias» y
+  «Sueldos Renunciados» comparten una cifra (34.980,42); en «Valores a
+  devolver», «Sueldos y Varios Devueltos» no tiene cifra (6 rótulos, 5 cifras).
+  «Gobierno de la Nación — Exprop. Plaza de Arma» [sic]. Firman Rafael del Carlo
+  y Manuel L. Albeza (Salta, 9 de octubre de 1946); aprobación de Juan W. Dates,
+  «Despacho, octubre 11 de 1946».
+- Balance N° 2226, Municipalidad de la Ciudad de Orán, tercer trimestre de 1946
+  (2694 h14–h15, al 130–140 % con -normalize). Debe: 25 capítulos de ingresos
+  presupuestados = 40.784,84, CIERRA (la lista salta el capítulo 23º); otros
+  ingresos 4.494,36 y bienes raíces 507,60; entradas 45.786,80, CIERRA; bancos
+  49.565,61, CIERRA; total 97.584,40, CIERRA; saldo disponible 23.687,67,
+  CIERRA. Haber: egresos presupuestados, 14 renglones = 33.526,41 (la lista
+  salta el Inciso 11 — Item 12); otros egresos, 10 renglones = 15.325,13;
+  movimiento de capitales 1.921,88; salidas 50.773,42; «Banco Provincial de
+  Salta - Suc. Orán $ 45.770.45» es el subtotal de los dos renglones siguientes
+  (45.590,45 y 180,—); total 97.584,40: todo CIERRA. «Irrigación 1092.20» y «10
+  866.66» sin punto de miles. Firman Salvador Valeri (Intendente), Ricardo
+  Marsille, John Farberd Smith y Pedro Revuelto (Orán, 10 de octubre de 1946).
+- Balance N° 2170, Municipalidad de La Candelaria, tercer trimestre de 1946
+  (2681 h21, al 150–170 % con -normalize). 23 renglones de importe: julio
+  1.286,02 y 1.286,02; agosto 1.258,29 y 1.258,29; septiembre 1.278,24 y
+  1.278,24; resumen 1.278,24 − 81,— = 1.197,24: CIERRAN. El Resumen toma sólo
+  septiembre. «hasta hasta el día» [sic]. Firman J. Y. Arévalo (Interventor
+  Municipal) y D. Sanguino (Secretario).
+- Ley N° 761, presupuesto de la Legislatura (2676 h6, al 72 % y 170 %). Inciso
+  I, Item 1: 500 + 450 + 350 + 300 + 275 + 225 = 2.100; el total impreso dice
+  2.325 (y 27.900 anual = 2.325 × 12): NO CIERRA por 225. El Ayudante Mayor
+  figura con 2 empleados, sueldo 225 y mensual 225; que el total cierre con un
+  mensual de 450 es inferencia. El resto de la tabla (Incisos I a IV, 8
+  subtotales) CIERRA. No se corrige (E.9).
+- Dec. N° 2009 H, Plan de Obras de Vialidad 1947 (2688 h5, 200 %): 731.800,00 +
+  525.752,15 + 663.170,17 + 712.663,70 + 196.592,21 = 2.829.978,23; el total
+  impreso dice 2.830.058,23: NO CIERRA por 80,00 (cifras releídas). Importes
+  anuales: 1.180.000,00, CIERRA. No se corrige (E.9).
+- Dec. N° 1966 H (A.2): 1123 / 760 = 1,478 (impreso 1,46); 236 / 46 = 5,130
+  (impreso 5,12); 1196 / 7057 = 0,169 (impreso 0,16). Se declaran; no se
+  corrigen.
+- Dec. N° 1982 G (2685 h8–h9, 150 %): 7 renglones = 50,20, CIERRA, y los
+  productos unitarios cierran. Dec. N° 2078 G (2693 h5, 140 %): 4 renglones =
+  26.890,50, CIERRA. Dec. N° 2156 H (2700 h5, 72 %): 129,30 + 87,50 = 216,80 y
+  99,55 + 117,25 = 216,80, CIERRAN.
+- Listas sin totales: precios máximos de afrecho (Dec. N° 1862 G, 2677 h4), de
+  materiales de construcción (Dec. N° 1954 G, 2685 h5–h6); escalafón de sueldos
+  del Banco Provincial (Ley N° 759, 2676 h4–h5).
+
+Fecha contra numeración (serie común G/H, §0.13), vecinos mirados:
+- Dec. N° 1914 G y Dec. N° 1922 G (9/10): 1913 G, 1915 G a 1917 G, 1920 G, 1921
+  G, 1923 G a 1927 G (9/10). Coherente.
+- Dec. N° 1966 H (16/10): 1967 G a 1970 G (16/10), 1953 G y 1954 G (11/10), 1991
+  H (16/10). Coherente. No se miraron 1963 H a 1965.
+- Dec. N° 2000 H (18/10): 1997 H, 1998 H, 1999 H, 2001 H, 2005 G y 2007 G
+  (18/10). Coherente.
+- Res. N° 165 H (30/10): Res. N° 166 H (30/10) y Res. N° 164 H (25/10).
+  Coherente.
+
+E.9 CONTRADICCIONES SIN CONCILIAR
+
+- Ley N° 761: el total del Inciso I, Item 1 (2.325) no es la suma de sus
+  renglones (2.100).
+- Dec. N° 2009 H: el total de coparticipación federal (2.830.058,23) no es la
+  suma de sus renglones (2.829.978,23).
+- Dec. N° 1966 H: las dotaciones impresas no son el cociente exacto de sus
+  datos; el art. 6º dice «la Municipalidad mencionada» tras nombrar dos.
+- Dec. N° 2007 G: el decreto nacional del 17 de octubre declara feriado «el día
+  de la fecha»; el sumario (2686 h2, mirado) dice «feriado del día 18».
+- Aviso N° 2220: el decreto que lo ordena dice «$ 17.478.06» y el aviso «$
+  17.478,06» (misma cifra, otra puntuación).
+
+E.10 LÍMITE TEMPORAL Y MATERIAL
+
+Ediciones N° 2675 (5/10/1946) a 2701 (9/11/1946). Material: los .jpeg de los ZIP
+(~110 ppi) y dos capas de OCR. Quedan fuera: las 7 páginas pares finales
+ausentes; los días sin edición (12/10, 17 y 18/10, 1/11); las publicaciones del
+aviso N° 2220 posteriores al 9/11; el resultado de la licitación de defensas del
+río Mojotoro (apertura el 15/11); los anexos del Dec. N° 1966 H; el Dec. N° 1613
+del 20/9/1946 y el Dec. N° 1654 H del 23/9/1946, del período anterior.
+
+
+--------------------------------------------------------------------------------
+§F · CORRECCIÓN A LA RÚBRICA
+--------------------------------------------------------------------------------
+
+F.1 §5.1 (anillo de actores). Buscar a cada actor también por la inicial del
+    segundo nombre: el Dec. N° 1914 G escribe «ANGEL S. NUÑEZ», que la búsqueda
+    laxa de «Ángel Santos Núñez» (hasta tres caracteres entre nombre y apellido)
+    no encuentra; aquí lo encontró la búsqueda por apellido suelto. Según su
+    §2.3, el informe 2647–2674 buscó por apellido suelto sólo Alemán, Patrón,
+    Guerrero, Castillo y Regis, y dio al actor por ausente mientras el Dec. N°
+    1613 (20/9/1946), que lo nombraba, caía en su período. Si ese decreto estaba
+    en aquel corpus es inferencia no verificable. Regla: patrón «nombre +
+    inicial + apellido» y apellido suelto para todo actor.
+
+F.2 §6.4 (saldos entre balances sucesivos). Un saldo inicial con el último
+    dígito ilegible no impide el cotejo si el total cierra: se declara la cifra
+    legible, se dice qué dígito cierra el total y se rotula la coincidencia como
+    inferencia (Balance N° 2179 contra N° 2110). Pedir que cada informe
+    transcriba, de todo balance municipal, también el saldo de caja y no sólo el
+    total de saldos disponibles (el cotejo del Balance N° 2226 de Orán quedó sin
+    hacer por eso).
+
+F.3 §4.1 (encontrar las tablas). Los decretos con listas de obras, compras o
+    precios dentro del cuerpo (Plan de Obras de Vialidad, Dec. N° 2009 H;
+    provisiones de los Decs. N° 1982 G y 2078 G) no son «balances» y el recuento
+    de cifras con decimales los encuentra sólo si tienen muchas cifras. Agregar
+    a la búsqueda de cabeceras «total», «totales», «importe total» y «suma», y
+    recalcular toda tabla con total impreso.
+
+F.4 §2.5bis (feriados y calendario). Un feriado puede estar declarado en un
+    decreto de adhesión con fecha anterior al día (Dec. N° 1974 G del 16/10 para
+    el 17/10) o posterior al decreto nacional que cita (Dec. N° 2007 G). Buscar
+    también «Día del Pueblo», «adherir» y «adhiere» junto con «feriado».
+
+F.5 §8, regla 15 (numeración). Tercer corpus consecutivo con serie común G/H
+    (1827 a 2168, octubre–noviembre de 1946). Se mantiene la regla de medirla en
+    cada corpus.
+
+F.6 §2.3 (impresión desvaída). Una columna casi ilegible en la imagen no es
+    columna perdida del OCR: ninguna versión la lee y no se recupera con OCR. Se
+    mira con -normalize y se busca el mismo aviso en otras ediciones; la
+    ausencia del término en esa columna se declara apoyada en esas otras
+    publicaciones (2695 h9).
+
+F.7 §3.6bis (OCR vivo o muerto). Se repitió el patrón: vivo al segundo turno (el
+    .tmp era la hoja en curso), muerto al tercero con 360 de 437 hojas. Sin
+    cambios.
+
+
+--------------------------------------------------------------------------------
+RECUENTO
+--------------------------------------------------------------------------------
+
+Archivos: 27 (ZIP con extensión .pdf). Documentos reales: 27 ediciones del
+Boletín Oficial, sin anexos.
+Hojas: 437 presentes; 444 páginas declaradas; 7 ausentes (pares finales).
+OCR propio: 437 hojas; media 78,3; publicables 3; a verificar 409; a ojos 25.
+Hojas leídas con los ojos (enteras o en la parte pertinente): las 25 «a ojos»;
+2676 h5; 2677 h4; 2678 h5; 2681 h7, h8, h9; 2682 h4, h5; 2683 h20; 2685 h6, h7,
+h8, h9, h22; 2686 h4, h5, h6, h7; 2688 h5; 2692 h11, h12; 2693 h2, h3, h5; 2694
+h14; 2695 h3, h6, h9; 2697 h4; 2680 h16 y 2690 h16 (colofón); las 27 tapas
+(franjas de número y fecha, y recuadro «PODER EJECUTIVO»); las 7 últimas hojas
+de las ediciones incompletas (encabezado).
+Tablas leídas con los ojos y recalculadas: 3 balances (N° 2170, 2179 y 2226:
+cierran; en el N° 2179 un dígito del saldo inicial es ilegible); 2 tablas que no
+cierran (Ley N° 761, por 225; Plan de Obras del Dec. N° 2009 H, por 80,00); 3
+listas de provisiones en decretos (cierran); 3 listas sin totales.
+Planos: 0.
+Entradas: §A 3; §B 3; §C 0.
+
+================================================================================
+
