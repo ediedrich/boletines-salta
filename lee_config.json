@@ -1,0 +1,3156 @@
+{
+ "version": "2026-09-22",
+ "hasta": 1932,
+ "tesseract": "tesseract",
+ "lang": "spa",
+ "psm": "3",
+ "dpi": 300,
+ "anillo1": [
+  "caldera",
+  "calderilla",
+  "calderrilla"
+ ],
+ "anillo2": [
+  "vaqueros",
+  "yacones",
+  "wierna",
+  "mojotoro",
+  "siancas",
+  "trancas",
+  "angostura",
+  "lesser",
+  "castellanos",
+  "gallinato",
+  "campo alegre",
+  "cornisa",
+  "mesa redonda",
+  "durazno",
+  "guaranguay",
+  "santa rufina",
+  "cuchimayo",
+  "san alejo",
+  "chunas",
+  "bandurrias",
+  "murua",
+  "holleada",
+  "chaile",
+  "pacara",
+  "teodolinda",
+  "isasmendi",
+  "quintin",
+  "nogales",
+  "el cajon",
+  "manzano",
+  "canada oeste",
+  "lagunilla",
+  "rio blanco",
+  "betania",
+  "las mesadas",
+  "villar urquiza",
+  "entre rios",
+  "potrero de castillo",
+  "senda de las animas",
+  "angosto de arrieta",
+  "angosto de arias",
+  "la despensa",
+  "despenza",
+  "los porongos",
+  "penones",
+  "chalchanio",
+  "chalcanio",
+  "potrero de valencia",
+  "potrero de gallinato",
+  "gallinatos",
+  "quitilipe",
+  "queceria",
+  "bandera angosta",
+  "mojotorillo",
+  "chaguadero",
+  "cerro nevado",
+  "angostura de arias",
+  "estacion mojotoro",
+  "sauces",
+  "las viboras",
+  "canada seca",
+  "los pinones",
+  "tabacal",
+  "pelada muerta",
+  "loma bola",
+  "chalchamo",
+  "acheral",
+  "achejal",
+  "penales",
+  "challe",
+  "getsmani",
+  "pirguas",
+  "potrero gallinato",
+  "santa gertrudis",
+  "santa getrudis",
+  "pucheta",
+  "yugra",
+  "yufra",
+  "burgos de yugra",
+  "toconas",
+  "aramayo",
+  "mamani",
+  "apaza",
+  "condori",
+  "chalchalnio",
+  "potrero de castilla",
+  "tacones",
+  "angosto",
+  "corral de barrancas",
+  "calchanio",
+  "despensilla",
+  "el churcal",
+  "el monte",
+  "las garrapatas",
+  "el bordo",
+  "mojotorito",
+  "tunel",
+  "las lagunas",
+  "porongos",
+  "mesadas",
+  "queseria",
+  "parroquia",
+  "cachanio",
+  "corral de barranca",
+  "el acheral",
+  "el monte las garrapatas",
+  "arroyo castellanos",
+  "quebrada de lesser",
+  "rio vaqueros",
+  "cerro de buena vista",
+  "rio de wierna",
+  "las nieves",
+  "ceival",
+  "cerro escalante",
+  "campo belgrano",
+  "mesada",
+  "churcal",
+  "el monte de las garrapatas",
+  "despensa",
+  "el borde",
+  "severino",
+  "potrerillo",
+  "rio castellanos",
+  "cachinio",
+  "campo alegie",
+  "los sauces",
+  "angostura de don daniel linares",
+  "helvecia",
+  "higueritas",
+  "mosquera",
+  "los matos",
+  "monte de las garrapatas",
+  "nogalito",
+  "canada ancha",
+  "villa urquiza",
+  "san jose",
+  "potrero del gallinato",
+  "lomas peladas",
+  "antilla",
+  "abra la sierra",
+  "santa rufiea",
+  "los cedros",
+  "cedros",
+  "cerro de la inga",
+  "miquicho",
+  "la choza",
+  "el amancay",
+  "los jacones",
+  "jacones",
+  "san jose de la caldera",
+  "arroyo de la choza",
+  "puente de vaqueros",
+  "los yacones",
+  "castanares",
+  "el paraiso",
+  "punta de agua",
+  "canada de la iglesia",
+  "mesada del panteon",
+  "la laguna",
+  "morro del sunchal"
+ ],
+ "actores": [
+  [
+   "teofilo",
+   "reyes",
+   1946,
+   2465
+  ],
+  [
+   "mariano",
+   "sivila",
+   1946,
+   2465
+  ],
+  [
+   "francisco",
+   "mercado",
+   1946,
+   2465
+  ],
+  [
+   "antonio",
+   "vivas",
+   1946,
+   2465
+  ],
+  [
+   "leonor",
+   "vico gimena",
+   1946,
+   2465
+  ],
+  [
+   "nicolas",
+   "vico gimena",
+   1946,
+   2465
+  ],
+  [
+   "liborio gerardo",
+   "guerrero",
+   1946,
+   2465
+  ],
+  [
+   "nicolas ramon",
+   "oliva",
+   1946,
+   2514
+  ],
+  [
+   "angel santos",
+   "nunez",
+   1946,
+   2514
+  ],
+  [
+   "norberto luis",
+   "zerega",
+   1946,
+   2514
+  ],
+  [
+   "arturo",
+   "aleman",
+   1946,
+   2514
+  ],
+  [
+   "manuel",
+   "patron",
+   1946,
+   2514
+  ],
+  [
+   "rosendo",
+   "saravia",
+   1946,
+   2514
+  ],
+  [
+   "nestor",
+   "magno",
+   1946,
+   2514
+  ],
+  [
+   "roberto clemente",
+   "suarez",
+   1946,
+   2514
+  ],
+  [
+   "jose luis",
+   "alvarez",
+   1946,
+   2553
+  ],
+  [
+   "dario",
+   "arias",
+   1946,
+   2553
+  ],
+  [
+   "santos lazaro",
+   "barboza",
+   1946,
+   2553
+  ],
+  [
+   "enrique",
+   "garcia de las heras",
+   1946,
+   2553
+  ],
+  [
+   "vicente paul",
+   "prieto",
+   1946,
+   2553
+  ],
+  [
+   "enrique alejandro",
+   "pfister",
+   1946,
+   2584
+  ],
+  [
+   "francisco mario",
+   "lopez",
+   1946,
+   2584
+  ],
+  [
+   "armando",
+   "delgado",
+   1946,
+   2584
+  ],
+  [
+   "tomas",
+   "medrano",
+   1946,
+   2584
+  ],
+  [
+   "pedro",
+   "arevalo",
+   1946,
+   2584
+  ],
+  [
+   "gumersindo",
+   "puca",
+   1946,
+   2584
+  ],
+  [
+   "abraham",
+   "daher",
+   1946,
+   2614
+  ],
+  [
+   "julia",
+   "regis",
+   1946,
+   2614
+  ],
+  [
+   "gerardo",
+   "guerrero",
+   1946,
+   2614
+  ],
+  [
+   "liborio",
+   "castillo",
+   1946,
+   2614
+  ],
+  [
+   "nicolas",
+   "mejias",
+   1946,
+   2614
+  ],
+  [
+   "santos",
+   "sarapura",
+   1946,
+   2614
+  ],
+  [
+   "silvano",
+   "murua",
+   1946,
+   2675
+  ],
+  [
+   "jose atilio",
+   "bruzzo",
+   1946,
+   2675
+  ],
+  [
+   "carlos",
+   "ferrari sosa",
+   1946,
+   2702
+  ],
+  [
+   "carlos",
+   "ferrary sosa",
+   1946,
+   2730
+  ],
+  [
+   "ramon rosa",
+   "tapia",
+   1946,
+   2702
+  ],
+  [
+   "marko",
+   "vranjes",
+   1946,
+   2702
+  ],
+  [
+   "juan moises",
+   "flores",
+   1946,
+   2730
+  ],
+  [
+   "jose",
+   "godoy",
+   1946,
+   2730
+  ],
+  [
+   "delfin",
+   "chocobar",
+   1946,
+   2730
+  ],
+  [
+   "segundo",
+   "vega",
+   1946,
+   2730
+  ],
+  [
+   "adolfo",
+   "vidal",
+   1908
+  ],
+  [
+   "abelardo",
+   "figueroa",
+   1908
+  ],
+  [
+   "carlos",
+   "murua",
+   1908
+  ],
+  [
+   "augusto",
+   "rejis",
+   1908
+  ],
+  [
+   "escolastico",
+   "aparicio",
+   1908
+  ],
+  [
+   "odorico",
+   "diaz",
+   1908
+  ],
+  [
+   "emilio",
+   "fressart",
+   1908
+  ],
+  [
+   "juan",
+   "chuchuy",
+   1908
+  ],
+  [
+   "angel",
+   "fernandez",
+   1909
+  ],
+  [
+   "silvano j.",
+   "murua",
+   1909
+  ],
+  [
+   "rafael",
+   "usandivaras",
+   1909
+  ],
+  [
+   "jacinto",
+   "guerrero",
+   1909
+  ],
+  [
+   "belisario",
+   "benitez",
+   1909
+  ],
+  [
+   "carlos",
+   "matienzo",
+   1909
+  ],
+  [
+   "augusto",
+   "regis",
+   1909
+  ],
+  [
+   "daniel",
+   "linares",
+   1909
+  ],
+  [
+   "genaro",
+   "molina",
+   1909
+  ],
+  [
+   "adolfo",
+   "agote",
+   1909
+  ],
+  [
+   "julio",
+   "mercado",
+   1909
+  ],
+  [
+   "francisco h.",
+   "leeds",
+   1909
+  ],
+  [
+   "guillermo",
+   "haaton",
+   1909
+  ],
+  [
+   "teodoro",
+   "reyes",
+   1909
+  ],
+  [
+   "liborio",
+   "guerrero",
+   1909
+  ],
+  [
+   "livorio",
+   "guerrero",
+   1909
+  ],
+  [
+   "modesto",
+   "mantilla",
+   1909
+  ],
+  [
+   "zacarias",
+   "maidana",
+   1909
+  ],
+  [
+   "abraham",
+   "fernandez",
+   1909
+  ],
+  [
+   "silverio",
+   "caceres",
+   1909
+  ],
+  [
+   "marcelo",
+   "lamas",
+   1909
+  ],
+  [
+   "victoriano",
+   "vivero",
+   1909
+  ],
+  [
+   "benjamin",
+   "lopez",
+   1909
+  ],
+  [
+   "andres v.",
+   "matienzo",
+   1909
+  ],
+  [
+   "abdon",
+   "choque",
+   1909
+  ],
+  [
+   "hector",
+   "echenique",
+   1909
+  ],
+  [
+   "higinio",
+   "juarez",
+   1909
+  ],
+  [
+   "dario",
+   "moya",
+   1909
+  ],
+  [
+   "laureano",
+   "quipildor",
+   1909
+  ],
+  [
+   "benancio",
+   "ruiloba",
+   1909
+  ],
+  [
+   "david",
+   "segovia",
+   1909
+  ],
+  [
+   "antonio",
+   "vera",
+   1909
+  ],
+  [
+   "miguel",
+   "ceballos",
+   1909
+  ],
+  [
+   "daniel",
+   "arambulo",
+   1909
+  ],
+  [
+   "desiderio",
+   "gumiel",
+   1909
+  ],
+  [
+   "camilo",
+   "caceres",
+   1909
+  ],
+  [
+   "juan",
+   "chuichui",
+   1909
+  ],
+  [
+   "lucas",
+   "molina",
+   1909
+  ],
+  [
+   "jose manuel",
+   "alfaro",
+   1909
+  ],
+  [
+   "laureano",
+   "catacata",
+   1909
+  ],
+  [
+   "manuel",
+   "nunez de la rosa",
+   1909
+  ],
+  [
+   "macedonio",
+   "benitez",
+   1909
+  ],
+  [
+   "justo r.",
+   "aguilar",
+   1909
+  ],
+  [
+   "walter",
+   "hesling",
+   1909
+  ],
+  [
+   "susana",
+   "aguilera",
+   1909
+  ],
+  [
+   "camilo",
+   "caseres",
+   1910
+  ],
+  [
+   "vicente",
+   "burgos",
+   1910
+  ],
+  [
+   "jose m.",
+   "alfaro",
+   1910
+  ],
+  [
+   "rufino",
+   "lozano",
+   1910
+  ],
+  [
+   "jose miguel",
+   "rauch",
+   1910
+  ],
+  [
+   "jesus",
+   "ramirez",
+   1910
+  ],
+  [
+   "victorino",
+   "viveros",
+   1910
+  ],
+  [
+   "antonio",
+   "maglioni",
+   1910
+  ],
+  [
+   "silverio",
+   "caseres",
+   1910
+  ],
+  [
+   "abraham",
+   "hernandez",
+   1910
+  ],
+  [
+   "virgilio",
+   "arevalo",
+   1910
+  ],
+  [
+   "francisco",
+   "sosaya",
+   1910
+  ],
+  [
+   "guillermo",
+   "wolton",
+   1910
+  ],
+  [
+   "moises",
+   "vera",
+   1910
+  ],
+  [
+   "francisco",
+   "aleman",
+   1910
+  ],
+  [
+   "monica",
+   "diez de costas",
+   1910
+  ],
+  [
+   "angel",
+   "costaz",
+   1910
+  ],
+  [
+   "rafael m.",
+   "zuvira",
+   1910
+  ],
+  [
+   "m.",
+   "nunez de la rosa",
+   1910
+  ],
+  [
+   "maximo",
+   "ramos",
+   1910
+  ],
+  [
+   "ricardo",
+   "valdiviezo",
+   1910
+  ],
+  [
+   "juan",
+   "ortega",
+   1910
+  ],
+  [
+   "luciano",
+   "zerdan",
+   1910
+  ],
+  [
+   "pascual",
+   "copa",
+   1910
+  ],
+  [
+   "ignacio",
+   "ortiz",
+   1910
+  ],
+  [
+   "emilio",
+   "herrera",
+   1910
+  ],
+  [
+   "roque",
+   "miranda",
+   1910
+  ],
+  [
+   "anacleto",
+   "gutierrez",
+   1910
+  ],
+  [
+   "manuel",
+   "gomez",
+   1910
+  ],
+  [
+   "ramon",
+   "rodriguez",
+   1910
+  ],
+  [
+   "delfin",
+   "gonzalez",
+   1910
+  ],
+  [
+   "emidio",
+   "robles",
+   1910
+  ],
+  [
+   "manuel",
+   "sarapura",
+   1910
+  ],
+  [
+   "fernando",
+   "benitez",
+   1910
+  ],
+  [
+   "jose m.",
+   "ceballos",
+   1910
+  ],
+  [
+   "jose d.",
+   "soliverez",
+   1910
+  ],
+  [
+   "julio",
+   "arias",
+   1910
+  ],
+  [
+   "segundo d.",
+   "bedoya",
+   1910
+  ],
+  [
+   "domingo",
+   "iriarte",
+   1910
+  ],
+  [
+   "secundino",
+   "astigueta",
+   1910
+  ],
+  [
+   "jose",
+   "carrillo",
+   1910
+  ],
+  [
+   "rafael",
+   "fernandez",
+   1911
+  ],
+  [
+   "fernando",
+   "robles",
+   1911
+  ],
+  [
+   "dionisio",
+   "herrera",
+   1911
+  ],
+  [
+   "dionicio",
+   "herrera",
+   1911
+  ],
+  [
+   "gervasio",
+   "chalan",
+   1911
+  ],
+  [
+   "pedro",
+   "arroyo",
+   1911
+  ],
+  [
+   "jose a.",
+   "molina",
+   1911
+  ],
+  [
+   "manuel",
+   "garcia",
+   1911
+  ],
+  [
+   "guillermo",
+   "wotton",
+   1911
+  ],
+  [
+   "walter",
+   "hessling",
+   1911
+  ],
+  [
+   "jacoba",
+   "luquez de gomez",
+   1911
+  ],
+  [
+   "victor m.",
+   "saravia",
+   1911
+  ],
+  [
+   "m. r.",
+   "alvarado",
+   1911
+  ],
+  [
+   "luis",
+   "linares",
+   1911
+  ],
+  [
+   "eusebio",
+   "herrera",
+   1911
+  ],
+  [
+   "francisco",
+   "sajama",
+   1911
+  ],
+  [
+   "arturo",
+   "escudero",
+   1911
+  ],
+  [
+   "silverio",
+   "bejarano",
+   1911
+  ],
+  [
+   "marcos",
+   "zorrilla",
+   1911
+  ],
+  [
+   "domingo",
+   "royo",
+   1911
+  ],
+  [
+   "gavino",
+   "sanchez",
+   1911
+  ],
+  [
+   "desiderio",
+   "ruiz",
+   1911
+  ],
+  [
+   "escolastico m.",
+   "aparicio",
+   1911
+  ],
+  [
+   "jose",
+   "bruzzo",
+   1911
+  ],
+  [
+   "eustaquio",
+   "murua",
+   1912
+  ],
+  [
+   "guillermo",
+   "villanueva",
+   1912
+  ],
+  [
+   "cayetano",
+   "flores",
+   1912
+  ],
+  [
+   "ambrosio i.",
+   "mascietti",
+   1912
+  ],
+  [
+   "felipe s.",
+   "ruiloba",
+   1912
+  ],
+  [
+   "luis",
+   "brusso",
+   1912
+  ],
+  [
+   "jose",
+   "cobach",
+   1912
+  ],
+  [
+   "pablo enrique",
+   "wernner",
+   1912
+  ],
+  [
+   "enrique",
+   "leconte",
+   1912
+  ],
+  [
+   "emilio",
+   "soliverez",
+   1912
+  ],
+  [
+   "antonio",
+   "magliano",
+   1912
+  ],
+  [
+   "gumersindo",
+   "quevedo",
+   1915
+  ],
+  [
+   "nolasco",
+   "echenique",
+   1915
+  ],
+  [
+   "octavio",
+   "figueroa",
+   1915
+  ],
+  [
+   "ernesto",
+   "tedin",
+   1915
+  ],
+  [
+   "belisario",
+   "nieva",
+   1915
+  ],
+  [
+   "santiago felipe",
+   "ruiloba",
+   1915
+  ],
+  [
+   "pedro",
+   "arias",
+   1915
+  ],
+  [
+   "asuncion",
+   "espeche gonzalez de wayar",
+   1915
+  ],
+  [
+   "e. m.",
+   "aparicio",
+   1915
+  ],
+  [
+   "silvano i.",
+   "murua",
+   1916
+  ],
+  [
+   "andres",
+   "marin",
+   1916
+  ],
+  [
+   "salvador",
+   "rosa",
+   1916
+  ],
+  [
+   "manuel r.",
+   "cornejo",
+   1916
+  ],
+  [
+   "pedro",
+   "mendoza",
+   1916
+  ],
+  [
+   "antonio",
+   "aguero",
+   1916
+  ],
+  [
+   "pablo",
+   "silvestre",
+   1916
+  ],
+  [
+   "gervacio",
+   "bejarano",
+   1916
+  ],
+  [
+   "donato",
+   "arroyo",
+   1916
+  ],
+  [
+   "alberto",
+   "escudero",
+   1916
+  ],
+  [
+   "celedonia",
+   "reyes del prado",
+   1916
+  ],
+  [
+   "carlos",
+   "serrey",
+   1916
+  ],
+  [
+   "manuel",
+   "goica",
+   1916
+  ],
+  [
+   "jose maria",
+   "romero escobar",
+   1916
+  ],
+  [
+   "octavio",
+   "espeche",
+   1916
+  ],
+  [
+   "casiano",
+   "hoyos",
+   1916
+  ],
+  [
+   "rafael",
+   "delgado",
+   1917
+  ],
+  [
+   "casimiro",
+   "caceres",
+   1917
+  ],
+  [
+   "augusto p.",
+   "matienzo",
+   1917
+  ],
+  [
+   "juana",
+   "flores de chaile",
+   1917
+  ],
+  [
+   "bernabe",
+   "fernandez",
+   1917
+  ],
+  [
+   "eduardo",
+   "toconas",
+   1917
+  ],
+  [
+   "victor",
+   "maselef",
+   1917
+  ],
+  [
+   "sara",
+   "blasco",
+   1917
+  ],
+  [
+   "camilo",
+   "cacere",
+   1917
+  ],
+  [
+   "camilo",
+   "cacerez",
+   1917
+  ],
+  [
+   "inocencio",
+   "aramayo",
+   1917
+  ],
+  [
+   "herman",
+   "pfister",
+   1917
+  ],
+  [
+   "herman",
+   "pjister",
+   1917
+  ],
+  [
+   "andres",
+   "marini",
+   1917
+  ],
+  [
+   "angel",
+   "sola",
+   1917
+  ],
+  [
+   "jose",
+   "nogales",
+   1917
+  ],
+  [
+   "emilio",
+   "eressart",
+   1917
+  ],
+  [
+   "teodoro",
+   "keyes",
+   1917
+  ],
+  [
+   "juana antonia",
+   "caceres",
+   1917
+  ],
+  [
+   "ildefonsa",
+   "burgos de yugra",
+   1917
+  ],
+  [
+   "augusto f.",
+   "torino",
+   1917
+  ],
+  [
+   "david e.",
+   "gudino",
+   1917
+  ],
+  [
+   "m.",
+   "sanmillan",
+   1917
+  ],
+  [
+   "pedro j.",
+   "aranda",
+   1917
+  ],
+  [
+   "francisco j.",
+   "lopez",
+   1917
+  ],
+  [
+   "rafael m.",
+   "zuviria",
+   1917
+  ],
+  [
+   "abraham",
+   "cornejo",
+   1917
+  ],
+  [
+   "juana",
+   "flores de olia ile",
+   1917
+  ],
+  [
+   "juana",
+   "flores de olía ile",
+   1917
+  ],
+  [
+   "victor",
+   "maself",
+   1917
+  ],
+  [
+   "victor",
+   "masclef",
+   1917
+  ],
+  [
+   "emilio",
+   "eres.sart",
+   1917
+  ],
+  [
+   "emilio",
+   "fresart",
+   1917
+  ],
+  [
+   "teodoro",
+   "reves",
+   1917
+  ],
+  [
+   "rafael",
+   "delgados",
+   1917
+  ],
+  [
+   "andres",
+   "marmi",
+   1917
+  ],
+  [
+   "daniel",
+   "li 11 ares",
+   1917
+  ],
+  [
+   "daniel",
+   "linaves",
+   1917
+  ],
+  [
+   "ambrosio l.",
+   "mascietti",
+   1919
+  ],
+  [
+   "leoncio a.",
+   "mascietti",
+   1919
+  ],
+  [
+   "carmelo",
+   "sivila",
+   1919
+  ],
+  [
+   "julio",
+   "zambrano",
+   1919
+  ],
+  [
+   "delfin",
+   "chaile",
+   1919
+  ],
+  [
+   "pedro",
+   "vale",
+   1919
+  ],
+  [
+   "juan",
+   "cuchui",
+   1919
+  ],
+  [
+   "manuel",
+   "ramos",
+   1919
+  ],
+  [
+   "hector",
+   "echanique",
+   1919
+  ],
+  [
+   "jose agustin",
+   "martinez",
+   1920
+  ],
+  [
+   "ciro",
+   "caceres",
+   1920
+  ],
+  [
+   "jose maria",
+   "ocaranza",
+   1920
+  ],
+  [
+   "jose antonio",
+   "araoz",
+   1920
+  ],
+  [
+   "dermidio",
+   "arancibia",
+   1920
+  ],
+  [
+   "alberto tomas",
+   "fernandez",
+   1920
+  ],
+  [
+   "mariano",
+   "coll",
+   1920
+  ],
+  [
+   "joaquin",
+   "castellanos",
+   1920
+  ],
+  [
+   "julio j.",
+   "paz",
+   1920
+  ],
+  [
+   "m.",
+   "lopez dominguez",
+   1920
+  ],
+  [
+   "dermidio",
+   "lopez reyna",
+   1920
+  ],
+  [
+   "pedro r.",
+   "torres",
+   1920
+  ],
+  [
+   "c. a.",
+   "lallera",
+   1920
+  ],
+  [
+   "julio n.",
+   "bastiani",
+   1920
+  ],
+  [
+   "domingo s.",
+   "isasmendi",
+   1920
+  ],
+  [
+   "silverio",
+   "aramayo",
+   1920
+  ],
+  [
+   "jaime",
+   "wierna",
+   1920
+  ],
+  [
+   "nacianceno",
+   "apaza",
+   1920
+  ],
+  [
+   "ernesto j.",
+   "tedin",
+   1922
+  ],
+  [
+   "julio",
+   "royo",
+   1922
+  ],
+  [
+   "julio",
+   "royo flor",
+   1922
+  ],
+  [
+   "julio",
+   "royo ortiz",
+   1922
+  ],
+  [
+   "jorge a.",
+   "rauch",
+   1922
+  ],
+  [
+   "laureano",
+   "peralta",
+   1922
+  ],
+  [
+   "santiago",
+   "guzman",
+   1922
+  ],
+  [
+   "carlos f.",
+   "matienzo",
+   1922
+  ],
+  [
+   "vicente",
+   "vivas",
+   1922
+  ],
+  [
+   "manuel",
+   "condori",
+   1922
+  ],
+  [
+   "eustaquio",
+   "guerra",
+   1922
+  ],
+  [
+   "juan de la cruz",
+   "nogales",
+   1922
+  ],
+  [
+   "medardo",
+   "sarmiento",
+   1922
+  ],
+  [
+   "rodolfo",
+   "perez",
+   1922
+  ],
+  [
+   "jose maria",
+   "decavi",
+   1922
+  ],
+  [
+   "jose maria",
+   "leguizamon",
+   1922
+  ],
+  [
+   "marcos",
+   "alsina",
+   1922
+  ],
+  [
+   "balboa",
+   "ramon rosa",
+   1922
+  ],
+  [
+   "benito",
+   "mansilla",
+   1922
+  ],
+  [
+   "jose a.",
+   "araoz",
+   1923
+  ],
+  [
+   "pedro j.",
+   "frias",
+   1923
+  ],
+  [
+   "eduardo f.",
+   "harbin",
+   1923
+  ],
+  [
+   "francisco s.",
+   "urquiza",
+   1923
+  ],
+  [
+   "pablo",
+   "choque",
+   1923
+  ],
+  [
+   "c. roberto",
+   "varela",
+   1923
+  ],
+  [
+   "jose isidoro",
+   "roldan",
+   1923
+  ],
+  [
+   "abelardo",
+   "lopez",
+   1923
+  ],
+  [
+   "julio",
+   "figueroa s.",
+   1923
+  ],
+  [
+   "jose",
+   "delgado",
+   1925
+  ],
+  [
+   "dardo",
+   "tula",
+   1925
+  ],
+  [
+   "ramon l.",
+   "ontiveros",
+   1925
+  ],
+  [
+   "francisco",
+   "arias",
+   1925
+  ],
+  [
+   "cirilo e.",
+   "bejarano",
+   1925
+  ],
+  [
+   "anastacio",
+   "valencia",
+   1925
+  ],
+  [
+   "julio",
+   "suarez",
+   1925
+  ],
+  [
+   "jose maria",
+   "sola (hijo)",
+   1925
+  ],
+  [
+   "juan",
+   "piatelli",
+   1925
+  ],
+  [
+   "zenon",
+   "arias",
+   1925
+  ],
+  [
+   "juan",
+   "larran",
+   1925
+  ],
+  [
+   "emilio d.",
+   "sylvester",
+   1925
+  ],
+  [
+   "julio",
+   "juarez",
+   1925
+  ],
+  [
+   "bernardo",
+   "austerlitz",
+   1925
+  ],
+  [
+   "rodolfo",
+   "povoli",
+   1925
+  ],
+  [
+   "enrique",
+   "premoli",
+   1925
+  ],
+  [
+   "apolo a.",
+   "premoli",
+   1925
+  ],
+  [
+   "jose manuel",
+   "roldan",
+   1925
+  ],
+  [
+   "attilio",
+   "fantoni",
+   1925
+  ],
+  [
+   "reymundo",
+   "echenique",
+   1925
+  ],
+  [
+   "carlos f.",
+   "martinez",
+   1925
+  ],
+  [
+   "victor",
+   "cornejo arias",
+   1925
+  ],
+  [
+   "ernesto m.",
+   "araoz",
+   1925
+  ],
+  [
+   "a. b.",
+   "rovaletti",
+   1925
+  ],
+  [
+   "joaquin",
+   "corbalan",
+   1925
+  ],
+  [
+   "adolfo",
+   "guemes",
+   1925
+  ],
+  [
+   "luis",
+   "lopez",
+   1925
+  ],
+  [
+   "j. c.",
+   "torino",
+   1925
+  ],
+  [
+   "jacoba l.",
+   "de gomez",
+   1925
+  ],
+  [
+   "carlos",
+   "gomez rincon",
+   1925
+  ],
+  [
+   "laudino",
+   "pereyra",
+   1925
+  ],
+  [
+   "ricardo f.",
+   "usandivaras",
+   1925
+  ],
+  [
+   "navor j.",
+   "frias",
+   1925
+  ],
+  [
+   "carmelo",
+   "civila",
+   1926
+  ],
+  [
+   "francisco r.",
+   "arias",
+   1926
+  ],
+  [
+   "francisco r.",
+   "alias",
+   1926
+  ],
+  [
+   "pedro",
+   "heredia",
+   1926
+  ],
+  [
+   "francisco g. de la",
+   "vega",
+   1926
+  ],
+  [
+   "juan a.",
+   "pinto",
+   1926
+  ],
+  [
+   "manlio carlos",
+   "bruzzo",
+   1926
+  ],
+  [
+   "victor",
+   "mascleff",
+   1926
+  ],
+  [
+   "carlos h.",
+   "matienzo",
+   1926
+  ],
+  [
+   "carlos ii.",
+   "matienzo",
+   1926
+  ],
+  [
+   "lucas n.",
+   "molina",
+   1926
+  ],
+  [
+   "celestina",
+   "velazquez de ruiloba",
+   1926
+  ],
+  [
+   "mariano",
+   "diaz",
+   1926
+  ],
+  [
+   "salvador",
+   "rosas",
+   1926
+  ],
+  [
+   "francisco f.",
+   "sosa",
+   1926
+  ],
+  [
+   "maria isabel",
+   "gomez",
+   1926
+  ],
+  [
+   "angel maria",
+   "figueroa",
+   1926
+  ],
+  [
+   "alberto",
+   "lopez cross",
+   1926
+  ],
+  [
+   "sandalio",
+   "viveros",
+   1926
+  ],
+  [
+   "facundo",
+   "viveros",
+   1926
+  ],
+  [
+   "anacleto",
+   "toranzos",
+   1926
+  ],
+  [
+   "vicente",
+   "arquati",
+   1926
+  ],
+  [
+   "geronimo",
+   "guzman",
+   1926
+  ],
+  [
+   "victorio",
+   "offredi",
+   1927
+  ],
+  [
+   "juan de dios",
+   "lozano",
+   1927
+  ],
+  [
+   "ramon",
+   "balboa",
+   1927
+  ],
+  [
+   "bernardo",
+   "austerliz",
+   1927
+  ],
+  [
+   "ernesto",
+   "campilongo",
+   1927
+  ],
+  [
+   "miguel",
+   "herrera",
+   1927
+  ],
+  [
+   "francisco",
+   "lopez cross",
+   1927
+  ],
+  [
+   "milagro",
+   "catacata",
+   1927
+  ],
+  [
+   "juan robustiano",
+   "torres aguero",
+   1927
+  ],
+  [
+   "enrique",
+   "mercado",
+   1927
+  ],
+  [
+   "eustaquio",
+   "reyes",
+   1927
+  ],
+  [
+   "domingo",
+   "salustri",
+   1927
+  ],
+  [
+   "juan",
+   "mamani",
+   1927
+  ],
+  [
+   "eulogio",
+   "fernandez",
+   1927
+  ],
+  [
+   "jose lorenzo",
+   "velazquez",
+   1927
+  ],
+  [
+   "ciriaco",
+   "figueroa",
+   1927
+  ],
+  [
+   "abraham",
+   "alegre",
+   1927
+  ],
+  [
+   "eduardo",
+   "arias",
+   1927
+  ],
+  [
+   "angel r.",
+   "bascari",
+   1927
+  ],
+  [
+   "ricardo r.",
+   "arias",
+   1927
+  ],
+  [
+   "maria milagro",
+   "royo",
+   1927
+  ],
+  [
+   "corina",
+   "araoz de campero",
+   1927
+  ],
+  [
+   "jose manuel",
+   "fernandez",
+   1927
+  ],
+  [
+   "miguel",
+   "reyes",
+   1927
+  ],
+  [
+   "juan",
+   "choque",
+   1927
+  ],
+  [
+   "reymundo",
+   "yorqui",
+   1927
+  ],
+  [
+   "ramon",
+   "balvoa",
+   1928
+  ],
+  [
+   "luis e.",
+   "guardo",
+   1928
+  ],
+  [
+   "macedonio",
+   "martinez",
+   1928
+  ],
+  [
+   "anatolio",
+   "plaza",
+   1928
+  ],
+  [
+   "pedro",
+   "tejerina",
+   1928
+  ],
+  [
+   "miguel",
+   "vera",
+   1928
+  ],
+  [
+   "jose",
+   "romero",
+   1928
+  ],
+  [
+   "jose",
+   "ruiz",
+   1928
+  ],
+  [
+   "loreto",
+   "vivero",
+   1928
+  ],
+  [
+   "ernesto",
+   "echenique",
+   1928
+  ],
+  [
+   "ramon",
+   "aufrere",
+   1928
+  ],
+  [
+   "carlos",
+   "outes",
+   1928
+  ],
+  [
+   "luis",
+   "leper",
+   1928
+  ],
+  [
+   "romulo santiago",
+   "guerrero",
+   1928
+  ],
+  [
+   "eustaquio",
+   "lizondo",
+   1928
+  ],
+  [
+   "manuel",
+   "soria",
+   1928
+  ],
+  [
+   "indo",
+   "de campo",
+   1928
+  ],
+  [
+   "julio",
+   "royo ortiz",
+   1929
+  ],
+  [
+   "teofilo",
+   "reyes",
+   1929
+  ],
+  [
+   "manuel",
+   "condori",
+   1929
+  ],
+  [
+   "anatolio",
+   "plaza",
+   1929
+  ],
+  [
+   "medardo",
+   "sarmiento",
+   1929
+  ],
+  [
+   "juan de la cruz",
+   "nogales",
+   1929
+  ],
+  [
+   "joaquin",
+   "echaniz",
+   1929
+  ],
+  [
+   "clara",
+   "iradi",
+   1929
+  ],
+  [
+   "daniel",
+   "linares",
+   1929
+  ],
+  [
+   "alberto",
+   "alvarez tamayo",
+   1929
+  ],
+  [
+   "carlos",
+   "outes",
+   1929
+  ],
+  [
+   "andres",
+   "ramirez",
+   1929
+  ],
+  [
+   "corina",
+   "de camperos",
+   1929
+  ],
+  [
+   "bernardo",
+   "austerlitz",
+   1929
+  ],
+  [
+   "domingo",
+   "royo",
+   1929
+  ],
+  [
+   "miguel",
+   "herrera",
+   1929
+  ],
+  [
+   "jose f.",
+   "campilongo",
+   1929
+  ],
+  [
+   "ernesto",
+   "campilongo",
+   1929
+  ],
+  [
+   "adeodato",
+   "aybar",
+   1929
+  ],
+  [
+   "francisco",
+   "penalba herrera",
+   1929
+  ],
+  [
+   "nestor",
+   "cornejo isasmendi",
+   1929
+  ],
+  [
+   "augusto",
+   "regis",
+   1929
+  ],
+  [
+   "jose eusebio",
+   "robles",
+   1929
+  ],
+  [
+   "romulo santiago",
+   "guerrero",
+   1929
+  ],
+  [
+   "lucas",
+   "molina",
+   1929
+  ],
+  [
+   "pedro",
+   "arevalo",
+   1929
+  ],
+  [
+   "enrique",
+   "mercado",
+   1929
+  ],
+  [
+   "manlio carlos",
+   "bruzzo",
+   1929
+  ],
+  [
+   "francisco solano",
+   "urquiza",
+   1929
+  ],
+  [
+   "emiliano",
+   "zurita",
+   1929
+  ],
+  [
+   "arturo",
+   "fernandez",
+   1929
+  ],
+  [
+   "rafael p.",
+   "sosa",
+   1929
+  ],
+  [
+   "luis c.",
+   "uriburu",
+   1929
+  ],
+  [
+   "j. c.",
+   "torino",
+   1929
+  ],
+  [
+   "julio",
+   "cornejo",
+   1929
+  ],
+  [
+   "e. f.",
+   "bavio",
+   1929
+  ],
+  [
+   "nicanor",
+   "chaile",
+   1929
+  ],
+  [
+   "bautista",
+   "wierna",
+   1929
+  ],
+  [
+   "pascual",
+   "lesser",
+   1929
+  ],
+  [
+   "carlos",
+   "gomez rincon",
+   1929
+  ],
+  [
+   "enrique",
+   "sanmillan",
+   1929
+  ],
+  [
+   "gilberto",
+   "mendez",
+   1929
+  ],
+  [
+   "hilarion",
+   "echenique",
+   1929
+  ],
+  [
+   "arturo s.",
+   "torino",
+   1929
+  ],
+  [
+   "jose m.",
+   "decavi",
+   1929
+  ],
+  [
+   "c. a.",
+   "aranda",
+   1929
+  ],
+  [
+   "w.",
+   "toledo",
+   1929
+  ],
+  [
+   "m. b.",
+   "figueroa",
+   1929
+  ],
+  [
+   "severo",
+   "paz",
+   1929
+  ],
+  [
+   "cesar",
+   "venzano",
+   1929
+  ],
+  [
+   "marcos",
+   "galappo",
+   1930
+  ],
+  [
+   "luis",
+   "lepers",
+   1930
+  ],
+  [
+   "luis",
+   "perez",
+   1930
+  ],
+  [
+   "jose eusebio",
+   "robles",
+   1930
+  ],
+  [
+   "isaac",
+   "fernandez",
+   1930
+  ],
+  [
+   "manuel j.",
+   "urquiza",
+   1930
+  ],
+  [
+   "jose",
+   "aparicio",
+   1930
+  ],
+  [
+   "emiliano",
+   "zurita",
+   1930
+  ],
+  [
+   "dorindo f.",
+   "premoli",
+   1930
+  ],
+  [
+   "ramon e.",
+   "juarez",
+   1930
+  ],
+  [
+   "ignacio",
+   "premoli",
+   1930
+  ],
+  [
+   "jose maria",
+   "onativia",
+   1930
+  ],
+  [
+   "federico",
+   "gauffin",
+   1930
+  ],
+  [
+   "alberto jaime",
+   "harrison",
+   1930
+  ],
+  [
+   "benjamin",
+   "torres",
+   1930
+  ],
+  [
+   "melchor",
+   "rocha",
+   1930
+  ],
+  [
+   "jose gonzalez",
+   "yufra",
+   1930
+  ],
+  [
+   "ramon",
+   "juarez",
+   1930
+  ],
+  [
+   "ramon",
+   "brachieri",
+   1930
+  ],
+  [
+   "ramon",
+   "dias",
+   1930
+  ],
+  [
+   "antonio",
+   "forcada",
+   1930
+  ],
+  [
+   "jesus",
+   "solaliga",
+   1930
+  ],
+  [
+   "angel",
+   "sosa",
+   1930
+  ],
+  [
+   "jose",
+   "mamani",
+   1930
+  ],
+  [
+   "florentin",
+   "cornejo",
+   1930
+  ],
+  [
+   "luis",
+   "patron costas",
+   1930
+  ],
+  [
+   "lucio",
+   "ortiz",
+   1930
+  ],
+  [
+   "jose",
+   "ibarraran",
+   1930
+  ],
+  [
+   "luis victor",
+   "outes",
+   1930
+  ],
+  [
+   "ernesto t.",
+   "becker",
+   1930
+  ],
+  [
+   "eduardo",
+   "arias (ingeniero)",
+   1930
+  ],
+  [
+   "constantino",
+   "siriaco",
+   1930
+  ],
+  [
+   "juan",
+   "quipildor",
+   1930
+  ],
+  [
+   "maglio carlos",
+   "bruzzo",
+   1930
+  ],
+  [
+   "carlos maglio",
+   "bruzzo",
+   1930
+  ],
+  [
+   "julio",
+   "cornejo",
+   1930
+  ],
+  [
+   "ernesto a.",
+   "day",
+   1930
+  ],
+  [
+   "gregorio",
+   "velez",
+   1930
+  ],
+  [
+   "david",
+   "zambrano",
+   1930
+  ],
+  [
+   "gavino",
+   "ojada",
+   1930
+  ],
+  [
+   "g.",
+   "ojeda",
+   1930
+  ],
+  [
+   "martin u.",
+   "cornejo",
+   1930
+  ],
+  [
+   "d.",
+   "schiaffino",
+   1930
+  ],
+  [
+   "g. florencio",
+   "greni",
+   1930
+  ],
+  [
+   "luis c. a.",
+   "fossatti",
+   1930
+  ],
+  [
+   "s. toranzos",
+   "calderon",
+   1930
+  ],
+  [
+   "figueroa",
+   "medina",
+   1930
+  ],
+  [
+   "clara",
+   "iradi",
+   1931
+  ],
+  [
+   "ramon",
+   "juarez",
+   1931
+  ],
+  [
+   "carlos",
+   "aguero",
+   1931
+  ],
+  [
+   "francisco",
+   "lavian",
+   1931
+  ],
+  [
+   "jose",
+   "arias",
+   1931
+  ],
+  [
+   "florencio",
+   "mamani",
+   1931
+  ],
+  [
+   "heriberto",
+   "mamani",
+   1931
+  ],
+  [
+   "heliberto",
+   "mamani",
+   1931
+  ],
+  [
+   "dorindo",
+   "premoli",
+   1931
+  ],
+  [
+   "dorindo f",
+   "premoli",
+   1931
+  ],
+  [
+   "dorindo l",
+   "premoli",
+   1931
+  ],
+  [
+   "nolasco f",
+   "cornejo",
+   1931
+  ],
+  [
+   "pedro",
+   "mesple",
+   1931
+  ],
+  [
+   "arturo s",
+   "torino",
+   1931
+  ],
+  [
+   "julio",
+   "aranda",
+   1931
+  ],
+  [
+   "antonino",
+   "diaz",
+   1931
+  ],
+  [
+   "angel",
+   "neo",
+   1931
+  ],
+  [
+   "maria nolasco",
+   "de coca",
+   1931
+  ],
+  [
+   "ernesto",
+   "sola",
+   1931
+  ],
+  [
+   "luis",
+   "patron costas",
+   1931
+  ],
+  [
+   "abel",
+   "murua",
+   1931
+  ],
+  [
+   "nestor cornejo",
+   "isasmendi",
+   1931
+  ],
+  [
+   "pascual",
+   "lesser",
+   1931
+  ],
+  [
+   "augusto",
+   "regis",
+   1932
+  ],
+  [
+   "salvador",
+   "rosa",
+   1932
+  ],
+  [
+   "pedro",
+   "arevalo",
+   1932
+  ],
+  [
+   "fabian",
+   "alonso",
+   1932
+  ],
+  [
+   "eusebio",
+   "robles",
+   1932
+  ],
+  [
+   "jose eusebio",
+   "robles",
+   1932
+  ],
+  [
+   "fernando",
+   "robles",
+   1932
+  ],
+  [
+   "miguel",
+   "nigro",
+   1932
+  ],
+  [
+   "lorenzo",
+   "romano",
+   1932
+  ],
+  [
+   "ramon",
+   "juarez",
+   1932
+  ],
+  [
+   "jose manuel",
+   "fernandez",
+   1932
+  ],
+  [
+   "rafael",
+   "delgado",
+   1932
+  ],
+  [
+   "angel r.",
+   "bascari",
+   1932
+  ],
+  [
+   "adolfo",
+   "murua",
+   1932
+  ],
+  [
+   "alberto",
+   "murua",
+   1932
+  ],
+  [
+   "abel",
+   "murua",
+   1932
+  ],
+  [
+   "fanny",
+   "ovejero lacroix de murua",
+   1932
+  ],
+  [
+   "francisco",
+   "sosauya",
+   1932
+  ],
+  [
+   "eustaquio",
+   "mivrua",
+   1932
+  ],
+  [
+   "florentino m.",
+   "serrey",
+   1932
+  ],
+  [
+   "francisco s.",
+   "urquiza",
+   1932
+  ],
+  [
+   "jose",
+   "aparicio",
+   1932
+  ],
+  [
+   "pedro gregorio",
+   "zamora",
+   1932
+  ],
+  [
+   "delicia",
+   "junco de bertini",
+   1932
+  ],
+  [
+   "avelina",
+   "cornejo de murua",
+   1932
+  ],
+  [
+   "a.",
+   "salvatierra",
+   1932
+  ],
+  [
+   "antonio",
+   "forcada",
+   1932
+  ],
+  [
+   "pedro",
+   "yanez",
+   1932
+  ],
+  [
+   "alfredo p.",
+   "rigon",
+   1932
+  ],
+  [
+   "joaquin",
+   "grane",
+   1932
+  ],
+  [
+   "francisco",
+   "penalba herrera",
+   1932
+  ],
+  [
+   "francisco p.",
+   "herrera",
+   1932
+  ],
+  [
+   "domingo nestor",
+   "herrera",
+   1932
+  ],
+  [
+   "erasmo",
+   "martinez",
+   1932
+  ],
+  [
+   "alberto b.",
+   "rovaletti",
+   1932
+  ],
+  [
+   "avelino",
+   "araoz",
+   1932
+  ],
+  [
+   "a.",
+   "garcia pinto",
+   1932
+  ],
+  [
+   "francisco",
+   "ranea",
+   1932
+  ],
+  [
+   "r.",
+   "del carlo",
+   1932
+  ],
+  [
+   "j.",
+   "davalos leguizamon",
+   1932
+  ],
+  [
+   "julio f.",
+   "medina",
+   1932
+  ],
+  [
+   "g.",
+   "ojeda",
+   1932
+  ],
+  [
+   "bautista",
+   "wierna",
+   1932
+  ],
+  [
+   "nestor",
+   "cornejo isasmendi",
+   1932
+  ],
+  [
+   "antonio r.",
+   "lesser",
+   1932
+  ],
+  [
+   "gabriela",
+   "lopez de austerlitz",
+   1932
+  ]
+ ],
+ "numeros": [
+  "9908",
+  "10062",
+  "10220",
+  "10266",
+  "10469",
+  "10520",
+  "10642",
+  "10775",
+  "10810",
+  "10910",
+  "11043",
+  "11102",
+  "11198",
+  "11226",
+  "11322",
+  "11449",
+  "745",
+  "1392",
+  "1668",
+  "1797",
+  "1914",
+  "1922",
+  "1966",
+  "2000",
+  "2027",
+  "2201",
+  "2220",
+  "2386",
+  "2422",
+  "2440",
+  "2472",
+  "2479",
+  "2489",
+  "2535",
+  "2574",
+  "2575",
+  "2599",
+  "2617",
+  "2644",
+  "2652",
+  "1056",
+  "1085",
+  "1097",
+  "1101",
+  "1377",
+  "1419",
+  "1450",
+  "1100",
+  "1.450",
+  "1.419",
+  "1.377",
+  "677",
+  "685",
+  "724",
+  "772",
+  "901",
+  "1140",
+  "32",
+  "40",
+  "105",
+  "123",
+  "132",
+  "135",
+  "172",
+  "176",
+  "349",
+  "399",
+  "402",
+  "510",
+  "524",
+  "620",
+  "629",
+  "701",
+  "712",
+  "725",
+  "886",
+  "1076",
+  "1161",
+  "4010",
+  "5024",
+  "5036",
+  "6006",
+  "6043",
+  "6314",
+  "6318",
+  "6418",
+  "6419",
+  "6444",
+  "6569",
+  "6776",
+  "6777",
+  "6867",
+  "6877",
+  "6958",
+  "7095",
+  "7096",
+  "8001",
+  "8002",
+  "8023",
+  "8024",
+  "8099",
+  "9306",
+  "9329",
+  "9406",
+  "9441",
+  "9458",
+  "9464",
+  "9499",
+  "9604",
+  "9750",
+  "9794",
+  "9995",
+  "10174",
+  "10189",
+  "10255",
+  "10260",
+  "10389",
+  "10396",
+  "10491",
+  "10514",
+  "10617",
+  "11078",
+  "11088",
+  "11103",
+  "11299",
+  "11300",
+  "11301",
+  "9705",
+  "9720"
+ ],
+ "reemplazo": [
+  "plaza que ocupaba",
+  "en reemplazo de",
+  "vacante producida",
+  "vacante dejada",
+  "y no en lugar de",
+  "vacante por traslado",
+  "en la vacante por",
+  "en su reemplazo"
+ ],
+ "falsos_positivos": [
+  "recalda",
+  "calderon",
+  "motores y calderas",
+  "mercaderias",
+  "escalera",
+  "cuadrilla",
+  "fiscal de",
+  "robles wierna",
+  "alderete",
+  "s. de alcalde",
+  "caldas",
+  "caldoso",
+  "cal cena",
+  "fiscal general",
+  "al dema",
+  "al demandado",
+  "disposiciones penales",
+  "quintin conde",
+  "de lesser",
+  "calderas",
+  "sanciones penales",
+  "procedimientos penales",
+  "cornisarios",
+  "calavera o bella vista"
+ ]
+}
