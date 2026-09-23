@@ -1,0 +1,37 @@
+2026-09-23 02:43:35 1954: 244 archivos. Etapa 1: extracción.
+2026-09-23 02:43:43   extraídos 25/244
+2026-09-23 02:43:52   extraídos 50/244
+2026-09-23 02:44:06   extraídos 75/244
+2026-09-23 02:44:20   extraídos 100/244
+2026-09-23 02:44:34   extraídos 125/244
+2026-09-23 02:44:55   extraídos 150/244
+2026-09-23 02:45:14   extraídos 175/244
+2026-09-23 02:45:28   extraídos 200/244
+2026-09-23 02:45:39   extraídos 225/244
+2026-09-23 02:45:48 1954: capa previa util en 4399/4584 hojas (96 %); se ocrizan 185.
+2026-09-23 02:45:48 1954: Etapa 2: OCR de 185 hojas con 6 procesos.
+2026-09-23 02:46:35   OCR 50/185; ETA 2 min
+2026-09-23 02:47:10   OCR 100/185; ETA 1 min
+2026-09-23 02:47:49   OCR 150/185; ETA 0 min
+2026-09-23 02:48:14 1954: Etapa 3-5: búsquedas y controles.
+2026-09-23 03:08:35 1954: Etapa 6: dhash, tinta y recortes.
+2026-09-23 03:09:36 1954: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1954\BO-Salta-1954_la-caldera_PRE-INFORME-LEE_2026-09-23.txt
+2026-09-23 13:24:34 1954: 244 archivos. Etapa 1: extracción.
+2026-09-23 13:24:34   extraídos 25/244
+2026-09-23 13:24:35   extraídos 50/244
+2026-09-23 13:24:35   extraídos 75/244
+2026-09-23 13:24:35   extraídos 100/244
+2026-09-23 13:24:35   extraídos 125/244
+2026-09-23 13:24:35   extraídos 150/244
+2026-09-23 13:24:35   extraídos 175/244
+2026-09-23 13:24:35   extraídos 200/244
+2026-09-23 13:24:35   extraídos 225/244
+2026-09-23 13:24:35 1954: capa previa util en 4399/4584 hojas (96 %); se ocrizan 185.
+2026-09-23 13:24:35 1954: Etapa 2: OCR de 185 hojas con 11 procesos.
+2026-09-23 13:24:36   OCR 50/185; ETA 0 min
+2026-09-23 13:24:36   OCR 100/185; ETA 0 min
+2026-09-23 13:24:36   OCR 150/185; ETA 0 min
+2026-09-23 13:24:36 1954: Etapa 3-5: búsquedas y controles.
+2026-09-23 13:33:52 1954: Etapa 6: dhash, tinta y recortes.
+2026-09-23 13:33:55 1954: recortes DESACTIVADOS; 9274 hallazgos quedan sin imagen. Para generarlas despues: --anios 1954 --solo-busqueda --rehacer-recortes
+2026-09-23 13:34:03 1954: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1954\BO-Salta-1954_la-caldera_PRE-INFORME-LEE_2026-09-23.txt

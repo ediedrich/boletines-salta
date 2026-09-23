@@ -1,0 +1,33 @@
+2026-09-23 02:18:17 1953: 243 archivos. Etapa 1: extracción.
+2026-09-23 02:18:26   extraídos 25/243
+2026-09-23 02:18:34   extraídos 50/243
+2026-09-23 02:18:44   extraídos 75/243
+2026-09-23 02:18:55   extraídos 100/243
+2026-09-23 02:19:08   extraídos 125/243
+2026-09-23 02:19:19   extraídos 150/243
+2026-09-23 02:19:29   extraídos 175/243
+2026-09-23 02:19:38   extraídos 200/243
+2026-09-23 02:19:47   extraídos 225/243
+2026-09-23 02:19:53 1953: capa previa util en 4248/4305 hojas (99 %); se ocrizan 57.
+2026-09-23 02:19:53 1953: Etapa 2: OCR de 57 hojas con 6 procesos.
+2026-09-23 02:20:49   OCR 50/57; ETA 0 min
+2026-09-23 02:21:04 1953: Etapa 3-5: búsquedas y controles.
+2026-09-23 02:42:49 1953: Etapa 6: dhash, tinta y recortes.
+2026-09-23 02:43:34 1953: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1953\BO-Salta-1953_la-caldera_PRE-INFORME-LEE_2026-09-23.txt
+2026-09-23 13:15:34 1953: 243 archivos. Etapa 1: extracción.
+2026-09-23 13:15:34   extraídos 25/243
+2026-09-23 13:15:34   extraídos 50/243
+2026-09-23 13:15:34   extraídos 75/243
+2026-09-23 13:15:34   extraídos 100/243
+2026-09-23 13:15:34   extraídos 125/243
+2026-09-23 13:15:34   extraídos 150/243
+2026-09-23 13:15:34   extraídos 175/243
+2026-09-23 13:15:34   extraídos 200/243
+2026-09-23 13:15:34   extraídos 225/243
+2026-09-23 13:15:34 1953: capa previa util en 4248/4305 hojas (99 %); se ocrizan 57.
+2026-09-23 13:15:34 1953: Etapa 2: OCR de 57 hojas con 11 procesos.
+2026-09-23 13:15:35   OCR 50/57; ETA 0 min
+2026-09-23 13:15:36 1953: Etapa 3-5: búsquedas y controles.
+2026-09-23 13:24:23 1953: Etapa 6: dhash, tinta y recortes.
+2026-09-23 13:24:24 1953: recortes DESACTIVADOS; 10923 hallazgos quedan sin imagen. Para generarlas despues: --anios 1953 --solo-busqueda --rehacer-recortes
+2026-09-23 13:24:34 1953: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1953\BO-Salta-1953_la-caldera_PRE-INFORME-LEE_2026-09-23.txt

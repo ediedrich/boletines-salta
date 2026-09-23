@@ -18,3 +18,24 @@
 2026-09-23 00:38:13 1949: Etapa 3-5: búsquedas y controles.
 2026-09-23 00:58:42 1949: Etapa 6: dhash, tinta y recortes.
 2026-09-23 01:00:09 1949: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1949\BO-Salta-1949_la-caldera_PRE-INFORME-LEE_2026-09-23.txt
+2026-09-23 12:36:39 1949: 281 archivos. Etapa 1: extracción.
+2026-09-23 12:36:39   extraídos 25/281
+2026-09-23 12:36:39   extraídos 50/281
+2026-09-23 12:36:39   extraídos 75/281
+2026-09-23 12:36:39   extraídos 100/281
+2026-09-23 12:36:39   extraídos 125/281
+2026-09-23 12:36:39   extraídos 150/281
+2026-09-23 12:36:39   extraídos 175/281
+2026-09-23 12:36:39   extraídos 200/281
+2026-09-23 12:36:39   extraídos 225/281
+2026-09-23 12:36:39   extraídos 250/281
+2026-09-23 12:36:39   extraídos 275/281
+2026-09-23 12:36:39 1949: capa previa util en 4671/4869 hojas (96 %); se ocrizan 198.
+2026-09-23 12:36:39 1949: Etapa 2: OCR de 198 hojas con 11 procesos.
+2026-09-23 12:36:40   OCR 50/198; ETA 0 min
+2026-09-23 12:36:40   OCR 100/198; ETA 0 min
+2026-09-23 12:36:40   OCR 150/198; ETA 0 min
+2026-09-23 12:36:41 1949: Etapa 3-5: búsquedas y controles.
+2026-09-23 12:48:22 1949: Etapa 6: dhash, tinta y recortes.
+2026-09-23 12:48:27 1949: recortes DESACTIVADOS; 13395 hallazgos quedan sin imagen. Para generarlas despues: --anios 1949 --solo-busqueda --rehacer-recortes
+2026-09-23 12:48:36 1949: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1949\BO-Salta-1949_la-caldera_PRE-INFORME-LEE_2026-09-23.txt

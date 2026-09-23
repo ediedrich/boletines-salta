@@ -1,0 +1,35 @@
+2026-09-23 01:51:04 1952: 241 archivos. Etapa 1: extracción.
+2026-09-23 01:51:17   extraídos 25/241
+2026-09-23 01:51:27   extraídos 50/241
+2026-09-23 01:51:37   extraídos 75/241
+2026-09-23 01:51:48   extraídos 100/241
+2026-09-23 01:52:00   extraídos 125/241
+2026-09-23 01:52:12   extraídos 150/241
+2026-09-23 01:52:20   extraídos 175/241
+2026-09-23 01:52:36   extraídos 200/241
+2026-09-23 01:52:53   extraídos 225/241
+2026-09-23 01:53:02 1952: capa previa util en 4158/4303 hojas (97 %); se ocrizan 145.
+2026-09-23 01:53:02 1952: Etapa 2: OCR de 145 hojas con 6 procesos.
+2026-09-23 01:53:50   OCR 50/145; ETA 2 min
+2026-09-23 01:54:41   OCR 100/145; ETA 1 min
+2026-09-23 01:55:27 1952: Etapa 3-5: búsquedas y controles.
+2026-09-23 02:17:14 1952: Etapa 6: dhash, tinta y recortes.
+2026-09-23 02:18:15 1952: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1952\BO-Salta-1952_la-caldera_PRE-INFORME-LEE_2026-09-23.txt
+2026-09-23 13:06:23 1952: 241 archivos. Etapa 1: extracción.
+2026-09-23 13:06:23   extraídos 25/241
+2026-09-23 13:06:23   extraídos 50/241
+2026-09-23 13:06:23   extraídos 75/241
+2026-09-23 13:06:23   extraídos 100/241
+2026-09-23 13:06:23   extraídos 125/241
+2026-09-23 13:06:23   extraídos 150/241
+2026-09-23 13:06:23   extraídos 175/241
+2026-09-23 13:06:23   extraídos 200/241
+2026-09-23 13:06:24   extraídos 225/241
+2026-09-23 13:06:24 1952: capa previa util en 4158/4303 hojas (97 %); se ocrizan 145.
+2026-09-23 13:06:24 1952: Etapa 2: OCR de 145 hojas con 11 procesos.
+2026-09-23 13:06:25   OCR 50/145; ETA 0 min
+2026-09-23 13:06:25   OCR 100/145; ETA 0 min
+2026-09-23 13:06:25 1952: Etapa 3-5: búsquedas y controles.
+2026-09-23 13:15:25 1952: Etapa 6: dhash, tinta y recortes.
+2026-09-23 13:15:28 1952: recortes DESACTIVADOS; 10052 hallazgos quedan sin imagen. Para generarlas despues: --anios 1952 --solo-busqueda --rehacer-recortes
+2026-09-23 13:15:34 1952: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1952\BO-Salta-1952_la-caldera_PRE-INFORME-LEE_2026-09-23.txt
