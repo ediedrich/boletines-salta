@@ -19,7 +19,10 @@ Qué HACE (la parte mecánica de la rúbrica):
   §8.15   lista de decretos (número, ministerio, fecha) y régimen de numeración
   §6      md5 de imágenes, dhash perceptual, tinta
   salida  pre-informe .txt a 80 columnas + CSV de resultados + recortes de imagen
-          de cada resultado para mirar
+          de cada resultado para mirar, MÁS la hoja entera de cada hallazgo del
+          anillo 1 (HOJA_<edicion>_h<hoja>.jpg). Las hojas de capa nativa no se
+          rasterizan en la etapa 1, pero sí a demanda al recortar: una hoja con
+          hallazgo nunca se queda sin facsímil
 
 Qué NO hace (y el pre-informe lo dice): mirar con los ojos. Confirmar la columna
 perdida, transcribir para citar, recalcular tablas, decidir falsos positivos y
@@ -68,6 +71,9 @@ CFG = {
     "lang": "spa",
     "psm": "3",
     "dpi": 300,                         # para rasterizar PDF reales (los ZIP traen su jpeg)
+    "dpi_recorte": 200,                 # rasterizado a demanda de una hoja nativa, para mirarla
+    "recorte_banda": 0.30,              # alto de la franja recortada, como fraccion de la hoja
+    "hoja_entera_A1": True,             # ademas del recorte, guardar la hoja completa de cada hit A1
     "anillo1": ["caldera", "calderilla"],
     "anillo2": ["vaqueros", "yacones", "wierna", "mojotoro", "siancas", "trancas",
                 "angostura", "lesser", "castellanos", "gallinato", "campo alegre",
@@ -158,6 +164,32 @@ def tipo_contenedor(p):
         return "zip"
     return "otro"
 
+IMG_EXT = (".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp")
+
+def resolver_imagen_zip(nombres, pg, n):
+    """Encuentra la entrada del ZIP que corresponde a la hoja n.
+
+    El criterio anterior sólo aceptaba «n.jpg» o «n.jpeg» en la raíz del
+    contenedor. Si la plataforma nombra las imágenes con ceros a la izquierda,
+    dentro de una carpeta o en mayúsculas, la hoja quedaba sin imagen y sin
+    aviso. Esto no cambia nada en los años que ya funcionaban; sólo deja de
+    perder hojas en los que no.
+    """
+    for k in ("image", "img", "jpeg", "jpg", "scan", "raster"):
+        v = pg.get(k)
+        if isinstance(v, dict):
+            v = v.get("path") or v.get("file") or v.get("name")
+        if isinstance(v, str) and v in nombres:
+            return v
+    for x in nombres:
+        base = x.rsplit("/", 1)[-1]
+        stem, _, ext = base.rpartition(".")
+        if ("." + ext.lower()) in IMG_EXT and stem.lstrip("0") == str(n):
+            return x
+    imgs = [x for x in nombres if x.lower().endswith(IMG_EXT)]
+    imgs.sort(key=lambda x: [int(c) if c.isdigit() else c for c in re.split(r"(\d+)", x)])
+    return imgs[n - 1] if len(imgs) >= n else ""
+
 def capa_util(txt, umbral, min_alfa):
     """§2 · ¿la capa previa de esta hoja alcanza, o hay que ocrizarla?
 
@@ -190,9 +222,9 @@ def extraer_edicion(pdf, dest, dpi, cfg=None):
             man = json.loads(z.read("manifest.json"))
             for pg in man["pages"]:
                 n = pg["page_number"]
-                img = [x for x in z.namelist() if x == f"{n}.jpeg" or x == f"{n}.jpg"]
+                img = resolver_imagen_zip(z.namelist(), pg, n)
                 if img:
-                    (dest / f"{n}.jpg").write_bytes(z.read(img[0]))
+                    (dest / f"{n}.jpg").write_bytes(z.read(img))
                 try:
                     txt = z.read(pg["text"]["path"]).decode("utf-8", "replace")
                 except KeyError:
@@ -481,32 +513,154 @@ def dhash_tinta(img):
     s = np.asarray(im.resize((17, 16))).astype(int)
     return (s[:, 1:] > s[:, :-1]).flatten(), float((a < 200).mean() * 100)
 
-def recorte(trab, ed, hoja, hallado, destino):
-    """Recorta la zona del resultado usando el tsv del OCR propio."""
-    tsv = trab / ed / f"{hoja}.prop.tsv"
+def abrir_doc(pdf):
+    """Abre la edición, venga como PDF real o como ZIP con un PDF adentro."""
+    if tipo_contenedor(pdf) == "zip":
+        with zipfile.ZipFile(pdf) as z:
+            interno = next((x for x in z.namelist() if x.lower().endswith(".pdf")), None)
+            if not interno:
+                return None
+            return fitz.open(stream=z.read(interno), filetype="pdf")
+    return fitz.open(pdf)
+
+def asegurar_hoja(trab, pdfmap, ed, hoja, dpi):
+    """Devuelve el jpg de la hoja, rasterizándolo del PDF si no existe.
+
+    Ésta es la promesa que hacía el comentario de la etapa 1 ---«la imagen se
+    saca del PDF cuando haga falta mirarla (§4), que es barato»--- y que hasta
+    ahora no estaba cumplida en ninguna parte: una hoja de capa nativa no se
+    rasterizaba, y `recorte` devolvía cadena vacía sin decir nada. Resultado:
+    en los años que vienen como PDF real, los recortes salían sólo de las
+    hojas escaneadas ---sumario e índice--- y nunca de las hojas de cuerpo,
+    que son las que llevan los actos.
+    """
     img = trab / ed / f"{hoja}.jpg"
-    if not img.exists():
+    if img.exists():
+        return img
+    pdf = pdfmap.get(ed)
+    if not pdf:
+        return None
+    try:
+        doc = abrir_doc(pdf)
+        if doc is None or not (1 <= hoja <= len(doc)):
+            return None
+        pix = doc[hoja - 1].get_pixmap(dpi=dpi, colorspace=fitz.csGRAY)
+        img.parent.mkdir(parents=True, exist_ok=True)
+        Image.frombytes("L", (pix.width, pix.height), pix.samples).save(img, quality=90)
+        return img
+    except Exception:
+        return None
+
+def caja_por_capa_pdf(pdfmap, ed, hoja, contexto, hallado):
+    """Ubica el hallazgo en la capa de texto del PDF; devuelve (y0, y1) en [0,1].
+
+    Es la vía natural para los hits [prev] y para toda hoja de capa nativa,
+    que es justamente donde no hay tsv del OCR propio. Se busca primero una
+    frase de cuatro palabras del contexto y sólo después la palabra suelta,
+    para no caer en el primer «calderas» de la cabecera.
+    """
+    pdf = pdfmap.get(ed)
+    if not pdf:
+        return None
+    try:
+        doc = abrir_doc(pdf)
+        if doc is None or not (1 <= hoja <= len(doc)):
+            return None
+        pag = doc[hoja - 1]
+        alto = pag.rect.height or 1
+        limpio = re.sub(r"\s*/\s*", " ", contexto or "").strip()
+        palabras = limpio.split()
+        agujas = [" ".join(palabras[i:i + 4])
+                  for i in range(0, max(1, len(palabras) - 3), 2)] if len(palabras) >= 4 else []
+        if hallado:
+            agujas.append(hallado)
+        for a in agujas:
+            try:
+                r = pag.search_for(a, quads=False)
+            except Exception:
+                r = None
+            if r:
+                return (r[0].y0 / alto, r[0].y1 / alto)
+        return None
+    except Exception:
+        return None
+
+def caja_por_tsv(trab, ed, hoja, contexto, hallado):
+    """Ubica el hallazgo en el tsv del OCR propio, eligiendo la mejor fila.
+
+    El criterio anterior tomaba la PRIMERA fila que contuviera «cald», de modo
+    que un «calderas» o un «Calderón» de otra columna se llevaba el recorte.
+    Ahora se puntúa cada candidata por cuántas palabras del contexto aparecen
+    cerca, y gana la de mejor puntaje.
+    """
+    tsv = trab / ed / f"{hoja}.prop.tsv"
+    if not tsv.exists():
+        return None
+    clave = norm(hallado)[:4]
+    if not clave:
+        return None
+    filas = []
+    with open(tsv, encoding="utf-8", errors="replace") as f:
+        for r in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+            if len(r) > 11 and r[0] == "5" and r[11].strip():
+                try:
+                    filas.append((int(r[6]), int(r[7]), int(r[9]), norm(r[11])))
+                except ValueError:
+                    continue
+    if not filas:
+        return None
+    vecinos = {w for w in norm(re.sub(r"\s*/\s*", " ", contexto or "")).split() if len(w) > 3}
+    mejor, mejor_p = None, -1
+    for i, (l, t, h, w) in enumerate(filas):
+        if clave not in w:
+            continue
+        ventana = {x[3] for x in filas[max(0, i - 25):i + 25]}
+        p = len(vecinos & ventana)
+        if p > mejor_p:
+            mejor, mejor_p = (t, h), p
+    if not mejor:
+        return None
+    alto = max(t + h for _, t, h, _ in filas) or 1
+    t, h = mejor
+    return (t / alto, (t + h) / alto)
+
+def recorte(trab, pdfmap, ed, hoja, hallado, contexto, destino, cfg):
+    """Recorta la franja del hallazgo. No devuelve vacío si la hoja existe."""
+    img = asegurar_hoja(trab, pdfmap, ed, hoja, cfg.get("dpi_recorte", 200))
+    if not img:
         return ""
-    clave = norm(hallado)[:6]
-    box = None
-    if tsv.exists() and clave:
-        with open(tsv, encoding="utf-8", errors="replace") as f:
-            for r in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
-                if len(r) > 11 and r[0] == "5" and clave[:4] in norm(r[11]):
-                    l, t = int(r[6]), int(r[7])
-                    box = (l, t)
-                    break
+    caja = (caja_por_capa_pdf(pdfmap, ed, hoja, contexto, hallado)
+            or caja_por_tsv(trab, ed, hoja, contexto, hallado))
     im = Image.open(img)
     W, H = im.size
-    if box:
-        l, t = box
-        ch = int(H * 0.22)                      # franja a todo el ancho
-        y0 = max(0, t - ch // 2)
+    if caja:
+        banda = max(0.10, min(0.60, float(cfg.get("recorte_banda", 0.30))))
+        ch = int(H * banda)
+        centro = int(H * (caja[0] + caja[1]) / 2)
+        y0 = max(0, min(H - ch, centro - ch // 2))
         im = im.crop((0, y0, W, min(H, y0 + ch)))
     else:
         im = im.resize((W // 2, H // 2))
     destino.parent.mkdir(parents=True, exist_ok=True)
     im.save(destino, quality=85)
+    return destino.name
+
+def hoja_entera(trab, pdfmap, ed, hoja, destino, cfg):
+    """Guarda la hoja completa de cada hallazgo del anillo 1.
+
+    Una franja alcanza para leer el renglón, no para saber a qué acto
+    pertenece. El sumario de la edición 3062 de 1948 es el caso: el renglón de
+    La Caldera y su número de decreto están a dos líneas del decreto
+    siguiente, y sin la hoja entera el barrido atribuyó el número equivocado
+    ---8202 en lugar de 8176---.
+    """
+    if destino.exists():
+        return destino.name
+    img = asegurar_hoja(trab, pdfmap, ed, hoja, cfg.get("dpi_recorte", 200))
+    if not img:
+        return ""
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(img, destino)
     return destino.name
 
 # ----------------------------------------------------------------------------
@@ -597,7 +751,8 @@ def informe(anio, raiz, trab, sal, metas, tapas, conf, res, dest, cot, aut, D, r
     for r in a1:
         L.append(f"- {r['edicion']} h{r['hoja']} [{r['version']}] {r['detalle']} «{r['hallado']}»"
                  + (f" (FP conocido: {r['fp_conocido']})" if r['fp_conocido'] else "")
-                 + (f" recorte: {r.get('recorte','')}" if r.get('recorte') else ""))
+                 + (f" recorte: {r.get('recorte','')}" if r.get('recorte') else "  [SIN IMAGEN]")
+                 + (f" | hoja: {r.get('hoja_entera','')}" if r.get('hoja_entera') else ""))
         L.append(f"    {r['contexto']}")
     for capa, tit in [("A2", "ANILLO 2"), ("ACT", "ACTORES (nombre completo o con inicial)"),
                       ("NUM", "NÚMEROS ARRASTRADOS"), ("REEMP", "FÓRMULAS DE REEMPLAZO")]:
@@ -713,10 +868,28 @@ def procesar_anio(raiz, anio, cfg, workers, solo_busqueda, base_trab=None):
             dup.append((ks[i], ks[i + 1 + j], int(d[j])))
     dup += [(v[0], v[1], 0) for v in md.values() if len(v) > 1]
     rec = outd / "recortes"
-    for n, r in enumerate(res):
-        if r["capa"] in ("A1", "A2", "ACT", "NUM") and not r["fp_conocido"]:
-            r["recorte"] = recorte(trab, r["edicion"], r["hoja"], r["hallado"],
-                                   rec / f"{r['capa']}_{r['edicion']}_h{r['hoja']}_{n}.jpg")
+    pdfmap = {p.stem: p for p in pdfs}
+    vistos, sin_imagen = defaultdict(int), set()
+    for r in res:
+        if r["capa"] not in ("A1", "A2", "ACT", "NUM") or r["fp_conocido"]:
+            continue
+        # nombre estable: no depende del orden en que salieron los resultados,
+        # de modo que una cita a un recorte sobrevive al reprocesamiento
+        k = (r["capa"], r["edicion"], r["hoja"])
+        vistos[k] += 1
+        r["recorte"] = recorte(trab, pdfmap, r["edicion"], r["hoja"], r["hallado"],
+                               r.get("contexto", ""),
+                               rec / f"{r['capa']}_{r['edicion']}_h{r['hoja']}_{vistos[k]:02d}.jpg",
+                               cfg)
+        if not r["recorte"]:
+            sin_imagen.add((r["edicion"], r["hoja"]))
+            continue
+        if r["capa"] == "A1" and cfg.get("hoja_entera_A1", True):
+            r["hoja_entera"] = hoja_entera(trab, pdfmap, r["edicion"], r["hoja"],
+                                           rec / f"HOJA_{r['edicion']}_h{r['hoja']}.jpg", cfg)
+    if sin_imagen:
+        log(f"{anio}: {len(sin_imagen)} hojas con hallazgo y SIN imagen recuperable: "
+            + ", ".join(f"{e} h{h}" for e, h in sorted(sin_imagen)[:40]), lg)
     salidas_hits = []
     if sal_dir.exists():
         for f in sorted(sal_dir.glob("*.txt")):
@@ -725,7 +898,7 @@ def procesar_anio(raiz, anio, cfg, workers, solo_busqueda, base_trab=None):
                 salidas_hits.append((f.name, ctx(t, m.start(), m.end(), 60)))
     with open(outd / f"resultados_{anio}.csv", "w", newline="", encoding="utf-8-sig") as f:
         cols = ["capa", "detalle", "edicion", "hoja", "version", "hallado", "fp_conocido",
-                "recorte", "contexto"]
+                "recorte", "hoja_entera", "contexto"]
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()
         w.writerows(res)
@@ -751,6 +924,9 @@ def main():
     ap.add_argument("--solo-busqueda", action="store_true", help="no correr OCR propio")
     ap.add_argument("--trabajo", help="carpeta para imágenes y OCR (por omisión <raiz>/lee_trabajo);"
                     " conviene que esté fuera de OneDrive")
+    ap.add_argument("--rehacer-recortes", action="store_true",
+                    help="borra lee_informes/<año>/recortes antes de empezar, para"
+                         " regenerar los recortes de un año ya procesado")
     a = ap.parse_args()
     raiz = Path(a.raiz).resolve() if a.raiz else Path(__file__).resolve().parent
     if not (raiz / "boletines").is_dir():
@@ -768,6 +944,8 @@ def main():
     anios = a.anios or sorted(p.name for p in (raiz / "boletines").iterdir() if p.is_dir())
     for anio in anios:
         try:
+            if a.rehacer_recortes:
+                shutil.rmtree(raiz / "lee_informes" / str(anio) / "recortes", ignore_errors=True)
             procesar_anio(raiz, anio, CFG, a.workers, a.solo_busqueda, base_trab)
         except Exception as ex:  # un año roto no frena los demás
             log(f"{anio}: ERROR {ex!r}")
