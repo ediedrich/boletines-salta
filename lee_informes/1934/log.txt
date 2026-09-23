@@ -1,0 +1,8 @@
+2026-09-22 23:30:44 1934: 51 archivos. Etapa 1: extracción.
+2026-09-22 23:30:50   extraídos 25/51
+2026-09-22 23:30:53   extraídos 50/51
+2026-09-22 23:30:54 1934: capa previa util en 2009/2009 hojas (100 %); se ocrizan 0.
+2026-09-22 23:30:54 1934: Etapa 2: OCR de 0 hojas con 6 procesos.
+2026-09-22 23:30:54 1934: Etapa 3-5: búsquedas y controles.
+2026-09-22 23:34:31 1934: Etapa 6: dhash, tinta y recortes.
+2026-09-22 23:34:34 1934: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1934\BO-Salta-1934_la-caldera_PRE-INFORME-LEE_2026-09-22.txt

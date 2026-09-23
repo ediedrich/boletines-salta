@@ -1,0 +1,26 @@
+2026-09-20 10:06:35 1911: 87 archivos. Etapa 1: extracción.
+2026-09-20 10:07:05   extraídos 25/87
+2026-09-20 10:07:36   extraídos 50/87
+2026-09-20 10:08:04   extraídos 75/87
+2026-09-20 10:08:18 1911: Etapa 2: OCR de 347 hojas con 6 procesos.
+2026-09-20 10:09:14   OCR 50/347; ETA 6 min
+2026-09-20 10:10:07   OCR 100/347; ETA 4 min
+2026-09-20 10:10:57   OCR 150/347; ETA 3 min
+2026-09-20 10:11:50   OCR 200/347; ETA 3 min
+2026-09-20 10:12:47   OCR 250/347; ETA 2 min
+2026-09-20 10:13:41   OCR 300/347; ETA 1 min
+2026-09-20 10:14:35 1911: Etapa 3-5: búsquedas y controles.
+2026-09-20 10:15:15 1911: Etapa 6: dhash, tinta y recortes.
+2026-09-20 10:15:56 1911: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1911\BO-Salta-1911_la-caldera_PRE-INFORME-LEE_2026-09-20.txt
+2026-09-22 17:58:52 1911: 87 archivos. Etapa 1: extracción.
+2026-09-22 17:58:52   extraídos 25/87
+2026-09-22 17:58:52   extraídos 50/87
+2026-09-22 17:58:52   extraídos 75/87
+2026-09-22 17:58:52 1911: Etapa 3-5: búsquedas y controles.
+2026-09-22 18:09:16 1911: 87 archivos. Etapa 1: extracción.
+2026-09-22 18:09:16   extraídos 25/87
+2026-09-22 18:09:16   extraídos 50/87
+2026-09-22 18:09:16   extraídos 75/87
+2026-09-22 18:09:17 1911: Etapa 3-5: búsquedas y controles.
+2026-09-22 18:11:17 1911: Etapa 6: dhash, tinta y recortes.
+2026-09-22 18:13:15 1911: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1911\BO-Salta-1911_la-caldera_PRE-INFORME-LEE_2026-09-22.txt

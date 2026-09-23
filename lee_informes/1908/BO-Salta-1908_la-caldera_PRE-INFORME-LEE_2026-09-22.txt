@@ -1,0 +1,2201 @@
+================================================================================
+PRE-INFORME AUTOMÁTICO LEE (rúbrica v11) — Boletín Oficial de Salta, 1908
+Generado por lee_auto.py el 22/09/2026 18:02.
+ATENCIÓN: nada de este archivo se miró con los ojos. Es la parte mecánica del
+barrido; §A y §B definitivos requieren mirar los recortes y las hojas listadas.
+================================================================================
+
+--------------------------------------------------------------------------------
+§0 · INVENTARIO Y CONTROLES
+--------------------------------------------------------------------------------
+
+Archivos: 22 ({'pdf': 22}); hojas: 103.
+Marca de corte U+0002 en el texto previo: ninguna.
+Columna perdida: NO se verifica automáticamente. Hay que confirmar un renglón
+cortado sobre la imagen (§2.3.3); el OCR propio se corrió igual sobre todo.
+
+Tapas (número, fecha, día, páginas declaradas / presentes):
+             1  N°            ¿fecha?          ?  None/4  
+            10  N°            ¿fecha?          ?  None/7  
+            11  N°            ¿fecha?          ?  None/4  
+            12  N°            ¿fecha?          ?  None/4  
+            13  N°            ¿fecha?          ?  None/4  
+            14  N°   1908     ¿fecha?          ?  None/4  
+            15  N°            ¿fecha?          ?  None/4  
+            16  N°   1808     ¿fecha?          ?  None/4  
+            17  N°            ¿fecha?          ?  None/4  
+            18  N°            ¿fecha?          ?  None/4  
+            19  N°   2272     ¿fecha?          ?  None/4  
+             2  N°            ¿fecha?          ?  None/4  
+            20  N°            ¿fecha?          ?  None/4  
+            21  N°            ¿fecha?          ?  None/5  
+            22  N°            ¿fecha?          ?  None/4  
+             3  N°   1908     ¿fecha?          ?  None/4  
+             4  N°            ¿fecha?          ?  None/4  
+             5  N°            ¿fecha?          ?  None/6  
+             6  N°            ¿fecha?          ?  None/5  
+             7  N°            ¿fecha?          ?  None/7  
+             8  N°            ¿fecha?          ?  None/9  
+             9  N°   1908     ¿fecha?          ?  None/4  
+
+Cotejo sumario/cuerpo (sumario del previo; cuerpo = previo sin sumario +
+propio):
+  discrepancias: 0 (mirar en la imagen; suelen ser ruido de dígitos)
+
+--------------------------------------------------------------------------------
+§1 · CONFIANZA DEL OCR PROPIO (tesseract, psm 3)
+--------------------------------------------------------------------------------
+
+Media: 77.4; publicables 0, a verificar 82, a ojos 21.
+Hojas a ojos (mirarlas enteras, §4.8): 10 h2, 10 h4, 16 h1, 19 h2, 19 h4, 20 h1,
+20 h2, 20 h3, 20 h4, 22 h1, 22 h2, 22 h3, 22 h4, 6 h4, 6 h5, 7 h2, 7 h4, 7 h6, 8
+h8, 8 h9, 9 h4
+
+--------------------------------------------------------------------------------
+§0bis · AUTORIDAD Y NUMERACIÓN (conteos por edición, prev/prop)
+--------------------------------------------------------------------------------
+
+  1: feriado 1/1
+  10: 
+  11: 
+  12: gobernador 1/1
+  13: gobernador 0/1
+  14: feriado 0/1
+  15: feriado 1/1
+  16: 
+  17: 
+  18: gobernador 0/2; feriado 3/3
+  19: 
+  2: 
+  20: gobernador 0/1
+  21: gobernador 0/1
+  22: 
+  3: gobernador 0/1
+  4: gobernador 1/0
+  5: gobernador 0/1
+  6: gobernador 1/1
+  7: 
+  8: 
+  9: gobernador 1/1; encargase_int 1/0
+
+Decretos detectados: 0 números distintos. Cambios de ministerio entre números
+cercanos: 0 (muchos = numeración común; pocos = series separadas). Pares
+contiguos para mirar:
+
+--------------------------------------------------------------------------------
+§A · CANDIDATOS DEL ANILLO 1 (sin mirar)
+--------------------------------------------------------------------------------
+
+- 10 h4 [prev] literal/normalizada «cald» recorte: A1_10_h4_0.jpg
+     guttling, rudecindo aranila,- adolfo loutayf. .. / suplente—sr. romulo
+     juarez? /  "caldera;  /   / ■ titulares—sres adolfo - vidal, abe­ / lardo
+     figueroa, carlos murua. / ...s
+- 10 h4 [prev] literal/normalizada «cald» recorte: A1_10_h4_1.jpg
+    amadeo de la / cuesta.. ' ‘ ",  /    /    / " '.■derrillos—si> serafin
+    mesones.,’ . . / ’ caldera,—sr. escolastico m. aparicio. / campo santo^-la
+    seccion—sr. electo / mendilaharz
+- 18 h4 [prop+prev] literal/normalizada «cald» recorte: A1_18_h4_2.jpg
+    chez, geronimo alvarado, loren­ / zo-aguero, guillermo marquh-gui, josi fa s
+    de alcalde,.. maximo vega y / mercedes o. de ^jordan, para que se /
+    ■pnsentena la receptoria
+- 21 h5 [prop+prev] literal/normalizada «cald» (FP conocido: s. de alcalde)
+    ez, geronimo alvarado, loren­ / zo aguero, guillermo marquiegui, jo­ / sefa
+    s. de alcalde, • maximo: vega y. / mercedes.c.-de jordan) para, que se /
+    presenten a la receptor
+- 22 h2 [prev] literal/normalizada «cald» recorte: A1_22_h2_4.jpg
+    ta igualmente 'que*:el:- actor; esta / domiciliado—em-el 'departanieifto"
+    ¿rp'ia’ / caldera, venis'.- ijy*. lo. • ■  / ’ 1" -. en ’ "conse'ctfencia*
+    ■sisn'ffou 1 a-'toan
+- 22 h3 [prev] literal/normalizada «cald» recorte: A1_22_h3_5.jpg
+     los departamentos <y. distritos fie / campana a -tos ciudadahos'siguientes:
+     ■ • / .calderhja. dbn ' escdlastico^aparicio; / qerrillos,’ a don serafin
+     'messon es;- -mer­ /
+- 22 h4 [prev] literal/normalizada «cald» recorte: A1_22_h4_6.jpg
+    eta, ante s' s.,coa el debido res-  / peto expone: c}ue en el. departamento
+    de / la caldera'iipartido del-potrero -de casti­ / llo a encontrado .'senas-
+    evidentes- de la /
+- 10 h4 [prop] literal/normalizada «cald» recorte: A1_10_h4_7.jpg
+    ndo aranda, -adolto loutayt. . / euplente—sr, romulo juarez /  / cerrillos /
+    / molinos /  / “calder a: ,| antonino salaligue, abertano; colina. n
+    titulares —srog- adolfo. vidal,
+- 10 h4 [prop] literal/normalizada «cald» recorte: A1_10_h4_8.jpg
+    osariode lerma —st.- ainadeo de la / cuesta: " y / ¿cerrillos—8t, “ser 0
+    menonos” / " caldera—sr. escolastico m. aparicio. / campo. santo3-1% seccion
+    st. electo / | meendilah
+- 20 h4 [prop] literal/normalizada «cald» recorte: A1_20_h4_9.jpg
+    r er e eco * ces cs el. / antasdo cabate. e: una fraccion de la estancia
+    denoqe «acald yde... a a ” ca 7 2 es a / "art, 90 hagase una nueva
+    publicacion. :-. minada “sau
+- 22 h2 [prop] literal/normalizada «cald» recorte: A1_22_h2_10.jpg
+    consta igualmente que: el" actor: esta / domiciliado'en “el departamiento”
+    de- ta / caldera, ver fs" 1 y. 10. e /  / - en “consecuentia” siendo- la"
+    “cantidad / as” mayor le
+- 22 h3 [prop] literal/normalizada «cald» recorte: A1_22_h3_11.jpg
+    icia”de los tepartamentos y distritos d6 / campana 'a-“tos ciudadanos
+    siguientes: caldera, /a_ den” escolastito” aparicio; / cerrillos, a don
+    serafin *messones; merced,
+- 22 h4 [prop] literal/normalizada «cald» recorte: A1_22_h4_12.jpg
+    silleta, ante s's.,con el debido respeto expone: que'en: el_ departamento.
+    de / a caldera;'partido 'del-potrero-:de castillo a encontrado .'senas.
+    evidentes de la / exi
+- 10 h4 [prev] laxa «caldera» recorte: A1_10_h4_13.jpg
+     guttling, rudecindo aranila,- adolfo loutayf. .. / suplente—sr. romulo
+     juarez? /  "caldera;  /   / ■ titulares—sres adolfo - vidal, abe­ / lardo
+     figueroa, carlos murua. / ...supl
+- 10 h4 [prev] laxa «caldera» recorte: A1_10_h4_14.jpg
+    amadeo de la / cuesta.. ' ‘ ",  /    /    / " '.■derrillos—si> serafin
+    mesones.,’ . . / ’ caldera,—sr. escolastico m. aparicio. / campo santo^-la
+    seccion—sr. electo / mendilaharzu,
+- 22 h2 [prev] laxa «caldera» recorte: A1_22_h2_15.jpg
+    ta igualmente 'que*:el:- actor; esta / domiciliado—em-el 'departanieifto"
+    ¿rp'ia’ / caldera, venis'.- ijy*. lo. • ■  / ’ 1" -. en ’ "conse'ctfencia*
+    ■sisn'ffou 1 a-'toan tid
+- 22 h4 [prev] laxa «caldera» recorte: A1_22_h4_16.jpg
+    eta, ante s' s.,coa el debido res-  / peto expone: c}ue en el. departamento
+    de / la caldera'iipartido del-potrero -de casti­ / llo a encontrado .'senas-
+    evidentes- de la / exi
+- 10 h4 [prop] laxa «caldera» recorte: A1_10_h4_17.jpg
+    osariode lerma —st.- ainadeo de la / cuesta: " y / ¿cerrillos—8t, “ser 0
+    menonos” / " caldera—sr. escolastico m. aparicio. / campo. santo3-1% seccion
+    st. electo / | meendilaharz
+- 22 h2 [prop] laxa «caldera» recorte: A1_22_h2_18.jpg
+    consta igualmente que: el" actor: esta / domiciliado'en “el departamiento”
+    de- ta / caldera, ver fs" 1 y. 10. e /  / - en “consecuentia” siendo- la"
+    “cantidad / as” mayor le dos
+- 22 h3 [prop] laxa «caldera» recorte: A1_22_h3_19.jpg
+    icia”de los tepartamentos y distritos d6 / campana 'a-“tos ciudadanos
+    siguientes: caldera, /a_ den” escolastito” aparicio; / cerrillos, a don
+    serafin *messones; merced, a
+- 22 h4 [prop] laxa «caldera» recorte: A1_22_h4_20.jpg
+    silleta, ante s's.,con el debido respeto expone: que'en: el_ departamento.
+    de / a caldera;'partido 'del-potrero-:de castillo a encontrado .'senas.
+    evidentes de la / existe
+- 21 h1 [prev] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    la que resuelve la ac­ / cion deducida por don mario f. lopez / contrapon
+    sinforoso escalera por cobro / de arriendos e-indemnizacion de danos / y
+    perjuicios y reconvencion opu
+- 21 h1 [prev] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    ion de reponer el techo de la / casa construida' por el locatario don sin­ /
+    foroso escalera esta, satisfecha pecu­ / niariamente con la nueva
+    construccion / .levantada por est
+- 21 h1 [prev] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+     cuyo corredor esta / destruido, y que aun subsiste, debe ser / reparado a
+     costa de escalera, colocando­ / la en' condiciones, de prestar los servi­ /
+     cios a que fue destinada,
+- 21 h1 [prev] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    o ha demostrado, que su des­ / truccion provenga de causa extrana a / su
+    culpa;—que escalera no es responsa­ / ble. dela- destruccion delos cercos de
+    la / finca, porque no • es
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    s dti /  / agro rbaal le josi /  / causa-—d. mario e e lopoz demanda /  / a
+    don, sinforiano escalera “por co- bro.de pesos. en juicio ordinario, / , y
+    este reconviene. /  / fallo. / en sal
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    que resuelve la accion deducida por: “don mario y. lopez|> / contraldon
+    sintoroso escalera por cobro / de arriendos e- -indemnizacion de danos /  /
+    y perjuicios y reconvencion
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    acion de reponer el techo de la / casa construida: por el locatario don
+    sinforoso escalera esta, satisfecha: pecuniariamente con la, nueva
+    construccion / levantada por este
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    destruido, y que aun subsiste, debe ser / frrrx, usandivaras /  / reparado a
+    costa-de escalera, colocandola, en' condiciones. de prestar los servicios a
+    que fue destinada, po
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    ha demostrado. que su des-: /  / truccion provenga de casa extrana a / su
+    culpa; —que escalera no es. vesponsable. de.la- destruccion de los cercos de
+    la / finca, porque no” es
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — ANILLO 2 (sin mirar)
+--------------------------------------------------------------------------------
+
+- 5 h1 [prev] wierna
+    os autos no figu­ / ra el titulo traslativo de dominio en fa­ / vor de don
+    bautista wierna. / en aquellas operaciones que corran / d'e fs. 57 a fs. 59
+    vta, efectuadas por el /
+- 5 h1 [prev] wierna
+    ero, repito, que / no figura en autos el titulo de compra, / hecha por don
+    bautista wierna a don / lei de creacion del boletin / el senado y camara de
+    diputados de la / provinc
+- 5 h1 [prop+prev] wierna
+    e-los diversos titulos que acredi­ / tan el* derecho de propiedad de don /
+    bautista wierna: a los terrenos com­ / prendidos o denominados «la finca», /
+    tampoco existen los qu
+- 5 h1 [prop+prev] wierna
+    ueuto / que al naciente de ellos,existe realmen­ / te una propiedad de don
+    bautista / wierna, y el terreno disputado y que se / pretende ahora
+    reivindicar es solamente / la fra
+- 5 h1 [prev] wierna
+     que gira de norte a* / sud. / sentado este antecedente, es decir, / que don
+     bautista wierna no ha tenido / titulo de propiedad sobre esa fraccion, /
+     resulta, evidente que el r
+- 5 h1 [prop+prev] wierna
+     derecho de dominio / el actor, pues ni siquiera ha demostra­ / do que don
+     bautista wierna haya po­ / seido esos terfenos a titulo o animo domim. /
+- 5 h1 [prop] wierna
+     estos autos no figura el titulo traslativo de dominio en favor de don
+     bautista wierna. /  / en aquellas operaciones que corren / de ia. 57 413.
+     59 vta, efectuadas por el /  /
+- 5 h1 [prop] wierna
+     hacia el este con / el callejon que girando de norte a sud, / conduce al
+     molino de wierna y despues / al roserio de lerma; pero, repito, que / no
+     figura en autos el titulo d
+- 10 h4 [prev] murua
+    rez? /  "caldera;  /   / ■ titulares—sres adolfo - vidal, abe­ / lardo
+    figueroa, carlos murua. / ...suplente— sr,. augusto rejis.       /   campo-
+    .sanio. / ia seccion /    /   titula
+- 10 h4 [prop] murua
+    s —srog- adolfo. vidal, abe- | suplente—julio-s. mariani. / ardo figueroa,
+    carlos murua. : ear / suplente se. augusto rejis. la pe omo / campo" sant a
+    - “titularos-nsres:
+- 8 h3 [prev] isasmendi
+    por los senores robustianoy / nestor-patron costas, abraham cornej o / y
+    ricardo j. isasmendi, la cual copia­ / da con sus proveidos dice asi. -senor
+    / ministro de haciend a.—ro
+- 8 h3 [prev] isasmendi
+    ciliado en /  esta ciudad en'la calle caseros, por si / y por sus socios
+    ricardo j. isasmendi, / abraham cornejo y nestor. patron cos­ / tas a s. s.
+    con el debido respeto - deci
+- 8 h3 [prop+prev] isasmendi
+    or los / senores robustiano y -nestor patron / costas, abraham cornejo y
+    ricardo / j. isasmendi la cual copiada con sus' / proveidos dice _asi.—senor
+    ministro „de / -hacienda:—rob
+- 8 h4 [prev] isasmendi
+    miciliado en esta ciudad enla / calle caseros, por-si y por sus
+    .sociosricardo j. isasmendi,-abraham^ gorpe-1 / jo_y nestor patron costas a
+    8. s. con / el debido respecto deci
+- 8 h4 [prev] isasmendi
+    n. dentro del termino de-ley— ■ / salta, octubre 24 de i90"8—waldino /   /
+    ricardo j. isasmendi, abraham. cotpejo /   y nestor patron cfistas, a 8. 8.
+    con el / debido respeto deci
+- 8 h4 [prop+prev] isasmendi
+    o en esta ciu; / dad en’la calle caseros,, por si y por  /   / sus socios'
+    ricardo j. isasmendi, abra-; / ham cornejo y'nestor patron costas, a  /   /
+    ,8. s, con el ■ debido-’ respe
+- 8 h5 [prev] isasmendi
+    iado en esta / ciudaren la’ calle caseros',’jjor si y por / -sus
+    socios'ricardo- j. isasmendi, abraham cornejo y ne'stor patron'costas, a /
+    8.- 8- con el debido respeto decimo
+- 8 h5 [prop+prev] isasmendi
+    iliado en esta / .oiudad en la calle caseros, por. si y por / eus soqios
+    ricardo j. isasmendi, abraham 'cornejo y^nestor patron costas, .a / 8. 8.
+    con-.el debido, respeto., de
+- 8 h5 [prev] isasmendi
+     casado, domi­ / ciliado en la calle caseros, por si y por / sus socios,
+     ricardo j. isasmendi, abraham cornejo y nestor patron costas a / 8. s. coh
+     el debido’5 respeto decimos
+- 8 h6 [prop+prev] isasmendi
+    los senores’rqbustian o / y 'nestor- patron costa, abraham corne­ / jo y
+    ricardo j. isasmendi, "la cual co­ / piada con sus proveidos, - dice asi:— /
+    senor ministro fie hacienda
+- 8 h6 [prev] isasmendi
+    iadojen esta ciu­ / dad, ’en la calle caseros, por si y por / sus socios
+    ricardo j. isasmendi, 'abra­ / ham cornejo y nestor patron costas, a / 8;'8.
+    con el debido - respeto dec
+- 8 h6 [prev] isasmendi
+    r los senores robusti-. / no y nestor patron costas, adraham / cornejo y
+    ricardo t. isasmendi; la cual / copiada cou.sus proveidas dice asi:— / .
+    senor ¡ ministro -de:hacienda—r
+- 8 h6 [prev] isasmendi
+    iado en esta ciu­ / dad, en la calle oaseros por si y por sus / socios
+    ricardo - j. isasmendi, abraham ■ / cornejo y nestor. patron. costas, s. 8.
+    / con el debido respeto decimo
+- 8 h6 [prev] isasmendi
+    iado en esta ciu-   / dad en la calle caseros, por si y por / sus socios
+    ricardo !. isasmendi abra­ / ham cornejo y nestor patron costas, a. / si 8;
+    con el debido respeto dice:
+- 8 h3 [prop] isasmendi
+    termino de ley. / costas, abraham cornejo y kicardo|” salta octubre 22 de
+    1908. / j.isasmendi la “cual copiada -con sus|= . ? waldino kiarte. /
+    proveidos dice asi.---senor min
+- 8 h3 [prop] isasmendi
+    por los senores robustiano y / nestor patron costas, abraham cornejo / y
+    ricardo j. isasmendi, la cual copiada econ sus proveidos dice asi. --senor /
+- 8 h4 [prop] isasmendi
+    oz senores robustiano y. /  / nestor patron costas, “abraham cornejo /  / “y
+    ricardo'j, isasmendi,' la “cual copiada [8 /  / con sus proveidos dice
+    asi:---senor mi-' /  / nistro de haci
+- 8 h5 [prop] isasmendi
+    or los "senores robustino y nestor patron costas, abraham / cornejo -y
+    ricardo'j, isasmendi, la cual / copiada con sus proveidos, dice asi: / senor
+    ministro de hacienda: —robu
+- 8 h5 [prop] isasmendi
+    ciliado ex: esta / ciudaden la callo caseros, por si y por / «sus sotios
+    ricardo j. isasmendi, abra: / ham cornejo: y nestor patron” costas, a / s:
+    5. con el “debido: respeto de
+- 8 h5 [prop] isasmendi
+    or los senores -robus-y oro cuya muestra “acompanamos; vha-| nejo y
+    ricardo-j,' isasmendi,. 14 cual |fiano y- nestor patron costas, «abraham /
+    ciendo'uso“del dereclo que “
+- 8 h5 [prop] isasmendi
+     que “og acuerda |'copiada con “sus proveidos; dice asi:—|cornejo y ricardo
+     'j. isasmendi, la. cual / el articulo:11:1:del (- de-m. y 'concor-| senor
+     ministro de hacienda—
+- 8 h6 [prop] isasmendi
+    iado en: esta: ciudad en la .calle caseros, por si y por / sus socios
+    ricardo -j. isasmendi abraham cornejo y nestor patron costas, 4, / s. $; con
+    el debido respeto dice: qu
+- 8 h6 [prop] isasmendi
+    de. concesion minera, /  / y nestor: patron costa, abraham corne=1' / jo y
+    ricardo j. isasmendi, la cual co: / piada con sus proveidos, - dice asi: — /
+    senor ministro de hacienda:
+- 8 h6 [prop] isasmendi
+    iliado_en esta ciudad, en la callo caseros, por si “y por / sus socios
+    ricardo j. isasmendi, "abraham cornejo y nestor patron costas, a /  / que
+    segun consta por escritura pub
+- 17 h4 [prev] manzano
+    l rio que cae fie la / cuesta del obispo; por elsud eon la / quebrada que.
+    cae del. manzano; por / el naciente con el rio que' baja de la / cuesta del
+    obispo y por ^el ponient
+- 17 h4 [prop+prev] manzano
+    n quien la divide el filo / del cerro que cae a' caro—venta «ad / .corpus».
+    / ' 5a el manzano — / , tasada en .pesos 700 m/n.—colin­ / da: por el norte
+    con la quebradadel maray;
+- 17 h4 [prev] manzano
+     partido de escoipe / «e1maray.«,*' e las arcas* / «campo largo»,
+     ■«la-cueva» y «el manzano»   / tasacion baratisima     / ■forman un solo-
+     cnerpo   / se vendaran en un solo lot
+- 7 h5 [prop+prev] manzano
+     norte, el arro­ / vo de san roque desde su nacimiento; al / sud, la
+     quebrada de el manzano-, al nar / ciente, la quebrada de cameso guatanci; /
+     y al poniente, el rio iticapuy
+- 8 h7 [prev] manzano
+    al norte, el arrovb de san roque desde su nacimiento; al / sud, la quebrada
+    de el manzano-' al na­ / ciente, la quebrada de’cameso guatanci; .  / y al
+    poniente,, el rio inca
+- 17 h4 [prop] manzano
+    io que cae de' la. /  / cuesta del obispo; por el -sud eon- la / quebrada
+    que cae del manzano; por /  / el naciente con el tio que baja de la / cuesta
+    del obispo y por el poni.:nt
+- 17 h4 [prop] manzano
+     don. raim:ndo colque, :con' quien la divide el filo / a4' caro—venta «ad /
+     ' 5: el manzano— /  / tasada en .pesos 700 m/n.—colinda: por el norte con
+     la quebrada / que / cae del m
+- 8 h7 [prop] manzano
+    l norte,-el arrovo de san roque desde 'su nacimiento; al / sul, la quebrada
+    de el manzano'' al naciente, la quebrada de 'cameso guatanci; . / y al
+    poniente, el rio incapuy
+- 7 h5 [prop+prev] lagunilla
+    que en” el camino.que ya a ja que­ / brada del torohay una quebrada que se /
+    llama, lagunilla departamento de rosario / di lerma, de propiedad de -don
+    matias / chuchuy, domicili
+- 7 h5 [prop+prev] lagunilla
+    e rs unida­ / des, la terminacion del cordpn de la izquierda de dicha
+    quebrada de lagunilla y / a dos kilometros mas o menos de la / linea'
+    trazada psra el ferrocarril a huayt
+- 8 h7 [prev] lagunilla
+    e un- el "camino que va a la que­ / brada del.toro hay una quebrada que se /
+    llama, lagunilla. departamento, de rosario / de", herma, de propiedad de don
+    matias / chuchuy, domic
+- 8 h7 [prev] lagunilla
+    ds unida­ / des,ria terminacion del cordon de la iz­ / quierda de dicha
+    quebrada de lagunilla y / a dos' kilometros mas o. menos , de la / linea
+    trazada psra el ferrocarril-’ a.
+- 8 h7 [prop] lagunilla
+    e .en- el “camino que va a la quebrada del toro hay unna/quebrada que se /
+    llama, lagunilla departamento, de rosario /  / “hecha la labor legal y al
+    presentar las|de eerma, de
+- 8 h7 [prop] lagunilla
+    ostas—u- | des, ja terminacion del cordon de la: izquierda de dicha quebrada
+    de-lagunilla y. /  / jados' kilometros mas 0..menos. de la / /jinea trazada
+    psra el ferrocarrii a
+- 13 h1 [prev] betania
+     sin apodo, de / 18 anos de edad, soltero, jornalero, ar­ / gentino,
+     domiciliado en betania, partido / de la vina, jurisdiccion del' departa­ /
+     mento de campo santo; acusado p
+- 14 h2 [prop+prev] betania
+    sin apodo, / de 23 anos de edad, soltero, jornalero,. /   argentino,
+    domiciliado en betania juris­ / diccion del departamento de campo / santo,
+    acusado por lesiones a pedro / ma
+- 13 h1 [prop] betania
+    , sin apodo, de / 18 anos de edad, soltero, jornalero, arg'entino,
+    domiciliado en betania, partido / de la vina, jurisdiccion del departamento
+    de campo” santo; acusado por
+- 7 h5 [prev] los porongos
+    a para, la, medicion de las / unidades-solicitadas;.el centro.de la que­ /
+    brada de los porongos.—que c.bnio se ig­ / nora el nombre y domicilio del
+    propieta­ / rio del terreno;, p
+- 7 h5 [prop] los porongos
+    ciente notificado con la publica-|crean con"derecho ¿este pedimento.— /  /
+    brada de los porongos.—que. conio se ig-cion de edictos. ¿art. 25 del codigo
+    de | salta, noviembre” 5
+- 22 h4 [prev] cerro nevado
+    ado sobre ja sen / da de. jas animas, a. los . loo metros al / sud del
+    paralelo del cerro nevado puuto / to c del cropuis, mediran 5oo metros en /
+    linea recta al sud, hasta el punt
+- 10 h6 [prev] aramayo
+    arias, / hace saber por medio del presente edicto, / que a peticion de
+    don-napoleon aramayo,, / -se ha pronunciado la siguiente resolucion /
+    —salta, "noviembre 7 de 1908—autos
+- 14 h2 [prev] aramayo
+    os; estan las declaraciones de los testigos presenciales ' del su­ / ceso
+    domingo aramayo, y* leocadio / alarcon fs. 4.  / . l, / ' 3* que recibida la
+    declaracion de pe­ / dro m
+- 14 h4 [prev] aramayo
+    ntes marcas: / 41 con marca de don-anselmo figueroa.  / .' / 33 con- marca
+    del senor- aramayo, / 9. con marca de er herto cayojacada comprador
+    entregara el 20 % / del importe de
+- 16 h2 [prev] aramayo
+    , francisco lopez, sergio lastra, / claro plaza, -juan. gregorio cordero y /
+    felipe aramayo, resulta presunciones / -mas o menos fuertes de la paternidad
+    / pretendida por la p
+- 8 h9 [prev] aramayo
+    ias, / hace .saber por medio del presente edicto;; / que a peticion de
+    dbnnapole’on aramayo.' / ■se ha pronunciado la siguiente resolucion /
+    —salta, noviembre 7 de 1908'-autos
+- 10 h6 [prop] aramayo
+    arias, / hace saber por medio del presente edicto, / que a peticion de
+    don-napoleon aramayo,. / -se ha pronunciado la siguiente resolucion /
+    —salta, “noviembre 7 de 1908—autos
+- 14 h2 [prop] aramayo
+    dos, estan las declarationes de los testigos presenciales ' del suceso
+    domingo “aramayo y' leocadio / alarcon is. 4. 2 n / ” 3+ que recibida la
+    declaracion de .peboletin o
+- 14 h4 [prop] aramayo
+    ntes marcas: /  / 41 con marca de don: - anselmo fj¡gueros. /  / 33 con:
+    mara del senor aramayo, / a con marca de er herto cayoja. /  / cada
+    comprador entregara el 20% / del importe d
+- 16 h2 [prop] aramayo
+    a, prancisco lopez, sergio lastra, / claro plaza, -juan gregorio cordero y /
+    felipe aramayo, resulta presunciones /  / florentina san roque y que esas
+    rela-"unite epuftetov /  /
+- 8 h9 [prop] aramayo
+    er por medio del presente edicto, | torino ce ra / que a peticion de don
+    napoleon aramayo.| tl. casa bconsta de tres habitacio-se ha pronunciado la
+    siguiente resolucion
+- 20 h3 [prop] angosto
+    sto" de “fa! / 15 vta, de fecha 14 del mes'“ppdo.* que'| el auto de:
+    tefefonicia."angosto ». maa-|. / ordena se: tenga ¡por:no": hecha -la. :ex-
+    red secretario; salta, nav
+- 19 h4 [prop] el bordo
+    to a «mistos», «pozo / la'piedra» y <guayacan», de estos /  / ¡puntos
+    rectamente "por“el bordo firme /  / a la poblacio 1: del
+    «garmen»debnartamento de oran, de alli'a las «varas
+- 7 h5 [prev] porongos
+    ra, la, medicion de las / unidades-solicitadas;.el centro.de la que­ / brada
+    de los porongos.—que c.bnio se ig­ / nora el nombre y domicilio del
+    propieta­ / rio del terreno;, p
+- 7 h5 [prop] porongos
+    te notificado con la publica-|crean con"derecho ¿este pedimento.— /  / brada
+    de los porongos.—que. conio se ig-cion de edictos. ¿art. 25 del codigo de |
+    salta, noviembre” 5
+- 19 h4 [prev] parroquia (FP conocido: al dema)
+    iti'ta e1 / calo de brmhu-os don antendr .a.-.nvsdc.p / evjuez de phz nuiu.
+    i de la parroquia-dil / rei-tural :ha ordenado se eirg' por- e-diyw.1 / al
+    demandado por ignorarse t
+- 7 h1 [prop] despensa
+     los mozos santiago cabrera y juan lopez, son los / que manejan las llaves
+     de las despensas o depositos en esos dias. /  / 2. que por la declaracion
+     del testigo. manuel toran
+- 8 h3 [prev] el borde
+     el camino nacional de salta de «marina», encuadrada dentro de los' /
+     abolivia, y el borde deja segundala- ----- -  / guna de.«el toro». en
+     cuanto al nom­ / bre.y‘domicilio d
+- 8 h4 [prev] el borde
+    l linde de una quebrada y / un terreno con cortadera que termina en / el
+    cienego, y el borde de’ .la . segunda / laguna * del toro, por el.. o.. el
+    mismo / ■cerro y la- cercani
+- 8 h3 [prop] el borde
+    , encuadrada dentro de los * / celese por el escribano de gobierno, |a
+    bolivia, y el borde de la segunda la- ¡siguientes limites: por el n, e. el
+    mis- la. fianza que teni
+- 8 h4 [prop] el borde
+    e de una, quebrada: y /  / un terreno con cor tadera que termina en: /  / el
+    cienego, y el borde de la. segunda / laguna del toro, por, el. o. el mismo /
+    -cerfo y la: cerrania. ---
+- 15 h3 [prev] los matos
+     s.   /   / juzgado del dr. vicente aria’; / ■ i / salta/ octubre 29 de
+     1908. / y vistos:—los matos promovidos por / don telesforo zapata, contra
+     don ma­ / nuel rosa zapata sobre nuli
+- 17 h4 [prev] la laguna
+    eno de petrona cruz; por el -napiente desde.el chorro azul, linea rec­ / ta
+    hasta la laguna, lindando con te­ / rrenos de ia testamentaria del finado /
+    atanasio gu’zman, es de
+- 17 h4 [prop] la laguna
+    ndando con. terrenos de la testamentaria del finado /  / ¡atanasio guzman,
+    es decir la laguna / seca, linea al poniente, filo arriba hasta dar" con la
+    cumbre alta del pelado, /
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — ACTORES (nombre completo o con inicial) (sin mirar)
+--------------------------------------------------------------------------------
+
+- 15 h2 [prop+prev] dario arias (1946) completo
+     no se corrio vista, tambien es cier­ / to que la parte que representa' el
+     doctor / dario . arias se presenta a fs 226 y / hace merito de las
+     cuestiones . promo­ / vidas por don sat
+- 10 h4 [prev] adolfo vidal (1908) completo
+    - adolfo loutayf. .. / suplente—sr. romulo juarez? /  "caldera;  /   / ■
+      titulares—sres adolfo - vidal, abe­ / lardo figueroa, carlos murua. /
+      ...suplente— sr,. augusto rejis.       /   ca
+- 10 h4 [prop] adolfo vidal (1908) completo
+    molinos /  / “calder a: ,| antonino salaligue, abertano; colina. n titulares
+    —srog- adolfo. vidal, abe- | suplente—julio-s. mariani. / ardo figueroa,
+    carlos murua. : ear / suplente
+- 10 h4 [prev] carlos murua (1908) completo
+    ulo juarez? /  "caldera;  /   / ■ titulares—sres adolfo - vidal, abe­ /
+    lardo figueroa, carlos murua. / ...suplente— sr,. augusto rejis.       /
+    campo- .sanio. / ia seccion /    /   titula
+- 10 h4 [prop] carlos murua (1908) completo
+    itulares —srog- adolfo. vidal, abe- | suplente—julio-s. mariani. / ardo
+    figueroa, carlos murua. : ear / suplente se. augusto rejis. la pe omo /
+    campo" sant a - “titularos-nsres:
+- 10 h4 [prev] augusto rejis (1908) completo
+    lares—sres adolfo - vidal, abe­ / lardo figueroa, carlos murua. /
+    ...suplente— sr,. augusto rejis.       /   campo- .sanio. / ia seccion /
+    /   titulares—sres. dr. julio cornejo, / sant
+- 10 h4 [prop] augusto rejis (1908) completo
+    e- | suplente—julio-s. mariani. / ardo figueroa, carlos murua. : ear /
+    suplente se. augusto rejis. la pe omo / campo" sant a - “titularos-nsres:
+    joge de-maiz y pep requion, - supl
+- 22 h4 [prev] odorico diaz (1908) completo
+         / * a si s el senor ministro, de- hacienda / de la-provincia s. d;—el
+         suscrito-odoricodiaz,, yecitio-de la capital'en, su nombre / y en .el
+         dei senpr emilio. fi?essart, vec
+- 22 h4 [prev] odorico diaz (1908) completo
+    nes,’la casa ubicada en ja calle / sarmiento-num 66,;.entre.; caseros y es­
+    / pana.—odorico diaz.—a.despacho-el sietede diciembre de 19o8: conste
+    riarte.—mi­ / nisterio de hacien
+- 22 h4 [prop] odorico diaz (1908) completo
+    es..—no hay: ningun: / otro cateo. solicitado en. la, region.—sera' /
+    usticia ect. —odorico diaz-_otro, * si digo; / que senalo domicilio, a
+    objeto. de las notificacasiones,'la c
+- 22 h4 [prop] emilio fressart (1908) completo
+    —el suscrito-odorico / diaz, vecino-de la capital en ,su nombre / y en el
+    del senor emilio. fressart, vecino. / de la, silleta, ante s's.,con el
+    debido respeto expone: que'en: el_ de
+- 9 h3 [prop+prev] rafael usandivaras (1909) completo
+    a, noviembre 10 de 1908, / vista la precedente renuncia, formu-  / ladaporel
+    doctor rafael usandivaras,   / del cargo de vocal del directorio del /
+    banco- provincial' y considerandose at
+- 22 h4 [prev] manuel nunez de la rosa (1909) completo
+     imor.te. dei. / inmueble, en-sena, sin perjuicio'. de .oto­ / narlo
+     totalmente. /   / -manuel nunez de la rosa / . ..martiliero publico. / 376
+     v. enero 21 (85) '  /   / fenicios de minas / ! senor min
+- 22 h4 [prop] manuel nunez de la rosa (1909) completo
+    corro negro; del” tirao, catastrada / en. tres mil-pesos, y ubicada en el
+    depar- “manuel. nunez de la rosa / tamento del rosario dejlerma -entro, jos
+    -—. martillero publico. / siguientes: po
+- 6 h4 [prev] francisco aleman (1910) completo
+    os y perjuicios—re­ / gulo los -honorarios del dr. carlos se-, / rrey y
+    procurador- francisco aleman en / la suma’de sesenta y treinta, pesos *yn /
+    respectivamente pitia. cada uno.,de
+- 7 h3 [prev] francisco aleman (1910) completo
+    norarios del doctor,se­ / mitica-con arreglo al art.’214 c. de rrey'y"
+    procurador-francisco aleman en / procedimientos- y que ademas no se. jus.-
+    las sumas de dos mil y.-seteciento
+- 6 h4 [prop] francisco aleman (1910) completo
+    —danios y -perjuicios—regulo los honorarios del dr. carlos serrey- y
+    procurador francisco aleman en / a. suna; de sesenta y tweiita. pesos mp /
+    rospectivainente para cada uno, de e
+- 7 h3 [prop] francisco aleman (1910) completo
+    norarios del doctor .secritica: con arreglo al art. 214 c. de rrey y
+    procurador-francisco aleman en / procedimientos y que ademas no se. jus-[las
+    sumas de dos "mil y -seteciento
+- 20 h4 [prev] m. r. alvarado (1911) completo
+    e exijife ei"i() / pbr'pientb en sena,¡al-comprador. 1'~-' / 380 v erfefoto
+    mi r. alvarador j*  / , i • - * k -  /      / _ • . " ' ‘ u *  / - ' , * ;
+    .1 / :    ktiotos    /   /    /
+- 20 h4 [prev] m. r. alvarado (1911) inicial
+    e exijife ei"i() / pbr'pientb en sena,¡al-comprador. 1'~-' / 380 v erfefoto
+    mi r. alvarador j*  / , i • - * k -  /      / _ • . " ' ‘ u *  / - ' , * ;
+    .1 / :    ktiotos    /   /    /
+- 3 h2 [prev] luis linares (1911) completo
+    on lo declarado pop­ / el doctor manuel landivar, carlos gran­ / de;'jose m.
+    salva, luis linares y juan / martin leguizamon y que aunque *”no / han sido-
+    ratificadas las declaracio
+- 5 h3 [prop+prev] luis linares (1911) completo
+    ituada al norte dela que / hoy se disputa y*que aunque la declara-cion del
+    doctor luis linares pudiera.te­ / ner 'algun alcance,por la respetabilidad /
+    del testigo, ella no es ^p
+- 7 h3 [prev] luis linares (1911) completo
+    r, y olemant, .ei^concordapcia, con / la presuncion que nos
+    arroja.la'deldoc­ / tor luis linares, que se practico "el des­ / linde de
+    los. terrenos _e.n litigio, un acto  /     / pos
+- 9 h3 [prev] luis linares (1911) completo
+     el proyecto / destina la cantidad de doce mil pesos / nn/m.  / ’ / dios
+     guarde a v. h. / luis linares ■ /   /   santiago m. lopez /    / “ / el
+     senado y camara de diputados de / la provincia.de
+- 9 h3 [prev] luis linares (1911) completo
+    es del / comercio e industrias estan completa­ / mente servidos. / dios
+    guarde av; h. / luis linares / santiago m. lopez. / esta / y se /
+    encontrandose ausente el senor es­ / cribano de gobi
+- 11 h4 [prop] luis linares (1911) completo
+     el criterio de vuestra, -honorabilidad, /  / dios guarde a vuestra
+     honorabilidad. /  / luis linares . / sanrrago “m. lorxz. / eli senado y
+     camara de diputados de / la' provincia de salt
+- 3 h2 [prop] luis linares (1911) completo
+    l landivar, carlos granmente los terrenos que les pertenece y de; jose
+    m.salva, luis linares y juan / que la prescripcion que invoca se funda
+    martin leguizamon y que aunque n
+- 7 h3 [prop] luis linares (1911) completo
+     y clemant, .em n concordancia. con / la presuncion que nos arroja, la-del
+     doctor luis linares, que se practico el deslinde de los. terrenos _en-
+     litigio, un acto / posesorio a
+- 9 h3 [prop] luis linares (1911) completo
+    del / comercio e industrias estan completamente servidos. /  / dios. guarde
+    a v: hl. /  / luis linares / santiago m. lopez, /  / ministerio de /
+    hacienda /  / salta, noviembre 10 de 1908, / vista
+- 1 h3 [prop] gavino sanchez (1911) completo
+    io /  / es copia'nel del original.” / santos 22 mendoza, / secretario. /  /
+    sucesion de don gavino sanchez /  / en salta de siete. “de oetubr e del.ano
+    /  / - mil noyecientos ocho, reunidos los
+- 19 h4 [prev] desiderio ruiz (1911) completo
+    ia fiel / salta, noviembre 28 de 1908.—nriqtte / kiix.^too.  /    /    i /
+    pedro verbena, desiderio ruiz, here­ / deros, pedro perez, paula m. de
+    so-riano, indalecio, rosa?,jbse. arena, /
+- 21 h5 [prev] desiderio ruiz (1911) completo
+    or milagro, raiz. fructuosa / diaz, dolores delgado, corina vera, / •pedro
+    verbena, desiderio ruiz, here­ / deros, pedro perez, paula ni.' de soriano,
+    indalecio rosas, jbse arena, /
+- 19 h4 [prop] desiderio ruiz (1911) completo
+    do por jgnorarse au domicili; /  / | venrivo trabado en: tos -ueldos
+    devengados /  / a, desiderio ruiz, herederos, pedro perez, phula m. de soz /
+    riano, indalecio rosas, jbse, arena, / c
+- 21 h5 [prop] desiderio ruiz (1911) completo
+    uetuosa | jere conveniente.. / diaz, dolores delgado, corina vera, / pedro
+    verhena, desiderio ruiz, herederos, pedro perez, paula m. de so-. / riano,
+    indalecio rosas, jbse arena, /  /
+- 10 h4 [prop+prev] escolastico m. aparicio (1911) completo
+    cuesta.. ' ‘ ",  /    /    / " '.■derrillos—si> serafin mesones.,’ . . / ’
+    caldera,—sr. escolastico m. aparicio. / campo santo^-la seccion—sr. electo /
+    mendilaharzu, ’  / ’ .  / ,  / .. / • campo santo—2
+- 10 h4 [prop+prev] escolastico m. aparicio (1911) inicial
+    cuesta.. ' ‘ ",  /    /    / " '.■derrillos—si> serafin mesones.,’ . . / ’
+    caldera,—sr. escolastico m. aparicio. / campo santo^-la seccion—sr. electo /
+    mendilaharzu, ’  / ’ .  / ,  / .. / • campo santo—2
+- 11 h4 [prev] emilio soliverez (1912) completo
+    lta, noviembre 19 del9o8.—zenon / arias.—strio.  /    /   / . habiendose
+    presentado don emilio soliverez pidiendo posesion judicial de unos /
+    terrenos ubicados en la silleta, departa­ / me
+- 12 h1 [prev] emilio soliverez (1912) completo
+     de / .1908.' / felix usandivaras / . ]uan b: gradina, / s. de ja c. de dd.
+     / angel zerda / emilio soliverez / ' s. del s.. / departamento de gobierno.
+     / . salta, agosto 14 de 19o8.. / tengase por
+- 12 h3 [prev] emilio soliverez (1912) completo
+    uese, etc. / sala de sesiones, salta, nbre. 18 de 1908 / angel zerda  /
+    carlos serrey / emilio soliverez  / juan b. gudino / strio. delsenado—strio.
+    dela c. de d d. / departamento / de / gobiern
+- 2 h1 [prev] emilio soliverez (1912) completo
+    ar’ la no existencia de certifica­ / dos que acrediten ese extremo y recio*
+    / angel / emilio soliverez    /   / s. del s. / departamento de gobierno. /
+    salta, agosto 14 de 19o8. / tengase por
+- 21 h1 [prev] emilio soliverez (1912) completo
+    8. / felix, usandivaras / juan.e. gudino: /    / s. de la c. de dd.. / angel
+       zerda  /    /   / 'emilio soliverez  /    /       /    / s. deis.    /
+       /   / departamento de gobierno. / salta, agosto 14 de 19o
+- 4 h1 [prev] emilio soliverez (1912) completo
+     el previsto,por aque­ / lla disposicion legal, pues la .causa en / .angel
+     ____ _ / . emilio soliverez / -s. del s: / departamento de gobierno.  /
+     ___________---------- v-~ _------ ——-----
+- 12 h1 [prop] emilio soliverez (1912) completo
+    er ejecutivo. /  / frlix usanpdivaras / juan b. gudino, / s. de ja c.de dd.
+    / angel zerda / emilio soliverez / "s, del $... / departamento de gobierno.
+    / «salta, agosto 14 de 1908. /  / por la ley,
+- 12 h3 [prop] emilio soliverez (1912) completo
+     co- | “aygrel zerda carlos serrey / to, titulo supletorio, sin perjuicio de
+     me-| emilio soliverez juan b. gudino / jor derecho. - " |strio. del senado
+     —strio; de la c. de d d, /  / ar
+- 15 h1 [prop] emilio soliverez (1912) completo
+    de / 1908. : /  / felix usandivaras" /  / juan b. gudino. / s. de la c.de
+    dd. / angel zerda / _lemilio soliverez / s. del s. / departamento de
+    gobierno. / salta, agosto 14 de 1908. /  / tengase. por ley
+- 19 h1 [prop] emilio soliverez (1912) completo
+     10 de / 1908: / pelixusandivaras / juan b., gudino. / a s.de la-c, de, dd.
+     / angel zerda.emilio, soliverez, / s. de 1s. / departamento de gobierno. /
+     salta, agosto 14 de' 1908. /  / tengase por le
+- 2 h1 [prop] emilio soliverez (1912) completo
+    osto 10 de / - telix usandivaras / juan b. guarno, /  / . s,de la c,de dd, /
+    angel zerda /  / emilio soliverez / $. del s, /  / "departamento de
+    gobierno. /  / ” salta, agosto 14 de 1908. /  / tengase por
+- 21 h1 [prop] emilio soliverez (1912) completo
+    sesiones salta, agosto 10 de /  / juan. b. gudino: / s. de la cde dd.. /
+    angel zerda | / ¿emilio soliverez / s. del s. / departamento de gobierno. /
+    salta, agosto 14 de 1908. /  / tengase por ley
+- 4 h1 [prop] emilio soliverez (1912) completo
+    10 de / 1908. “fenix usandivaras / juan b. gudino, / , s. dela c.de dd. /
+    angel zerda / . emilio. soliverez / "departamento de gobierno. / salta,
+    agosto 14 de 1908. /  / tengase por ley de la pro
+- 5 h1 [prop] emilio soliverez (1912) completo
+    s por el /  / a q a /  / fit usandivaras / juar lb, gudino, / s, de la c.de
+    dd, / angel zerda / emilio soliverez / s. del s. / bepartamento de gobierno.
+    / sujta, agosto 14 de 1908. /  / albacea testamen
+- 11 h3 [prev] alberto escudero (1916) completo
+    tes razones: que a la hora que / brochero se iba .a comer’ contaba el /
+    declarante (alberto escudero) unas ve­ / ces solo y otras con, alfredo lopez
+    el / dinero que habia de venta en l
+- 11 h3 [prop] alberto escudero (1916) completo
+    ustos que tenia, con uno / de los dependientes de la casa. / , 40 que los
+    testi6os: alberto escudero y alfredo lopez fs. 17424 no sa.ben quien sea
+    -el' autor de los hurtos / pero ure
+- 10 h6 [prev] carlos serrey (1916) completo
+    e saber haberse presenna' flores de fernandez para que se pre’- ^>1 dpctot
+    ¿don carlos serrey, ’en-re­ / sente' a hacer valer dentro del termino ele
+    p^sshiacion de don antonio
+- 12 h3 [prev] carlos serrey (1916) completo
+    rt. 4° comuniquese, etc. / sala de sesiones, salta, nbre. 18 de 1908 / angel
+    zerda  / carlos serrey / emilio soliverez  / juan b. gudino / strio.
+    delsenado—strio. dela c. de d d. / depart
+- 15 h4 [prev] carlos serrey (1916) completo
+    el / balverde, provisoriamente vacante, nom­ / brase-curador de la -misma al
+    doctor / carlos' serrey. previa su aceptacion po­ / sesionasele del cargo
+    en''-‘legal forma. / a. bassani.—
+- 18 h3 [prop+prev] carlos serrey (1916) completo
+    ndada,: con cos­ / tas. regulanse los'honorarios de jos / doctores agustin
+    rojas y. carlos. serrey / en lajsuma de’400 y 250 $ respectiva­ /
+    mente.—repongase los sellos, publiquese e
+- 8 h9 [prev] carlos serrey (1916) completo
+     se publicara du­ / rante so dias, hace-saber saberse presen­ / tado el.
+     doctor don carlos serrey, en re.presentacion de don antonio gueljar, soli­
+     / citando deslinde, mensura y a
+- 10 h6 [prop] carlos serrey (1916) completo
+     gue se publicara durante! 30 dias, hace saber haberse presentado“el
+     doctor-don carlos serrey,'en. representacion de don antonio cuellar,
+     solicitando deslinde, mensura y amo
+- 12 h3 [prop] carlos serrey (1916) completo
+    lta, nbre, 18 de 1908 / bandola, la que servira al interesado co- | “aygrel
+    zerda carlos serrey / to, titulo supletorio, sin perjuicio de me-| emilio
+    soliverez juan b. gudino / jo
+- 6 h4 [prop] carlos serrey (1916) completo
+    -y-marcos paz. / —-con costas-—danios y -perjuicios—regulo los honorarios
+    del dr. carlos serrey- y procurador francisco aleman en / a. suna; de
+    sesenta y tweiita. pesos mp / rospe
+- 8 h9 [prop] carlos serrey (1916) completo
+    saber haberse presenp.do que de conforminad. a lo dispuesto tado el doctor
+    don' carlos serrey, en repor el art, 90 del ffodigo de precedimian. /  / le:
+    turios e coins la abona c
+- 12 h3 [prev] augusto p. matienzo (1917) completo
+    al­ / ta-, a los 21 dias de noviembre para su / publicacion en el boletin
+    oficial.— / augusto p. matienzo.—sirio. / juzgado de instruccion / . contra
+    miguel, vildoza,, por lesiones / a antoni
+- 16 h4 [prop+prev] augusto p. matienzo (1917) completo
+    doctor / francisco sosa y secretaria del subscrip­ / to.—salta, diciembre 5
+    de i9o8—augusto / p. matienzo, secretario. ' 212ve7(79) / 'receptoria
+    general de renta   / no conociendose el dom
+- 12 h3 [prop] augusto p. matienzo (1917) completo
+     en salta, a los 21 dias de noviembre para su / publicacion en el boney
+     orician.— / augusto p. matienzo.—strio. feprx usandivaras. /  / juan b.
+     gudino. /  / " juzgado de instruccion a /  / . cont
+- 19 h4 [prop] augusto p. matienzo (1917) completo
+    olad; “eh / salta a los veintinueve dias de octubre / tel ano mil
+    novecientos -ocho=augusto, / p. matienzo, secretario. /  / juzgado de
+    instruccion /  / una casa situada a una / de la' plaza pizar
+- 9 h2 [prop] augusto p. matienzo (1917) completo
+    as del mes de / noviembre del ano 1908 para su publicacion en el boruwnw
+    onsciar.—augusto p. matienzo, secretario; /  / juzga do del dr. bass ani /
+    / l salta, noviembre 10 de 1998. : / y vis
+- 12 h3 [prev] augusto p. matienzo (1917) inicial
+    al­ / ta-, a los 21 dias de noviembre para su / publicacion en el boletin
+    oficial.— / augusto p. matienzo.—sirio. / juzgado de instruccion / . contra
+    miguel, vildoza,, por lesiones / a antoni
+- 16 h4 [prop+prev] augusto p. matienzo (1917) inicial
+    doctor / francisco sosa y secretaria del subscrip­ / to.—salta, diciembre 5
+    de i9o8—augusto / p. matienzo, secretario. ' 212ve7(79) / 'receptoria
+    general de renta   / no conociendose el dom
+- 12 h3 [prop] augusto p. matienzo (1917) inicial
+     en salta, a los 21 dias de noviembre para su / publicacion en el boney
+     orician.— / augusto p. matienzo.—strio. feprx usandivaras. /  / juan b.
+     gudino. /  / " juzgado de instruccion a /  / . cont
+- 19 h4 [prop] augusto p. matienzo (1917) inicial
+    olad; “eh / salta a los veintinueve dias de octubre / tel ano mil
+    novecientos -ocho=augusto, / p. matienzo, secretario. /  / juzgado de
+    instruccion /  / una casa situada a una / de la' plaza pizar
+- 9 h2 [prop] augusto p. matienzo (1917) inicial
+    as del mes de / noviembre del ano 1908 para su publicacion en el boruwnw
+    onsciar.—augusto p. matienzo, secretario; /  / juzga do del dr. bass ani /
+    / l salta, noviembre 10 de 1998. : / y vis
+- 10 h6 [prop+prev] m. sanmillan (1917) completo
+    ermino de treinta uias, bajo- apercibimiento de ley.—salta, octubre 3o
+    del9o8; / —m. sanmillan-, secretario. -  / > / _______'  / __
+    j-185vn3q-(21)i / habiendose presentado el procur
+- 10 h6 [prev] m. sanmillan (1917) completo
+    ra que se!pre'senten a ejercitar sus derechos.—salta, / noviembre 9 .de»
+    -1908 rr-m. sanmillan> / ¡secretario:;. ••  / ' 193vd..i0—(48) / '' ene?
+    juicio sj-xeativo. seguido -p«r ti
+- 10 h6 [prev] m. sanmillan (1917) completo
+     a los interesados po?' / medio del presente edicto—salta,-, octu­ / bre
+     27.de i9o8—m, sanmillan—sect. / 180 v. nbre. 28-(13)  / ‘ / el suscrito
+     escribano secretario del / juzgado de 1
+- 10 h7 [prev] m. sanmillan (1917) completo
+    a como /   herederos o acreedores, bajo apercibimien / to—salta, octubre 8
+    de 1708- m. sanmillan, secretario.  / , -  / 52 / en el-juicio sobre -cobro
+    de honorarios / seguido por el do
+- 11 h4 [prev] m. sanmillan (1917) completo
+    mparezcan a hacerlos valer, bajo apercibimiento. —salta, / noviembre 2o de
+    19o8.— m. sanmillan.— / secretario.  / 2ol v. dbre. 2o. / por orden y
+    disposicion del senor juez / de ia in
+- 18 h3 [prop+prev] m. sanmillan (1917) completo
+    al que / corre feir su espediente respectivo doy / fe,—salta, noviembre 12
+    de 1908. / m. sanmillan / es. sec. • / ____boletin oficial / juzgado del
+    crimen. / salta, diciembre 10 de 1908.
+- 2 h4 [prev] m. sanmillan (1917) completo
+    iara,) ¡ / hacerlos valer bajo.apercibimiento de ley. / salta," octubre 14
+    de 19o8 —m. sanmillan, secretario.  / . lvn15 / suscrito secretario del.
+    juzgado de 1* / instancia a cargo
+- 3 h4 [prev] m. sanmillan (1917) completo
+    on a los herederos interesados de / don martin barbe—salta, octubre 17 de /
+    de 1908—m, sanmillan, secretario. / 3vnbrel9 / chos bajo apercibimiento de
+    ley ante el / juzgado de primer
+- 4 h4 [prev] m. sanmillan (1917) completo
+    ra que se' / presente ante este juzgado en .lo civil y / salta, octubre 21
+    de 1908.—m, sanmillan, / secretario.,________ 175 y, nbre 10—(2) / en
+    el'juicio sobre cobro de honorarios
+- 5 h5 [prop+prev] m. sanmillan (1917) completo
+    no de treinta- dias, bajo apercibi­ / miento de ley. - salta, octubre 3o
+    de!9o8 / - m. sanmillan. secretario / —185vn3o-(21) / habiendose presentado
+    el procurador / publico d. eloy p
+- 5 h5 [prop+prev] m. sanmillan (1917) completo
+    saber a los interesados por / medio del presente edicto—salta, octubre 27 de
+    19o8—m. sanmillan—sect. / 180 v. nbre. 28—(13) / por orden y disposicion del
+    senor juez / de 1“ instanc
+- 5 h6 [prev] m. sanmillan (1917) completo
+     los fines de / las resoluciones o autos precedentes.— / salta, octubre 21
+     de 1908.—m. sanmillan, / secretario,  / 175 v. nbre 10—(2) / habiendo el
+     senor julio carleen soli* / citado e
+- 6 h4 [prev] m. sanmillan (1917) completo
+    ion ha / hacerlos valer bajo apercibimiento de ley / , salta-, octubre 14 de
+    19o8 — m. sanmillan, secretario.  / lvn15 / por el presentense cita, llama y
+    empla-' / za a don segundo m
+- 7 h6 [prev] m. sanmillan (1917) completo
+    os interesados; por / ¿medio dej presente 'edicto—salta, . octu¿ / bre’27 de
+    1908.—’m. sanmillan— sect. ‘ / isoy. nbre. 28—(13)". ¿ . ’ i - .’ - g /
+    $jpor -orden¿y disposicion dei
+- 8 h9 [prev] m. sanmillan (1917) completo
+     es lo que se ha_ce saber a los fines expresados.—salta,. / noviembre 9 de
+     1908 - m: sanmillan. se­ / cretario.  / '  / .192vn27(47) / en al juicio
+     sobre cobro " de honorarios /   segu
+- 10 h6 [prop] m. sanmillan (1917) completo
+    mino de / treinta dias; bajo apercibimiento derecho, / —salta, octubre 28 de
+    1908.-.m. sanmillan.—sect. 183. v. nbre. 28—(16) /  / por disposicion'del
+    sr. juez de primera: / instanci
+- 10 h6 [prop] m. sanmillan (1917) completo
+    ario “la' provincia,, “y /  / medio del presenie edicto—salia,. octubre 27,
+    de 1908—m, sanmillan—seci. /  / 180 v. nbre. 28—(13) z /  / el'suscrito
+    escribano secretario del / juzgado de
+- 10 h6 [prop] m. sanmillan (1917) completo
+     “que 'se :presenten- a ejercitar sus' derechos.—salta, / noviembre 9: de:
+     -1908 =m. sanmillan, / secretario." d.10—(48) /  / “en el juicio ejacutivo
+     seguido per ti / mateo escalante
+- 11 h4 [prop] m. sanmillan (1917) completo
+    ce para que se / presenten a ejercitar sus derechos —salta, / noviembre 19
+    de 1908.—m. sanmillan.— / secretario. 200 v. dbre. 20. /  / do habierto el
+    juici / sucesorio de don lisardo a
+- 11 h4 [prop] m. sanmillan (1917) completo
+    parezcan a hacerlos valer, bajo apercibimiento. —salta, /  / ¡noviembre 20
+    de 1908.—m. sanmillan.— /  / secretario. /  / por orden y disposicion del
+    senor juez / de 12 instancia en lo ci
+- 12 h4 [prop] m. sanmillan (1917) completo
+    del doctor juan b. gudino, secrearia del suscrito. salta, noviembre 24 / de
+    1908.—m. sanmillan.—strio. 68. /  / —— rirs y /
+- 2 h4 [prop] m. sanmillan (1917) completo
+     / in 2 /  / " hacerlos valer bajo apercibimiento de ley. /  / salta,
+     octubre 14 de 1908 —m. sanmillan, secretario. 1vn15 /  / smel suscrito
+     secretario del. juzgado de 1% /  / -instencia a c
+- 4 h4 [prop] m. sanmillan (1917) completo
+    e: corfes' /  / ponden ¿-don-hector- sosa, en la” finca /  / salta, ociubre
+    23 da 1908.—m: sanmillan, secretario. 9 v.: nbre. 24 /  / »valerianos» sita
+    en el departamento. de /  / «anta, m
+- 4 h4 [prop] m. sanmillan (1917) completo
+    s fines de / las resoluciones do. autos precedentes, — / salta, octabre.21
+    de 1908,—m, sanmillan, /  / secretario, 175 y, nbre 10-—(2) /  / en eljuicio
+    sobre cobro de honorarios / geguid
+- 4 h4 [prop] m. sanmillan (1917) completo
+    n 4 los herederos interesados de / don martin barbe-—salta, octubre 17 de /
+    de 1908—m, sanmillan, gecretario, / 178vnbrel19-—(3) - * > /  / . llamase
+    por el presente y por el termi..
+- 6 h4 [prop] m. sanmillan (1917) completo
+    mino de 30 / dias, bajo ayrercibimienta de ley:  - . /  / salta, octubre 23
+    de: 19'8.—m. sanmillan, secretario. *. + y wv. nbre, 24 /  / y ptegnn a /  /
+    habiendose» presentado ante el ju
+- 7 h4 [prop] m. sanmillan (1917) completo
+     “peatenete: / rre en el espediente respectivo.—salta, / detubre “13 de
+     1908—doy te—m. sanmillan, e: 5. /  / el gobernador de li previncio. / de
+     creta: /  / o /  / decrotos /  / de policia: en “
+- 7 h6 [prop] m. sanmillan (1917) completo
+    do.con lo:ordenado .en el / a e o o o | decreto del 29 de octubre
+    -ppdo"salta; / _—=m, sanmillan, secretario.  -|prasenteante este juzgado en
+    -lo civil: y | secretario. . * _ “
+- 7 h6 [prop] m. sanmillan (1917) completo
+    o'que el suscrito. se.eraplaza:a-todos-los que-se crean con_de: |bre"27. e
+    1908—m. sanmillan—sect. * / ¿lobo,-para que los hagan valer 'en cual: |; a
+    "|.de deslinde, mensura
+- 8 h8 [prop] m. sanmillan (1917) completo
+     ley.—salta, octubre-3o. de 1908 / “cite; por edictos a todos los que se,
+     consi-| m4. sanmillan, secretario... .-' / «deren con derecho a'ella en
+     cualesquier po -"* —185vnbo0 (2
+- 8 h8 [prop] m. sanmillan (1917) completo
+    mino. de / treinta dias, bajo apercibimiento derecho; / salta, octubre '28
+    de 1908. m. sanmillan.—sect. e 183-v. nbre. 28—(16) /  / isposicion del sr.
+    juez; de primera. /  / instarciae
+- 8 h8 [prop] m. sanmillan (1917) completo
+    ,los interesados pork / medio del. presente” edicto--salta, .octuz / bre 27
+    de.1908—m. 'sanmillan—sect. /  / -por 'el pronente.se cita. lama- y emplaza
+    a don segundo; - magarzo. ¡pa
+- 8 h9 [prop] m. sanmillan (1917) completo
+    aber a los fines expresados,—salta,. / henorari ds ms :., | noviembre 9 de
+    1908 - m. sanmillan, se= / enorarios que” sigo routra don. martin | cretarjo
+    y  1924yn27(47) / barbo, u
+- 8 h9 [prop] m. sanmillan (1917) completo
+    en mi escritorio. /  / don martin barbe- salta, outubre 17 de| noviembre 9
+    de 1908 —m. sanmillan, / 35 19084, sanmillan; secretario, |. [secretario. -
+    193vd.10—(48) / 173vnbre189—(
+- 5 h6 [prop+prev] pedro j. aranda (1917) completo
+    bliquese en los diarios «la provin' / qja» y «tribuna popular»—julio
+    figueroa / s.— pedro j. aranda, e. s.—el suscrito / secretario hace saber a
+    los interesados la / diligencia a prac
+- 5 h6 [prop+prev] pedro j. aranda (1917) completo
+    ligencia a practicarse, por medio del / presente edicto. salta, octubre 6 de
+    / 1908 pedro j, aranda. 169 v. nbre. 10 /
+- 2 h2 [prop] pedro j. aranda (1917) completo
+    on y previa-reposicion de, / sellos, notifiquese, -—jtulio figueboa en / —es
+    copia, pedro j. aranda, secre: / tario. /  / en el juicio venido en
+    apelacion del / juzgado de paz del departa
+- 10 h6 [prev] pedro j. aranda (1917) inicial
+    er valer / su9 derechos; en cualquier caracter. . / ’ salta, octubre- 12 de;
+    i908.— pedro j   / arandajie, s.      / . ly^vnbrelfi—-.(24 /
+- 5 h6 [prop+prev] pedro j. aranda (1917) inicial
+    bliquese en los diarios «la provin' / qja» y «tribuna popular»—julio
+    figueroa / s.— pedro j. aranda, e. s.—el suscrito / secretario hace saber a
+    los interesados la / diligencia a prac
+- 5 h6 [prop+prev] pedro j. aranda (1917) inicial
+    ligencia a practicarse, por medio del / presente edicto. salta, octubre 6 de
+    / 1908 pedro j, aranda. 169 v. nbre. 10 /
+- 2 h2 [prop] pedro j. aranda (1917) inicial
+    on y previa-reposicion de, / sellos, notifiquese, -—jtulio figueboa en / —es
+    copia, pedro j. aranda, secre: / tario. /  / en el juicio venido en
+    apelacion del / juzgado de paz del departa
+- 8 h3 [prev] abraham cornejo (1917) completo
+     esta ciudad en'la calle caseros, por si / y por sus socios ricardo j.
+     isasmendi, / abraham cornejo y nestor. patron cos­ / tas a s. s. con el
+     debido respeto - deci­ / mos: que.segun
+- 8 h3 [prop+prev] abraham cornejo (1917) completo
+    ta . ciudad en ta calle / caseros, por si y por sus' socios'ricardo j,
+    tsasmendi, abraham cornejo y. / nestor patron costas, a s. s. con el de­ /
+    bido ¿espeto. decimos: que segun co
+- 8 h4 [prop+prev] abraham cornejo (1917) completo
+    dewncesion minera, / presentada'ppr los senores robustianoy / nestor patron
+    costas, abraham'cornejo / y ricardo1!. is’aspiendi,* la "cual copiada / con
+    sus proveidos' dice ast—senor m
+- 8 h4 [prop+prev] abraham cornejo (1917) completo
+    los senores., robustiano; / . y nestor patron costa-, ricardo j.-isas-   /
+    inendi y abraham cornejo, la cual; co-'.-    /   / .piada' con sus
+    "proveidos, diee asi:-^   / ■senor ministro
+- 8 h5 [prev] abraham cornejo (1917) completo
+    a / ciudaren la’ calle caseros',’jjor si y por / -sus socios'ricardo- j.
+    isasmendi, abraham cornejo y ne'stor patron'costas, a / 8.- 8- con el debido
+    respeto decimos: / que; segun mo'
+- 8 h5 [prev] abraham cornejo (1917) completo
+    sta / .oiudad en la calle caseros, por. si y por / eus soqios ricardo j.
+    isasmendi, abraham 'cornejo y^nestor patron costas, .a / 8. 8. con-.el
+    debido, respeto., decimos: / que segun c
+- 8 h5 [prev] abraham cornejo (1917) completo
+    mi­ / ciliado en la calle caseros, por si y por / sus socios, ricardo j.
+    isasmendi, abraham cornejo y nestor patron costas a / 8. s. coh el debido’5
+    respeto decimos:. / que.segun cons
+- 8 h3 [prop] abraham cornejo (1917) completo
+    esta ciudad enla calle caseros, por si / “y por sus socios ricardo j.
+    isasmiendi, / abraham cornejo.y nestor. patron costas a 8.8. con el debido
+    respeto —decimos: que.segun costa
+- 8 h3 [prop] abraham cornejo (1917) completo
+    educirlos densenores robustiano y nestor patron tro del termino de ley. /
+    costas, abraham cornejo y kicardo|” salta octubre 22 de 1908. / j.isasmendi
+    la “cual copiada -con sus|= .
+- 8 h3 [prop] abraham cornejo (1917) completo
+    oncesion . minera / presentada por los senores robustiano y / nestor patron
+    costas, abraham cornejo / y ricardo j. isasmendi, la cual copiada econ sus
+    proveidos dice asi. --senor /
+- 8 h4 [prop] abraham cornejo (1917) completo
+    sion minera, /  / presentada” por loz senores robustiano y. /  / nestor
+    patron costas, “abraham cornejo /  / “y ricardo'j, isasmendi,' la “cual
+    copiada [8 /  / con sus proveidos dice asi:---s
+- 8 h6 [prop] abraham cornejo (1917) completo
+    sta: ciudad en la .calle caseros, por si y por / sus socios ricardo -j.
+    isasmendi abraham cornejo y nestor patron costas, 4, / s. $; con el debido
+    respeto dice: quer segun consta
+- 8 h6 [prop] abraham cornejo (1917) completo
+    ta ciudad, en la callo caseros, por si “y por / sus socios ricardo j.
+    isasmendi, "abraham cornejo y nestor patron costas, a /  / que segun consta
+    por escritura publica / numero 244 de
+- 8 h1 [prev] marcos alsina (1922) completo
+    o, en el / parque 20( de febrero, acusado por fal­ / sificacion de firma- al
+    doctor marcos alsinay*  /   /      /   resultando: / ■,'1.° que un empleado
+    de, la- zapate­ / ria de campilong
+- 8 h2 [prev] marcos alsina (1922) completo
+    ado este confiesa / que realmente confecciono aquel papel / con la firma del
+    doctor marcos alsina y / pidiendo dos pares de botines de lujo para /
+    probarlos, cuyo importe le envia
+- 8 h2 [prop] marcos alsina (1922) completo
+    do este confiesa / que realmente. confecciono aquel papel / con la firma del
+    doctor marcos -alsina y / pidiendo dos pares de botines de lujo para /
+    probarlos, cuyo importe le enviari
+- 1 h2 [prev] julio figueroa s. (1923) completo
+    l testimonio de curatela / agregado.en el expediente oiganizado / ante el'
+    juez dr. julio figueroa s., y / en el cual figura como curador el senor /
+    odilon zorreguieta. / poder.de / '' cons
+- 1 h3 [prev] julio figueroa s. (1923) completo
+     a cargo nido por no ser aplicable al caso «sub lorenzo sanchez. /    / del.
+     doctor julio figueroa s; la curatela judice» el art.’ 22 letra a) del hurto
+     g;  / ,getermino el acto -y el
+- 10 h2 [prev] julio figueroa s. (1923) completo
+    ese . en'el bpletin.'onciaj.-.y previa ■reposicion de. sellos
+    notitiquese.r-1   / julio figueroa s. . / juzgado del dr. bassani  /    /
+    /          / salta, noviembre 9-'de/1908.   / y'visto
+- 10 h6 [prev] julio figueroa s. (1923) completo
+    io mendilaharzu: / instancia en lo civil y comercial', doctor 'j"'q j" j  /
+    .o-"-<> / julio figueroa s., se cita por *el presente / y por el termino de
+    3o dias a los que se / consideren,
+- 10 h6 [prev] julio figueroa s. (1923) completo
+    e1 juicio' sucesorio de don isidoro / bdttiheli el senor -juez ba le civil
+    doctor / julio figueroa salguero* ha ordenado se / cite'por el p.-esente y
+    por el termino de / .30 dias, se.pr
+- 10 h7 [prop+prev] julio figueroa s. (1923) completo
+    cio s -i- j / cosorio de dona' monata maggui.—el se-or , /  uez en lo .civil
+    doctor julio figueroa sr-ha /   ordenado, previamente, se citepqr_edictos /
+    en los diarios el ¿iempo y trwun
+- 12 h4 [prop+prev] julio figueroa s. (1923) completo
+     ley ante / el juzgado de ia instancia en,lo civil y comarcial a cargo del
+     doctor julio figueroa / s. secretaria del suscrito escribano.—salta,
+     -noviembre 21 de 1.9(58.— david gudin
+- 13 h3 [prev] julio figueroa s. (1923) completo
+    via reposicion de sellos, notifiquese. articulo -324 del codigo de
+    proc’edimien—julio figueroa s.  / tos en materia criminal, conviertese en /
+    —  / prision preventiva la detencion de
+- 14 h3 [prev] julio figueroa s. (1923) completo
+     previa reposicion de sellos notifiquese y publiquese emel boletin ofi­ /
+     cial. - julio figueroa s.—es copia. / david gudino.—e. s. /   juzgado de
+     instruccion, / contra eusebio sanchez
+- 14 h4 [prev] julio figueroa s. (1923) completo
+    ropiedad de los / .herederos de santos meriles, el senor / juez de ia
+    instancia dr. julio figueroa s. ha resuelto por auto de la fe­ / cha, mandar
+    citar por el termino-de / 3 > dias a t
+- 15 h2 [prop+prev] julio figueroa s. (1923) completo
+    etario. / juzgado deldr.j. figueroa s. / sentencia dictada por el senor juez
+    / doctor julio figueroa s. en el juicio / sobre filiacion natural del menor
+    martin / isidoro bottinelli. / salta
+- 15 h2 [prev] julio figueroa s. (1923) completo
+    oro bottinelli — julio . figueroa s. / sentencia dictada por el senor juez /
+    doctor-julio figueroa s.—en el juicio-de deslinde de la finca «piquete
+    cabado» / pedido por manuel jauregu
+- 15 h3 [prev] julio figueroa s. (1923) completo
+    on / ypubliquese en el boletin oficial y / previa reposicion de sellos
+    notifiquese. / julio figueroa s.—es copia— david / gudino. e. s.   /   /
+    juzgado del dr. vicente aria’; / ■ i / salta/ oct
+- 16 h2 [prev] julio figueroa s. (1923) completo
+    etin oficial / juzgado deldr.j. figueroa s. / sentencia dictada por el juez'
+    doctor / julio figueroa s. en el juicio sobre / filiacion natural seguido
+    por dona flo­ / rentina plaza de car
+- 18 h4 [prev] julio figueroa s. (1923) completo
+    ey ante / el juzgado de ia instancia en lo civil y co­ / mercial a'cargo del
+    doctor julio figueroa / s. secretaria del sustirito escribano.—sal­ / ta,
+    noviembre 21 de 19138.—david gudin
+- 4 h4 [prev] julio figueroa s. (1923) completo
+    n. tomas aisama, el senor juez / de 1.» instancia en ,1o civil y comercial /
+    doctor julio figueroa s. ha ordenado se / . cite por edictos a todos los que
+    se consi­ / deren con derecho a
+- 5 h2 [prev] julio figueroa s. (1923) completo
+    ubliqqese en / el boletin oficial, y hecha la reposi­ / cion de sellos
+    nottfiquese.—julio figueroa s.—es copia.—david gudino. / juzgado del crimen
+    / salta, octubre 27 de 1908. / y vistos:
+- 5 h6 [prop+prev] julio figueroa s. (1923) completo
+    don tomas aisama, el senor juez / de 1.» instancia en lo civil y comercial /
+    doctor julio figueroa s. ha ordenado se / cite por edictos a todos los que
+    se consi­ / deren con derecho a e
+- 5 h6 [prop+prev] julio figueroa s. (1923) completo
+    ento de oran, el senor / juez de primera instancia en lo’civil y / comercial
+    doctor julio figueroa s., ha / dictado el siguiente auto:—salta, ©cimbre / 3
+    de 1908. autos ¥ vistos: tengas
+- 5 h6 [prev] julio figueroa s. (1923) completo
+    a la operacion. / —publiquese en los diarios «la provin' / qja» y «tribuna
+    popular»—julio figueroa / s.— pedro j. aranda, e. s.—el suscrito /
+    secretario hace saber a los interesados la /
+- 6 h4 [prev] julio figueroa s. (1923) completo
+    y ante el / juzgado d.e primera instancia en lo-civil y / comercial a cargo
+    del dr. julio figueroa  / secretaria del-suscrito escribano. • / salta,.
+    octubre 23 de 19o8.— david gudino, se
+- 8 h8 [prev] julio figueroa s. (1923) completo
+    en lo;givil- y comercial i'del.termino’de treinta aiiis,.bajo.«apercibid /
+    doctor julio figueroa s. ha" ordenado se mient'o . de ley.-.salta,
+    octubre.3’o. del9o8 / mite.'por edictos
+- 8 h8 [prev] julio figueroa s. (1923) completo
+    disposicionjael sr¿juez’; .de primera / instancia'en lotivil y comercial;
+    jdoctor / julio rfigueroa s;; :se cita por el presente / y
+    por.el..iermino.de 3o.dias a, jos./quejse / considere
+- 9 h4 [prev] julio figueroa s. (1923) completo
+    el'.jlla-4 de diciembre de 19o8, por orden / del senor juez de'la
+    instanciadoctor-julio figueroa s, en mi escritorio.: / ' ■_©.-«ite casero^
+    ns¿anai.,u-§^. • / - isa  / 8 / una casa en \e
+- 9 h4 [prop+prev] julio figueroa s. (1923) completo
+    d'ereen publico remate, por < rden / del- sq’nor juez] de ia instancia
+    doctor  /    / julio figueroa salgcero unos terrenos / situados en
+    chiviime,. .departamento   / de c-hieoana, de pro
+- 1 h2 [prop] julio figueroa s. (1923) completo
+     testimonio de curatela / agregado en el expediente “organizado / anle el'
+     juez dr. julio figueroa s. y y / enel cual figura como curador el senor /
+     odilon zorreguieta. /  / ' consta ignalm
+- 1 h3 [prop] julio figueroa s. (1923) completo
+    ito en el juzgado a cargo rrido por no ser aplicable al caso” «sub /  / del.
+    doctor julio figueroa s: la curatela judice» el' art. 22 letra a) del hurto
+    a. /  / de la mencionada incapaz
+- 10 h5 [prop] julio figueroa s. (1923) completo
+    * eldia 4 de diciembre de 1908, por orden / del senor-juez de la instancia
+    doctor julio figueroa s, en mi es¿orio. / calle caseros, num. 387 * /  / por
+    ricardo * lopez /  / - sin base /  / de l
+- 10 h5 [prop] julio figueroa s. (1923) completo
+    ra, / veadere en publico remate, por (rden / del senor juez de 1* instancia
+    doctor /  / julio'figueroa salgcero unos terrenos /  / situados en
+    chivilme,. departamento / de"chiccana, de propie
+- 10 h6 [prop] julio figueroa s. (1923) completo
+    isposicion'del sr. juez de primera: / instancia en lo civil y comercial,
+    “doctor /  / julio figueroa s., se cita por “el presente | /  / y por el
+    termino de 3o dias a: los que se / consider
+- 18 h4 [prop] julio figueroa s. (1923) completo
+    ley. ante / el juzgado de 1? instancia en lo civil y comercial'a'cargo del
+    doctor julio figueroa / s. secretaria del suscrito escribano.—salta,
+    noviembre 21 de 1908.—.david gudino / —
+- 20 h4 [prop] julio figueroa s. (1923) completo
+     no / compareciere.en:esestermino, un defensor: / que lo represente:en «el
+     juicio-- julio : figueroa s.—lo que se hace fsaber.al inte resado por-medio
+     de la "presente —salta. /  / diciemb
+- 4 h4 [prop] julio figueroa s. (1923) completo
+    guizamon de 1.* instancia en lo civil y comercial / 310+nbre-12 (11) -r.-m
+    doctor julio figueroa s. ha ordenado se / ] e arce. + site por edictos a
+    todos los que se consi: === deren
+- 6 h5 [prop] julio figueroa s. (1923) completo
+    or [a eiaicio-sobre cobro de homorarios | saya dee lido do la ley: de.
+    quiebras / julio figueroa salguero ha .ordenado be 1. «guido. por el doctor
+    pedro aguilhr con-] 9% a ps / cite
+- 7 h3 [prop] julio figueroa s. (1923) completo
+    bargado y consu poder integro pago / de capital, intereses y..costas—con
+    costas, «julio "figueroa s. /  / juzgado del dr. v, arias (conclucion) les o
+    para el ejercicio de las posesoria
+- 7 h7 [prop] julio figueroa s. (1923) completo
+    de «el civico», / por orden y disposicion “del senor juez de 1.2
+    inctancia-doctor julio figueroa s., el dia 4 de diciembre de 1908 a las 3de
+    la tarde, / la: valiosa finca. de oran.
+- 7 h7 [prop] julio figueroa s. (1923) completo
+    l dia 4 de diciembre de 1908,” -por orden / del senor juez de la instancia
+    doctor julio figueroa s, en mi escritorio. /  / 187 /  / pal onfeer mom. /
+    / por' juan m.. leguizan on /  / eas. existe
+- 10 h6 [prev] juan piatelli (1925) completo
+    rias ha ordenado / se practique las operaciones ex resadas / por el
+    agrimensor .don juan piatelli, propuesto por el interesado,- . previa.
+    publicar / cion de edictos por el, termi
+- 4 h4 [prev] juan piatelli (1925) completo
+    ublicarse—arias, / en remate publico las citadas acciones y por el
+    agrimensor don juan piatelli, pro-- es. lo’quese hace saber a los fines de /
+    derechos, por cuenta asi banes
+- 5 h5 [prev] juan piatelli (1925) completo
+    arias ha ordenado / so practique las operaciones ex cesadas / por el
+    agrimensor,don juan piatelli, pro­ / puesto por el interesado, previa
+    publica^ / cion de edictos por el termino
+- 6 h4 [prev] juan piatelli (1925) completo
+    arias ha ordenado / se practique las operaciones ex tesadas / por el
+    agrimensor'don juan piatelli, pro- i / puesto.por el interesado^’ previa
+    publica­ / cion de edictos por e!termin
+- 10 h6 [prop] juan piatelli (1925) completo
+    s ha ordenado /  / se practique las operaciores ex resadas|: /  / por el
+    agrimensor don juan piatelli,. pro puesto por el interesado, previa publica
+    / ro de edictos por el tegmino de,
+- 5 h5 [prop] juan piatelli (1925) completo
+    rias ha ordenado / sa practique las operaciones ex resadas / por el
+    agrimensor. don juan piatelli, propuesto por el interesado, previa publicaoy
+    de edictos por el termino de tre
+- 6 h4 [prop] juan piatelli (1925) completo
+    s ex .resadas castillo y jose carrizo «solicitando deslinpor el agrimensor'
+    don juan piatelli, -pro -| de y.amojonam'ento de la finca denomi“plesto por
+    el interesado, previa
+- 8 h8 [prop] juan piatelli (1925) completo
+    arias.—strio. esoribano nestolno, -188yd.3- (28) /  / operaciones
+    al:agrimensor don juan “piatelli;el'senor'juez de la catisa doctor vicente.
+    arias, ha «ordenado 'se”publique por
+- 10 h3 [prev] zenon arias (1925) completo
+    ado - facultad—no vale.' / es copia" dela original.—salta, no­ / viembre
+    itde 1908, / zenon arias. /     strio.  /   / —  /    /   juzgado de
+    instruccion. / causa contra jose avila y moises
+- 10 h6 [prev] zenon arias (1925) completo
+    nouiembre 3 de 19o8—lo. que ha­ / ce saber el suscrito secretario a sus
+    efec­ / tos—zenon arias, secretario. '. / . .  / -189 v dbre. 4-(34) / el
+    suscrito secretario del juzgado de /
+- 10 h7 [prev] zenon arias (1925) completo
+    en ¿hacerlos valer bajo apercibimiento / to de derecho—salta, octubre 22 de
+    1908. / zenon arias, secretario.  / 51el senor juez de 1a instancia doctor /
+    vicente .arias, por auto d
+- 11 h2 [prev] zenon arias (1925) completo
+    —fir­ / mado.—a,. bassani—es copia de la / original.—salta, noviembre 4 de-
+    19.08. / —zenon arias.—secretario. / juzgado del crimsn / salta, noviembre"
+    5’ de 1908. / •y vistos:—en la
+- 11 h4 [prev] zenon arias (1925) completo
+    rio y perito inveniariador, 'iazador v / partidor.—salta, noviembre 2o de
+    19o8. / — zenon arias.— secretar o. 199v.db. 20. / por disposicion del senor
+    juez de ia ins­ / tancia en
+- 11 h4 [prev] zenon arias (1925) completo
+    er a los intere­ / sados, por medio del presente.—salta, noi viembre2o de
+    19o8. — zenon arias. .atrio. / 59  /   / de tiend-a y almacen / mostradores,
+    estantes, ■ balanzas / en la cal
+- 12 h4 [prop+prev] zenon arias (1925) completo
+    rio y perito inventariador, . fazador v / partidor.—salta, noviembre 2o de
+    19o8. / -zenon arias.—secretare. 199v.db. 2o. / • por orden y disposicion
+    del senor juez / de ia instanc
+- 13 h3 [prev] zenon arias (1925) completo
+    l / codigo civil—desde que la accion de / peticion de herencia se pueda y la
+    ori-1 —zenon arias. e. sirio, / gina el caraeter de heredero. •.  / __ / por
+    estas breves .consideracion
+- 13 h4 [prev] zenon arias (1925) completo
+     de treinta dias, bajo 'aperci­ / bimiento de ley. /   salta, noviembre 25
+     de 1908. / zenon arias. / .25 (70j  / secretario   / leyes y  / •ministerio
+     de  /      /    /   / ■ hacienda / salta,-no
+- 15 h4 [prev] zenon arias (1925) completo
+    on que se solicita, bajo aperaibiento de / derecho.—salta, noviembre 27 de
+    1908.— / zenon arias, strio.’  / 21o.v.en.l°.(75) / por disposicion del
+    senor juez de paz / letrado doctor
+- 18 h4 [prop+prev] zenon arias (1925) completo
+    ssone. / lo que se hace saber a los efectos de ley / salta, diciembre lo de
+    19o8 /    / zenon 'arias / secretario. /  bdictos / habiendose presentado al
+    ministerio de / gobierno el senor f
+- 21 h3 [prev] zenon arias (1925) completo
+    ontra ..parte.. hagase saber y de­ / vuelvase. repongase.—a. bassani.— / es
+    co'pia. zenon arias, secretario.' / salta, diciembre 18 de 1908. / y vistos;
+    en este juicio iniciado po
+- 21 h4 [prev] zenon arias (1925) completo
+     contra parte. hagase saber y de­ / vuelvase. repongase.-^-a. bassani.— / es
+     copia. zenon arias, secretario.’ / salia, diciembre 18 de 1908. / y vistos;
+     en este juicio iniciado po
+- 21 h5 [prev] zenon arias (1925) completo
+    artes. "con costas.'repongase. hagase' / •saber y devuelvase.—a. bassani—es
+    / copia—zenon arias, secretario.   /  xeyes y / - debiendoiretirarse por
+    motivos de- sa­ / lud el'senor i
+- 22 h2 [prev] zenon arias (1925) completo
+    n / costas—repongase la foja^hagase sa­ / ber y devuelvase—aabassani— es
+    .co­ / pia— -zenon--arias, ..secretario.        /    /      /     /
+    /        /         /       /  jjjzgabp.,. d
+- 4 h4 [prev] zenon arias (1925) completo
+    or / alejandro bassani secretaria del suscrito / escribano. / salta, octubre
+    15 1908.—zenon arias, / secretarlo.  / 172 v. nbre. 16.—(8) / ■zenen arias /
+    ___ 6rv. nbre. 24" / habiendose p
+- 5 h5 [prop+prev] zenon arias (1925) completo
+    ago saber por el pre­ / sente aquienes correspon :a.—salta,-oc­ / tubre 28
+    ds 19o8 —zenon arias—sect. / 182 v. nbrej!8---(14)__________ ;____ /
+    habiendose presentado don manuel l.
+- 5 h6 [prev] zenon arias (1925) completo
+    o con el art. 90 / del procedimiento 0. y comercial.—sal­ / ta, octubre 22
+    de 1908.—zenon arias—e. / secretaiio.  / 177 v.nbre. 15—(18) / en el juicio
+    sobre cobro de honorarios / segu
+- 6 h4 [prev] zenon arias (1925) completo
+    rra. es lo que el / suscrito hace, saber a sus efectos.—salta, / octubre 3o
+    de 19o8—zenon arias.—strio. / 23 v. nbre-23  /     /     / habiendose
+    'presentado' el procurador / publico d^
+- 6 h5 [prev] zenon arias (1925) completo
+    : el &rt. 90 / .i)ei, arooedimjento o. y comercial.i^sal■t>i,?q4tubra
+    -22-041903.—zenon arias^e. / sabratario. ¡y .177 v'jsibre. / ,-t - -n ■ • •
+    / - •» / por el nresente'edicto se
+- 7 h6 [prev] zenon arias (1925) completo
+    l art. 90; / : dej 'a.i-oceuiniiento o. y comercial . —saltaj.pctubre 22 de
+    1908.—zenon arias -e. / "svorfitaho.           i7.7v. nbj-e -15-(18) / -
+    en-ei juicio, sobre cobro- d
+- 7 h6 [prop+prev] zenon arias (1925) completo
+    saui secretaria del suscrito   / sscribano. ■ -  / ' *  / u ; / salta,
+    octubre 15-j908.—zenon arias, / secretario '  / : <-.' 172 v. nbre. 16.—(8)
+    / por disposicion del sr. juez de. p
+- 8 h8 [prev] zenon arias (1925) completo
+    ue :el /   suscrito* hace- saber a sus efectos; —.salta, /    /  'octubre 3o
+    de 19o8-rzenon arias.—strio. / 23* v; nbre- 23 ■■'       /          /      ’
+    / ' '.habiendose presentado .el
+- 8 h9 [prev] zenon arias (1925) completo
+    con el art. 90 / dei ¿rosedimjonto o,,-y comercial.—sal / ir-,. octubre 22
+    de 1908.—zenon arias —e. /   secretano. >  / 177v. libre 15 —(18);
+    pcr’ricardci lopez / una casa en ei ros
+- 9 h4 [prev] zenon arias (1925) completo
+    acerlos valer bajo apercibimiento'      / toda derecho—salta, octubre 22
+    de.1908. / zenon arias, - secretario'.’  /   51 / el senor juez de- 1a
+    instancia- doctor--   / vicente, aria
+- 1 h3 [prop] zenon arias (1925) completo
+     dado. acordada la siguiente sentencia: /  / referencia” / salta, octubre 43
+     de 1908. / zenon 'arias.. / “hecri /  / uu /  / superior tribunal de
+     justicia /  / mo /  / causa contra cayetano jurado p
+- 10 h3 [prop] zenon arias (1925) completo
+    o - facultad—no “vale. ' /  / es copia” dela original.—salta, noviembre lide
+    1908, /  / zenon arias. / strio. . /  / juzgado de. instruccion. /  / causa
+    contra. jose avila y moises / vargas p
+- 10 h6 [prop] zenon arias (1925) completo
+    ta, nouijembre 3 de 1908—lo.que ha-|cesaber a los fines expresados.—salta; /
+    / los—zenon arias, secretario. '. / o os +189 v dbre.-4—(34) / por orden y
+    disposicion del senor juez
+- 11 h4 [prop] zenon arias (1925) completo
+    or.-—salta, noviembre 20 de 1908. / 199 v.db. 20. /  / sion del senor juez
+    de 1a 1ns— zenon arias.— secretaro. /  / por disposi /  / s /  / tancia en
+    lo civil y comercial don juan /  / b. gudin
+- 11 h4 [prop] zenon arias (1925) completo
+     hace saber a los interesados por medio del presente.—salta, noedi 20 de
+     1908. —zenon arias, ¡atrio. /
+- 13 h4 [prop] zenon arias (1925) completo
+    liquese € im-: /  / salta, noviembre 25 de 1908. /  / sertese en el registro
+    oficii!. e zenon arias. / salta, noviembre 25 de 1908. 208wdbre.25 (70)
+    "sacrelario /
+- 17 h4 [prop] zenon arias (1925) completo
+    one. /  / - lo que se hace saber a los efectos de ley /  / salta, diciembre
+    lo de 1908. / zenon arias / secretario. a aaa a a e a a a a a px e /  / por
+    juan martiw leguizamon / ju dicial /  / s
+- 21 h3 [prop] zenon arias (1925) completo
+    lvase, repongase.—a. bassani.— / mi—enrique . kliz—es copia fiel —sal-| es
+    copia. zenon arias, secretario.” / ta, diciembre j0 de 1908 enrique /  /
+    boletin oficial /  / 00: /  / | /  / gasele
+- 21 h4 [prop] zenon arias (1925) completo
+    ay contra parte... hagase saber y devuelvase, repongase. a. bassani.— / es
+    copia, zenon arias, secretario. /  / gasele .en libertad, librandose el
+    correspondiente oficio y. arch
+- 21 h5 [prop] zenon arias (1925) completo
+     / partes. “con costas: repongase. hagase / daber y devuelvase.—a.
+     bassani—es / topia—zenon «arias, secretario, /  / leyes y decretos. / -
+     debiendo-retirarse por motivos de-salud elsen
+- 4 h4 [prop] zenon arias (1925) completo
+    lejandro bassani secretaria del suscrito / escribano. o : / salta, octubre
+    15 1908.—zenon “arias, / secretario, 172 v, nbre. 16, —(8) /
+- 6 h4 [prop] zenon arias (1925) completo
+    y. siete de agost0] salta, ¡octubre “22 de: 1908. —:zengon | octubre 30 de
+    1908—zenon arias.—strio. / de mil novecientos * neve, de: acuerdo! arias,
+    secretario. - +4 y, nbre
+- 7 h6 [prop] zenon arias (1925) completo
+    ublisaran en :carmen uriburo; apnaciente, con propie- " salta, octubre
+    15-1908,—zenon arias, / dose tembien en el buletin oficial, 4 todos. 2!
+    poniente;* con propietarios de
+- 7 h6 [prop] zenon arias (1925) completo
+    ritoz:ecretario a4.sus efec- ear sl 19 - al ori e sn boletin | qujer carac /
+    / tos—zenon arias, secretario. —_ +» icial, y en el ciario “la provincia, y
+    | dapid gudino, en. +
+- 7 h6 [prop] zenon arias (1925) completo
+    elto ed el auto des 1 vta de fecha [22 00. 200 bl intendente. / “ubre 28 ds
+    1908 —zenon arias—sect. de huy, estima, nas honorarios.ch la-ruda | salta,
+    octubre 9 de 1908.) / vw
+- 8 h8 [prop] zenon arias (1925) completo
+    n !a.-salta, - ocobjetos :anteriormente' indicados, esto es, |yubre 28
+    ds:1908 —zenon arias —sect. : / para quedeterminen-la” forma como: sej12 v.
+    nbre. 28—(14) a / a de proce
+- 8 h8 [prop] zenon arias (1925) completo
+    el numero de | dias desde: esta publicacion: —salta,-.nol: / :octubre 30: de
+    19087zenon arias.—strio. esoribano nestolno, -188yd.3- (28) /  / operaciones
+    al:agrimensor don juan
+- 8 h9 [prop] zenon arias (1925) completo
+    ercial.-—sal | concurso poredictos que:se publicaran en / tr, octubre 22 de
+    1908,—zenon arias e, | los diarios la provincia, “el civico“* y el /
+    sacratario, s - 1777. nbre -15
+- 9 h3 [prop] zenon arias (1925) completo
+     / art, 1% nombrase interinamente escribano de gobierno y: hacienda, al
+     senor don zenon-arias mientras dure la / ausencia del titular, . /  / art,
+     20 comuniquese, publiquese y / des
+- 21 h3 [prev] luis lopez (1925) completo
+     legales, expidase / oficio de libertad. y tengasele por de­ / fensor al
+     propuesto. luis lopez—ante’ / mi—enrique klix—es copia fiel—salta,
+     diciembre 9 de 1908—enrique rlix,< / e
+- 21 h3 [prev] luis lopez (1925) completo
+    pasese, al juzgado / de sentencia, previa notificacion al fis­ / cal y demas
+    partes—luis lopez—ante / mi—enrique klix—es copia fiel—sal­ / ta, diciembre
+    10 de 1908—enrique / klix,
+- 21 h4 [prev] luis lopez (1925) completo
+    gales, expidase / oficio de libertad. * y tengasele por de-; / fensor al
+    propuesto. luis lopez-—ante' / mi—enrique klix—es copia fiel—sal­ / ta,-
+    diciembre 9 de 1908—enrique rlix
+- 21 h4 [prev] luis lopez (1925) completo
+     pasese al juzgado / de sentencia, previa notificacion al fis­ / cal y demas
+     partes—luis lopez —ante / mi—enrique klix—es copia fiel—sal­ / ta,
+     diciembre 10 de 1908—enrique / klix,
+- 3 h4 [prev] luis lopez (1925) completo
+    esente y por 3o r'ias a / . x. ____ _____ ¡s- que se consideren con derecho,
+    a la / luis- lopez, habiendo quedado en pose- testamentaria- de anselmo
+    antobripara / sion del car°'
+- 3 h3 [prop] luis lopez (1925) completo
+     medio a / contar desde el dia 19 del corriente, al / senor juez de
+     instruccion dr. luis lopez, lo que “hago saber av. e. a los / -fines
+     consiguientes. " /  / dios guarde a v. e.—
+- 3 h3 [prop] luis lopez (1925) completo
+    or. tribunal de / justicia concedido licencia al senor / juez de instruccion
+    dr. d. luis lopez para ausentarse de esta ciudad por. / motivo de: salud con
+    goce de sueldo. /  / “el g
+- 3 h4 [prop] luis lopez (1925) completo
+    e ley el / doctor juan b. gudino, nombr /  / licencia concedida al
+    propietario docto: / luis- lopez, habiendo quedado en posesion del cargo.-
+    pa / dios guarde av: e.-—hlavio arias, /
+- 10 h6 [prev] francisco f. sosa (1926) completo
+     8  / c.. m. •_____ / ” por orden y disposicion--del senor juez / paz
+     letrado, doctor francisco. f. sosa, / se cita, llama y emplaza.a.todos los
+     que / se consideren con derecho ,a la suces
+- 12 h3 [prev] francisco f. sosa (1926) completo
+    65 / foja. —francisco f. sosa—ante mi'.— / augusto p. matie »zo— strio.—es
+    copia / fiel, del * original doy el pr
+- 15 h4 [prev] francisco f. sosa (1926) completo
+     strio.’  / 21o.v.en.l°.(75) / por disposicion del senor juez de paz /
+     letrado doctor francisco f. sosa, se cita / por el presente y por el
+     termino de 2o / dias, a don juan s. lopez, para
+- 16 h4 [prev] francisco f. sosa (1926) completo
+    a. hagase saber previa reposicion / de sellos y publiquese en el boletin /
+    oficial-—francisco f, sosa—ante ini / —a. i?. matienzo—es copia;—a, p. ma­ /
+    tienzo, s^cretatio.■   / cam a ra'
+- 12 h3 [prop] francisco f. sosa (1926) completo
+     incorporaran al codigo de procediol art. 1% comisionase al referido
+     ingefoja. —francisco f. sosa, —ante mi.— /  / augusto p. matierzo—
+     strio.—es copia / fiel, del 'original doy el pr
+- 10 h6 [prev] francisco f. sosa (1926) inicial
+     8  / c.. m. •_____ / ” por orden y disposicion--del senor juez / paz
+     letrado, doctor francisco. f. sosa, / se cita, llama y emplaza.a.todos los
+     que / se consideren con derecho ,a la suces
+- 12 h3 [prev] francisco f. sosa (1926) inicial
+    65 / foja. —francisco f. sosa—ante mi'.— / augusto p. matie »zo— strio.—es
+    copia / fiel, del * original doy el pr
+- 15 h4 [prev] francisco f. sosa (1926) inicial
+     strio.’  / 21o.v.en.l°.(75) / por disposicion del senor juez de paz /
+     letrado doctor francisco f. sosa, se cita / por el presente y por el
+     termino de 2o / dias, a don juan s. lopez, para
+- 16 h4 [prev] francisco f. sosa (1926) inicial
+    a. hagase saber previa reposicion / de sellos y publiquese en el boletin /
+    oficial-—francisco f, sosa—ante ini / —a. i?. matienzo—es copia;—a, p. ma­ /
+    tienzo, s^cretatio.■   / cam a ra'
+- 12 h3 [prop] francisco f. sosa (1926) inicial
+     incorporaran al codigo de procediol art. 1% comisionase al referido
+     ingefoja. —francisco f. sosa, —ante mi.— /  / augusto p. matierzo—
+     strio.—es copia / fiel, del 'original doy el pr
+- 17 h4 [prev] vicente arquati (1926) completo
+    os herederos / de sanchez; por el sud con propiedades / de justiniano
+    martinez y de vicente arquati; por el este con propiedad de julio / vargas
+    y.por el oeste con la calle ituzaing
+- 5 h2 [prev] vicente arquati (1926) completo
+    s titulos que se acompanan— / la contestacion a esta demanda dadaa / fs. 16
+    por don vicente arquati quien / manifiesta que esta conforme con que / se
+    reduzca el embargo trabado sobre
+- 5 h2 [prev] vicente arquati (1926) completo
+    . maximp garcia en este / juicio de terceria entablada por la eje­ / cucion
+    que don vicente arquati sigue / contra don maximo garcia en vista del / cual
+    se trabo embargo en la finca «
+- 5 h2 [prev] vicente arquati (1926) completo
+    o / corresponde la aplicacion de costas. / para resolver "esto tenemos que
+    el / senor vicente arquati, a fs. 7 del jui­ / cio ejecutivo solicita como
+    acreedor / hipotecario del senor ma
+- 11 h4 [prop] vicente arquati (1926) completo
+    ses sagredo; /  / habiendose nombrado perito para esta /  / operacion al
+    agrimensor don vicente 4arquati.—esta citacion se hace para que se /
+    presenten a ejercitar sus derechos —salta, / n
+- 4 h4 [prev] jose manuel fernandez (1927) completo
+    enos de los herederos / de agustin montoya; poniente, con la de / herederos*
+    de don jose manuel. fernandez; / sud, con"la de herederos de don antenor /
+    fernandez o de don -jnstjniano; orme
+- 4 h4 [prop] jose manuel fernandez (1927) completo
+     poniente, con la de ;, 59 uma por el prosento y por el tormi. / herederos
+     de don jose manuel.fernandez; miller merla roberison 0 pcia jose / sud,
+     con"la de herederos de don ' antenor p
+- 21 h5 [prop+prev] juan choque (1927) completo
+    earena, eduardo ra­ / mirez, pedro lopez, .carmen aara.ma-  / yo, -pedro’
+    tintilay, juan choque,  / mercedes choque, .epifanio leon, / gamboa
+    herederos, rufino humacata, / dolores j
+- 10 h4 [prev] julio cornejo (1929) completo
+     sr,. augusto rejis.       /   campo- .sanio. / ia seccion /    /
+     titulares—sres. dr. julio cornejo, / santiago .tlemjng,- antonio dominguez.
+     / suplente sr,crisostomo. gomez. • / 2a sec
+- 10 h4 [prop] julio cornejo (1929) completo
+     de-maiz y pep requion, - suplente—sre rafael martinez: * ktienlares—stes:
+     dr. “julio cornejo, | / santiago fleming; antonio dominguez. / suplente sr.
+     crisostomo. gomez. /  / iruya:
+- 5 h1 [prev] bautista wierna (1929) completo
+    ue en estos autos no figu­ / ra el titulo traslativo de dominio en fa­ / vor
+    de don bautista wierna. / en aquellas operaciones que corran / d'e fs. 57 a
+    fs. 59 vta, efectuadas por el /
+- 5 h1 [prev] bautista wierna (1929) completo
+    e lema; pero, repito, que / no figura en autos el titulo de compra, / hecha
+    por don bautista wierna a don / lei de creacion del boletin / el senado y
+    camara de diputados de la / provinc
+- 5 h1 [prop+prev] bautista wierna (1929) completo
+    jon. / entre-los diversos titulos que acredi­ / tan el* derecho de propiedad
+    de don / bautista wierna: a los terrenos com­ / prendidos o denominados «la
+    finca», / tampoco existen los qu
+- 5 h1 [prop+prev] bautista wierna (1929) completo
+    u parte este, no es el callejon ya que he  / mencionado, sino con terreno de
+    doli / bautista wierna: lo que logicamente ha­ / ce presumir que- el limite
+    divisorio es la / zanja y cerc
+- 5 h1 [prev] bautista wierna (1929) completo
+     callejon que gira de norte a* / sud. / sentado este antecedente, es decir,
+     / que don bautista wierna no ha tenido / titulo de propiedad sobre esa
+     fraccion, / resulta, evidente que el r
+- 5 h1 [prop+prev] bautista wierna (1929) completo
+    ficado su derecho de dominio / el actor, pues ni siquiera ha demostra­ / do
+    que don bautista wierna haya po­ / seido esos terfenos a titulo o animo
+    domim. /
+- 5 h1 [prop] bautista wierna (1929) completo
+    to que en estos autos no figura el titulo traslativo de dominio en favor de
+    don bautista wierna. /  / en aquellas operaciones que corren / de ia. 57
+    413. 59 vta, efectuadas por el /  /
+- 10 h4 [prev] julio cornejo (1930) completo
+     sr,. augusto rejis.       /   campo- .sanio. / ia seccion /    /
+     titulares—sres. dr. julio cornejo, / santiago .tlemjng,- antonio dominguez.
+     / suplente sr,crisostomo. gomez. • / 2a sec
+- 10 h4 [prop] julio cornejo (1930) completo
+     de-maiz y pep requion, - suplente—sre rafael martinez: * ktienlares—stes:
+     dr. “julio cornejo, | / santiago fleming; antonio dominguez. / suplente sr.
+     crisostomo. gomez. /  / iruya:
+- 11 h2 [prev] david zambrano (1930) completo
+     dictado el / dia 11 de diciembre del ano mil nove­ / cientos seis por los
+     doctores david zambrano.(h), bernardo m. lopez y. agus­ / tin usandivaras,
+     el primero en disiden­ / cia, en
+- 21 h5 [prev] david zambrano (1930) completo
+    to.  /    /   /   edicto de remate  /   / por disposicion del senor juez fe­
+    / deral doctor david zambrano, se ha / de vender en remate por el'
+    marti’lero / don manuel r alvarado los derecho
+- 11 h2 [prop] david zambrano (1930) completo
+     amigables | /  / dia 11 de diciembre del ano mil novecientos seis por los
+     doctores david zambrano .(1), bernardo m, lopez y. agustin. usandivaras, el
+     primero en visidencia, en e
+- 21 h5 [prop] david zambrano (1930) completo
+     mm ” . > . . /  / edicto de remate. /  / por disposicion del senor juez
+     federal doctor david zambrano, se ha / de vender en remate por el / don:
+     manuel r alvarado. los derechos /  / [y acci
+- 16 h4 [prev] g. ojeda (1930) completo
+    definiti­ / vamente.-' 1 ' .  / ■ / • sala-de comisionas; salta diciembre /
+    •2 de 1908.—g. ojeda—a. f-igueroa. / es copia.—marcelino lopez. s.-s,ii.
+    camara de diputados . ... / - v
+- 16 h4 [prev] g. ojeda (1930) completo
+     el costo total. / . sala'de comisiones,. salta diciembre / 2 de .1908—a.
+     fxgihjroa—g. ojeda.escopia.—marcelino lopez,7s..s. /  pif ta lepimiiii /
+     nrroctat.  /   / ‘^ugesion de don
+- 4 h4 [prev] jose manuel fernandez (1932) completo
+    enos de los herederos / de agustin montoya; poniente, con la de / herederos*
+    de don jose manuel. fernandez; / sud, con"la de herederos de don antenor /
+    fernandez o de don -jnstjniano; orme
+- 4 h4 [prop] jose manuel fernandez (1932) completo
+     poniente, con la de ;, 59 uma por el prosento y por el tormi. / herederos
+     de don jose manuel.fernandez; miller merla roberison 0 pcia jose / sud,
+     con"la de herederos de don ' antenor p
+- 10 h3 [prop] j. davalos leguizamon (1932) completo
+    e forma: /  / capital /  / titulares—sres. tomas garcia del / campo; adolfo
+    garcia pinto, jose davalos leguizamon. /  / suplente —gregorio lerida. /  /
+    salta, noviembre 11 de' 1908. / sawriado: m. loppez
+- 16 h4 [prev] g. ojeda (1932) completo
+    definiti­ / vamente.-' 1 ' .  / ■ / • sala-de comisionas; salta diciembre /
+    •2 de 1908.—g. ojeda—a. f-igueroa. / es copia.—marcelino lopez. s.-s,ii.
+    camara de diputados . ... / - v
+- 16 h4 [prev] g. ojeda (1932) completo
+     el costo total. / . sala'de comisiones,. salta diciembre / 2 de .1908—a.
+     fxgihjroa—g. ojeda.escopia.—marcelino lopez,7s..s. /  pif ta lepimiiii /
+     nrroctat.  /   / ‘^ugesion de don
+- 5 h1 [prev] bautista wierna (1932) completo
+    ue en estos autos no figu­ / ra el titulo traslativo de dominio en fa­ / vor
+    de don bautista wierna. / en aquellas operaciones que corran / d'e fs. 57 a
+    fs. 59 vta, efectuadas por el /
+- 5 h1 [prev] bautista wierna (1932) completo
+    e lema; pero, repito, que / no figura en autos el titulo de compra, / hecha
+    por don bautista wierna a don / lei de creacion del boletin / el senado y
+    camara de diputados de la / provinc
+- 5 h1 [prop+prev] bautista wierna (1932) completo
+    jon. / entre-los diversos titulos que acredi­ / tan el* derecho de propiedad
+    de don / bautista wierna: a los terrenos com­ / prendidos o denominados «la
+    finca», / tampoco existen los qu
+- 5 h1 [prop+prev] bautista wierna (1932) completo
+    u parte este, no es el callejon ya que he  / mencionado, sino con terreno de
+    doli / bautista wierna: lo que logicamente ha­ / ce presumir que- el limite
+    divisorio es la / zanja y cerc
+- 5 h1 [prev] bautista wierna (1932) completo
+     callejon que gira de norte a* / sud. / sentado este antecedente, es decir,
+     / que don bautista wierna no ha tenido / titulo de propiedad sobre esa
+     fraccion, / resulta, evidente que el r
+- 5 h1 [prop+prev] bautista wierna (1932) completo
+    ficado su derecho de dominio / el actor, pues ni siquiera ha demostra­ / do
+    que don bautista wierna haya po­ / seido esos terfenos a titulo o animo
+    domim. /
+- 5 h1 [prop] bautista wierna (1932) completo
+    to que en estos autos no figura el titulo traslativo de dominio en favor de
+    don bautista wierna. /  / en aquellas operaciones que corren / de ia. 57
+    413. 59 vta, efectuadas por el /  /
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — NÚMEROS ARRASTRADOS (sin mirar)
+--------------------------------------------------------------------------------
+
+- 16 h4 [prev] 2000
+    con quince / metros* de frente por.-35 do fondo.      /   / base3 2.000 % ■
+    /    /   / vendera, ademas -el- * terreno contiguo, / haota.ll
+- 17 h4 [prev] 2000
+    6 462, eonqnju< e  / metros de frente por 35 de fondo. / base § 2.000 >% /
+    vendara ademas” el terreno contiguo, / hasta llegar a la e
+- 18 h4 [prop+prev] 2000
+    negro / v ali os a pa .-a g ana < i e ria / base de venta pesos 2.000 / el
+    dia 23 ¿e enero de 19og, a las 4 en / pumo, en.la casa los
+- 9 h4 [prev] 2000
+    l   / presente" .ordenanza,- pagaran un-inipuest-o'anult de § 2.000 m/n.  /
+    /   / art. 6’i° 'tanto-!las-’empresas que se / aeqe’ieien
+- 16 h4 [prop] 2000
+    9, con quiaco / metros” de frente par. «85 do fondo. /  / base -$ 2.000 =% /
+    -vendora. ademas ' el *harzeno contigno, /  / ez /  / , dividi d
+- 22 h4 [prop] 2000
+    tros de fondo. colinda. :por; el sud /  / base de “venta pesos. 2.000. “| y
+    este, con calles publicas; por el norte / el dia 23 de
+- 22 h4 [prop] 2000
+    ulo. / ¡"sobre estas dos,lineas; se tendra una “superficie de 2000
+    hectareas; o'sean las cua / tro: unidades indicadas. los duen
+- 4 h4 [prop] 2000
+     ms q? “” que-se presenten a hacer valer sus dereterreno de 2000 men
+     cuadradas y oa ¿hos bajo apercibimiento de ley ante el /
+- 18 h2 [prop] 901
+     mo te espa so bi / we sino simples actos preyaratorios, ho | 901 imputables
+     a su parte y que en todo" a - o ae bn qa, ae! / aq
+- 10 h6 [prev] 32
+    .— / david' gudint, e.  / '  / . / •i' . ..  / -■  / • . 19o,v dbre. 4—[32]
+    / habiendose presentado don’ manuel l. / sarichez con poder y
+- 11 h1 [prop+prev] 32
+    a­ / ra nombrar up tercero en caso de dis­ / cordia—acta de fs. 32 y que de
+    acuer / do con lo dispuesto enel- art.- 767 del / codi
+- 11 h1 [prev] 32
+    so de discordia, conforme a lo estipulado en el / acta de fs. 32;  / " < / -
+    5o -que de lo antes, expuesto resulta / que das cuest
+- 17 h1 [prev] 32
+    bel bazan fs 8 a 9 e indaga­ / toria del procesado de fs 30 a 32. / 4* que
+    el ministerio fiscal • en su / acusacion de fs 80' ,a
+- 4 h3 [prev] 32
+     otra parte, estas declaraciones son' •  / __ , nes la de fs. 32-sin que
+     haya habido ■ contradictorias por las afii-maciones
+- 6 h3 [prop+prev] 32
+    s acanepay al senor saredo, segun /   las escrituras cie fs'. 32-, 36. 39,
+    47 y 74 / y que la venta de-cosa ajena es nula, /    /
+- 7 h4 [prop+prev] 32
+    32 /    /        /   /  7 /    boletin oficial /    sos moneda nacional re
+- 7 h6 [prev] 32
+    ,—   / david gudino, e? .' '  / . ■ / •      /    /   19o.v dbre.'4r-[32]
+    /   / por el presente edicto se- hace sa'-er a / d; jose dolo
+- 8 h8 [prev] 32
+     / david gudinoj e. •  /     /      /     / - ,  / -  / ¿79o y idbre. 4—
+     [32] / ¡llamase por .el presente y- por 3o (has a / jos "que ¡se*.
+- 1 h2 [prop] 32
+    de rentas' generales * /  / del ministerio de agricultura. / art. 32
+    comuniquese, publiquese y / dese al registro narional. : /  / fig
+- 11 h1 [prop] 32
+    los demandados, su 18chazo con costas; danos y perjuicios. /  / 32 que
+    declarada de puro derecho / esta cuestion, se manda corre
+- 12 h3 [prop] 32
+    - recibidos. /  / art. 30 si hasta diez dias despues de (+ art. 32 del
+      producido de la venta de / la ultima de las publicaciones
+- 12 h3 [prop] 32
+    on, estara obliga- dirijido la division de minas, geologia /  / 32 —agregar
+    al art, 42 al final delwnis- | do a poner-en. cono
+- 12 h4 [prop] 32
+     de la falta de / cumplimiento de esta disposicion. — : /  / art. 32 librese
+     la orden de "pago respectiva, conimputacion a, la p
+- 12 h4 [prop] 32
+    letin oficial, /  / guizamon.—_0% ¿6 metros de frente por /  / -art 32
+    comuniquese, publiquese e inde fondo. el expediente puede /  /
+- 13 h2 [prop] 32
+     del | ganaba, 6 debe considerarse como direc-|(art. 8 tnc. 32 del cod. de
+     procedimienart, 19 letra a)inciso 1% dela ley d
+- 13 h2 [prop] 32
+     / cientifico que supone es su autorun hombre de alguna edad. 32 que
+     respecto de la conducta y antecedentes de eladio diaz,
+- 13 h4 [prop] 32
+    al / «apremio y ejecucion de los deudores / moj'osos. . : /  / art, 32
+    comuniquese, publiquese e / insertese en el registro oficial.
+- 16 h3 [prop] 32
+    o '971—auluy rau tomo 7, / pag. 114; ley 103. tomo 18 partida 32 la /
+    distincion hecha por el codigo espanol / en su articulo 56
+- 16 h4 [prop] 32
+    yuestra / aprob acion con la siguiente. modificacion. /  / - art, 32 los
+    gastos que ocasione esta / “ley se haran de rentas genera
+- 18 h4 [prop] 32
+    errano / rematador comercia] /  / edito de remate. /  / el dia martes 32 del
+    corriente y siguienles y por orden del senor juez de pr
+- 20 h4 [prop] 32
+    a 4 satisfaccion. a alo na a 2% / €, penal' y art, 590 inciso 32 del: codigo
+    |” art, 2 nombrase-para jque practique [4 yo pe
+- 21 h4 [prop] 32
+     / la atenuante de la provocacion por parte del damnificado. /  / 32 que el
+     caso: se encuentra encuadrado en la “disposicion del
+- 4 h3 [prop] 32
+    la condicion, estando en las mismas condicio /  / hes la de fs, 32-sin que
+    haya habido pago de precio; debiendo notarse que la
+- 8 h2 [prop] 32
+    e respecto lo alejado por el defensor / del encausado. +. an /  / 32 que por
+    lo expuesto,el caso esta / -encuadrado en la disposic
+- 8 h9 [prop] 32
+    " o martillero. . / qienes y dociimentos del “mismo para que [32vnbre 26
+    —(49) /  / ituzaingo. * /  / “dias pare la construccion de
+- 9 h4 [prop] 32
+    ecesidad de / - su” senov acion total o «parcial, teta, /  / art. 32 - la"
+    intendencia . municipal / aictara el reglamento” corres
+- 1 h3 [prev] 40
+    boletin; oficial   / de fs. l7 a 19, 40 v. a 44,. 74. ¿76 v. urinal contra
+    cayetano jurado ppr hurt
+- 11 h3 [prop+prev] 40
+    ro a / servir a la casa,, deposito a su cuenta / la cantidad de 40 $ los
+    cuales no / los ha sacado, habiendo recibido > durante
+- 17 h3 [prop+prev] 40
+    ora de messones al / prestar su declaracion indagatoria de fs / 40 niega
+    'categoricamente los delitos / que se le imputan. / afs 2
+- 19 h2 [prev] 40
+    jetaba:  / *. * ' / s 6’ 'que"monasterio en,su cohfesibn / de fs. 40 a 41
+    vueltaifctihfiesa^ que. *es / verdad-''que1‘tiro 'a ’pen
+- 20 h1 [prev] 40
+    .manifesta­ / cion se hace al contestar la demanda. / que a fe. 40 vta. el
+    senor aguirre re•conoce ser suya la firma del docum
+- 20 h4 [prev] 40
+     estancia denoxnijnada. “satita a.na“ enama. *. / ‘  / ■ base-i
+     40q'..'j.udicial¿?‘ / el dia ocbo de enero, del . :ano..19.09 / ho
+- 22 h3 [prev] 40
+    fnqionat para / el primero de .los nombrados.;-;  / • / , ' art. -40-'
+    hagaseipoi" •'qm&m.fcorreq•p'on’da’ los reconocimientos'*
+- 3 h3 [prev] 40
+    e com­ / pletarse por las constancias de los escritos fs. 12, 40 87 a 89, no
+    tiene va­ / lor legal ninguno por no encontrarse
+- 5 h2 [prev] 40
+    omo aboga­ / do y apoderado de los terceristas en la / suma de. 40 pesos
+    m/n- por su trabajo en / este juicio. tomese razon publ
+- 5 h2 [prev] 40
+    uachipas y contra casimii’fi garnica de rocha, sin apodo de / 40 anos de
+    edad, viuda, amasandera, ar­ / gentina, domiciliada y
+- 7 h2 [prev] 40
+     / 'salta, noviembre 3 de. 1908. / -y yisto: el escrito -de fs. 40 def
+     querellanteadqn'.nereq o’ruiz; pidiendo el / arres te 'aj
+- 7 h2 [prev] 40
+     no se hace lugar a lo'"'solicita­ / do en. el escrito de fs. 40.—adrian f.
+     / cornejo. r ? / • ,.es'--copia fiel del original: ■
+- 8 h4 [prop+prev] 40
+    40   / boletin oficial ,     /   / ! gistrarla peticion dewncesion m
+- 9 h3 [prev] 40
+    dispuesto'enlos articulos-57 y 70 / de la constitucion-, 38 y 40'de la ley
+    de / elecciones. ■ /      / eip. e. dela provincia   /   /
+- 1 h2 [prop] 40
+     industria, /  / el presidente de la republica — / decreta: /  / art. 40
+     nombrase 'una . comision honoraria, compuesta de los. senor
+- 10 h4 [prop] 40
+    el ano 1909 /  / ly; de acuerdo con lo! dispuesto “por el /  / att; 40 ae.
+    la ley de la materia. /  / el gobernador de la. .provincia,
+- 11 h3 [prop] 40
+    gustos que tenia, con uno / de los dependientes de la casa. / , 40 que los
+    testi6os: alberto escudero y alfredo lopez fs. 1742
+- 13 h1 [prop] 40
+    cibida. la declaracion indasala de sesiones: salta, agosto. 40 de | de:
+    -1908. —camilo, padilla setiotario. gatoria del pr
+- 13 h4 [prop] 40
+    os municipales y de'jose .arce, calle / publica de por medid.—40 'un lote de
+    / cuatro cuadras de naciente a poniente por. / .dos
+- 14 h2 [prop] 40
+    mutuamente segun informe medico que / corre a fs. 8 y 11. en /  / 40” (que
+    el ministerio fiscal en su / acusacion de fs. 27 en-con
+- 14 h3 [prop] 40
+    art, 17 cap. tin? 1 de la ley de / reformas al c. penal. po, /  / 40 (que
+    corrido traslado al defensor' / del reo, haciendo la def
+- 15 h4 [prop] 40
+     estando este instrimento debidamente legalizado (arts, 39. 40 / 53 (a) y
+     (de) y 8% de las legalizaciones / tratadas de derech
+- 18 h4 [prop] 40
+    e cobra de pesos regu" / to par don a. nator media eontra el / “40 de
+    ¡brimberos don anitoonio aveyado, / aljuez de paz'num, 1 d
+- 19 h2 [prop] 40
+    ae le sujetaba: o it /  / “que monasterio en su ¿ontesibri / de e 40-49 41
+    vuelta- cobfiesa: que: -€8 / ¡verdad- “questiro “4 pena
+- 20 h1 [prop] 40
+    bacion del boletir. juzgado deld 1] pfiguerda de “que:a ds. 40 vta.el senor
+    aguirre :re“conoce'set suyala firma del docume
+- 22 h3 [prop] 40
+    el garay; giey vistos:-la demanda interpuesta por || «art, -40- hagasd* :por
+    *quiei'* | mes,sa.don horacio apatie; metan,
+- 22 h4 [prop] 40
+    o cabildo, donde |rip.q' baja:de curs panp.harco; al sud,]| 40n j0s€ maria
+    trrafia y se, cita . por; / estara ja bandera de.
+- 3 h3 [prop] 40
+    xige el: complimiento del , contrato de compra-venta / s 6. l 40 pag. 440. /
+    / probado lo: expuesto y fundamentos / legales aduci
+- 3 h3 [prop] 40
+    completarse por las constancias de los 68- « / critos is, 12, 40 87 a 89, no
+    tiene. valor legal ninguno por no encontrarse e
+- 5 h2 [prop] 40
+    in-oficial /  / do y apoderado de los terceristas en la / suma de 40 pesos
+    mi. por su trabajo en /  / habiendo votado porla confirma
+- 7 h2 [prop] 40
+    o “salta, nofiembre. 3 de 1908. / y visto: el escrito -de fs, 40. del queese
+    ¿eleve di plenario la causo, y” / o  constde rand
+- 7 h2 [prop] 40
+    , -no se hace lugar ajo*solicita-" / do-en. el escrito de es. 40. — adrian
+    f. / cornejo. :*- . /  / ..esscopia fiel del original:
+- 7 h6 [prop] 40
+    l suscriy a : a con derecho a: la sucesion -de dona..petro: 40, a formalizar
+    su protesta en-el termino / de 15: instancia en
+- 8 h2 [prop] 40
+    en, a euyo efecto se / acompana el documento que corre 41, 1. / 40 que el
+    ministerio” fiscal pide / por estar confeso el procesa
+- 8 h5 [prop] 40
+     del terminr de ley:— / salta; octubre 24 de -1908.—waldino / ] 40 /  /
+     enrla ciudad de“salta, republica argentina, a dias 21 de o
+- 9 h3 [prop] 40
+     dispuesto enlos articulos-57 y 70 / de la constitucion, 38 y 40 de la ley
+     de / elecciones . /  / elp. e. de la provincia / decreta:
+- 13 h4 [prop] 105
+     este sumario / y considerando: / que estudiando. detenidamente 105 /
+     elementos de prueba acumulados en es: /  / te "proceso, resulta
+- 22 h4 [prop] 105
+    ste, con propiedad de ,los herederos-de gado tas animas, 4. 105.109 metros
+    al / don angel quiroz y "de don francisco tesua de
+- 8 h9 [prop] 105
+    ao rd e lon 48 10s deent lo , a al mas pleitos a fin de que 105 remitan para
+    / «el piomp"> y boletin oficial bajo upar- | su
+- 8 h3 [prev] 132
+    e / como descubridores y sociedad nos / conceden los articulos, 132 y 338
+    del / ;c. de m. para amplian este pedimento si / lo conce
+- 8 h3 [prev] 132
+    e / como descubridores y sociedad nos concenden los articulos 132 y 338 del
+    codi­ / go de ji. para ampliar este pedimento si / lo
+- 8 h4 [prev] 132
+    o •.descubridores1 y socie­ / dad* nos conceden,los articulos 132'y / 338
+    del c. de m. para ampliar estepedimenfo si lo concept
+- 8 h4 [prev] 132
+       / como descubridores y. sociedad nos concedenlos articulos 132 y 338 del
+       codigo /   ele m. para ampliar este pedimento -si l
+- 8 h4 [prev] 132
+    e como descubridores y sociedad pos. / conceden los articulos 132 y 338 del
+    o,   / de ;m: para ampliar este pedimento silo   / .
+- 8 h5 [prev] 132
+    e.como / descubridores- y sociedad nos conceden / los articulos 132 y .338
+    del c. dem. pa-ra ampliar' este pedimento silo conce
+- 8 h6 [prev] 132
+    e como descubridores.y sociedad / gs conceden, los articulos. 132 y 338 / to
+    de 1908, informando al senor minis­ / tro, que, al p
+- 8 h6 [prev] 132
+    como descubridores y socie­ / dad, nos conceden los articulos 132 y / 338
+    del'c.'de m. para ampliar este-pe-, / dimento. .si lo c
+- 8 h7 [prev] 132
+    e como descubridores y sociedad no / conceden jos articulos . 132 y 338. del
+    / c. de m. para ampliar este pedimento si /   lo con
+- 8 h3 [prop] 132
+    . + . salta, noviembre 8 de 1908... [conceden los articulos 132 y 338
+    del|del propietario del terreno, como el del / a. s.. e
+- 8 h3 [prop] 132
+     extraido la muestra.—sera justicia, | cenden los articulos 132 y 338 del
+     codiayuda que el gobierno, la pclicia y etc.—robu
+- 8 h4 [prop] 132
+    r el> «pedimento de cated dentro. del| /  / ceden los articulos 132 y 338
+    del codigo | cual ubicamos esta, pertenencia, —otro /  /
+- 8 h4 [prop] 132
+    egal -y al presentar las | dad: nos- conceden los articulos 132*y /
+    diligencias de “mensura.--otro si desi-|338 del c. «de m.
+- 8 h4 [prop] 132
+    omo descubridores y' sociedad nos, /  / conceden los ar ticulos 132 y 338
+    del €, /  / de m: para ampliar. este pedimento silo: / .con
+- 8 h5 [prop] 132
+    a.— otro si deqimos: / sociedad. nos. conceden los articulos" 132 | tiene;su
+    corrida al cienego del toro— |que nos reservamos
+- 8 h5 [prop] 132
+    ra-| propietario'del terreno, como el del de-|jos articulos 132 y..388 del
+    c. de m. pa-* / mos. conyevieute. despues. de hech
+- 8 h6 [prop] 132
+     como ) descubridores, y sociedad / es conceden los articulos 132 y 338 /  /
+     riarte-=sobre raspado publica vale.-¡doy fe que las
+- 8 h6 [prop] 132
+    e como descubridores y sociedad, vos conceden los articulos 132 y / 338 del
+    c.- de m. para ampliar ester pe-: / dimento. si lo
+- 8 h7 [prop] 132
+    ; domiciliado 'en la calle-espana,, /  / conceden jos articulos 132 y 338
+    del|n / c. de m. para ampliar este pedimento si|$ /  / lo c
+- 15 h2 [prev] 172
+    la que evacuo el informe orde­ / nado, fs 170,  / '  / / / pue a fss172 vlt
+    el juez—consideran­ / do la cuestion de puro derecho y co
+- 4 h4 [prev] 172
+    scribano. / salta, octubre 15 1908.—zenon arias, / secretarlo.  / 172 v.
+    nbre. 16.—(8) / ■zenen arias / ___ 6rv. nbre. 24" / habiendose
+- 5 h6 [prev] 172
+    scribano. / salta, octubre 15 1908.—zenon arias, / secretario.  / 172 v.
+    nbre. 16.—(8) / el suscrito secretario del juzgado de ia / i
+- 6 h5 [prev] 172
+     / •smny “octubre' 15 t9’t8.—zunou- .arias. / seeratatio." \  / < 172 v.
+     nbre. 16,—(8) / el sa^nritn a?ci-ptari > dal juzgado de ia
+- 7 h6 [prev] 172
+    ; / salta, octubre 15-j908.—zenon arias, / secretario '  / : <-.' 172 v.
+    nbre. 16.—(8)   / por disposicion del sr. juez de. primera
+- 15 h2 [prop] 172
+    fico la que evacuo el informe ordenado, is 170, : /  / pue a fs 172 vlt el
+    juez—considerardo la cuestion de puro derecho y como
+- 4 h4 [prop] 172
+    bano. o : / salta, octubre 15 1908.—zenon “arias, / secretario, 172 v, nbre.
+    16, —(8) /
+- 5 h6 [prop] 172
+    ribano, " /  / salta, octubra 15 1908.—zonon arias, / secretario, 172 v.
+    nbre, 16,—(8) /  / el suscrito secretario del juzgado de 12 /
+- 7 h6 [prop] 172
+    niente;* con propietarios desconoci- | seergtario"”.: >. 2" 172 v, nbre,
+    16,2-(8) / -jos que se consideren con derecho a esta
+- 8 h9 [prop] 172
+    enon ¿rias | e coronel torino; por - el naviente / secretario
+    172'y.nbre.16.—(8) [von propied d de don tomas lopez, /  / el suscr
+- 11 h4 [prev] 176
+    subscripto mar­ / tiliero, escritorio calle buenos aires / num. 176. / se
+    advierte queja venta de los cre­ / ditos. lo mismo los de
+- 6 h5 [prev] 176
+    a, octubre 12 da i908._.pedro z / arando, e, s. •“ * •;■’j '•
+    176ynbrel9—(24).. / . por orden y-disposicion del sbnor- ’juez / de
+- 7 h6 [prev] 176
+    alta;^octubre .-12 jde '-x908'.- pidro j.. / •amanda, ;e sr ; 176vnbre.‘ 9—
+    (24* / . por orden y disposicion del senor juez, / de
+- 10 h6 [prop] 176
+    |” salta, octubre: 12 de .1908.-— pedro ] /  / aranda, e, 8, "
+    ,176ynbrel9—(24 /
+- 11 h4 [prop] 176
+    en elrespectiv.o expediente en poder del subscripto marnum. 176. /  / -
+    seadvierte que la venta de los creditos. to. mismo los
+- 11 h2 [prev] 510
+    ribunal. la competencia arbitral—dice caravantes, t 2a / pag. 510 de su
+    conocida obra—recibe / su origen, medida, extension y l
+- 11 h2 [prop] 510
+    ribunal. la competencia arbitral—dico caravantes, t 22 / pag. 510 de sa
+    conocida obra—recibe / su origen, medida, extension y.
+- 1 h1 [prop] 629
+     libreria el comercio /  / de / ramon r. sanmillan y cra. / caseros 629 y
+     581 /  / ley de creaccion del boletin /  / el senado y camura de
+- 10 h1 [prop] 629
+    breria el” comercio" /  / de / "ramon r. sanmillan y-cra. / caseros 629 y
+    631 /  / ler de caeacion del bola /  / el senado 1 e) camara. de
+- 11 h1 [prop] 629
+     fs. 87 habiendo de: de / ramon r. sanmillan y cra: / “¡caseros 629 y 65. /
+     / bipareace miercoles y sabados /  / darifa /  / pago adelanta
+- 14 h1 [prop] 629
+    o > / e pago adelantado / ramon r, sanmillan y cra. * — / caseros 629 y 631
+    tes y edictos que no pasen de 5 centimetros, cuatro p
+- 15 h1 [prop] 629
+     libreria el comercio: /  / ramon r. sanmillan y'cra. / - daseros 629 y €31
+     /  / esislod miercoles y sabados /  / mn de creacion del bole
+- 22 h1 [prop] 629
+     libreria. el, comercio /  / ramon-r, 'sanmillan y cia. / caseros 629 y 631
+     /  / aparece miercoles y: sameos /  / ler dm creacion del bol
+- 4 h1 [prop] 629
+    el (comercio /  / , o. de , . / ramon r. sanmillan y cra. / caseros 629 y
+    531. /  / aparece miercoles y sabados. /  / ley de creacion del b
+- 6 h1 [prop] 629
+    e no pasen de 5 centimeramon r.  sanmillan y cra. /  / caseros: 629 y 631 /
+    tros, cuatro pesos, de 1"a 30 dias; / do des, se cobrar
+- 7 h1 [prop] 629
+    . y liprorta el comercio /  / ramon r, sanmillan y cra, / caseros 629 y 631
+    aparece miercoles. y sabados /  / a /  / cr a o — /  / ley de cbe
+- 8 h1 [prop] 629
+    'cada centimetro. : ' : /  / ramon r.- sanmillan y cra. / caseros 629 y €34
+    / aparece miercoles y sabados . /  / dey:dr creacion dl bog
+- 9 h1 [prop] 629
+    onta y il el. comercio — /  / ramon r. sanmillan y cra, / caseros 629 y gba
+    /  / - apargce miercoles y. sabados /  / 26 es /  / a /  / ue de eres
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — FÓRMULAS DE REEMPLAZO (sin mirar)
+--------------------------------------------------------------------------------
+
+- 21 h1 [prop+prev] en reemplazo de
+    sta, satisfecha pecu­ / niariamente con la nueva construccion / .levantada
+    por este en reemplazo del ran­ / cho de queneha que antes existia-en el /
+    arriendo, • dada fia- superioridad
+- 18 h4 [prop] en reemplazo de
+    cia / decreta: /  / art, 12 nombrase escribiente de la / receptoria general,
+    de rentas, en reemplazo del senor felix a. saravia al sr. /  / art, 29
+    comuniquese, publiquese. e insertese en
+
+Apellidos sueltos (resultados; agrupar por contexto en el CSV y filtrar
+homónimos): (hijo) 41, (ingeniero) 16, aguero 5, aguero 5, aguero 5, aguilar 30,
+aleman 13, aleman 13, alfaro 4, alfaro 4, alias 3, alsina 7, alvarado 12,
+alvarez 3, aparicio 7, aparicio 7, aparicio 7, aparicio 7, aparicio 7, aramayo
+10, aramayo 10, arancibia 7, aranda 31, aranda 31, aranda 31, araoz 8, araoz 8,
+araoz 8, araoz 8, ares 1, arias 292, arias 292, arias 876, arias 292, arias 584,
+arias 292, arias 292, arquati 6, arroyo 26, arroyo 26, bavio 1, benitez 4,
+benitez 2, bertini 1, burgos 6, campilongo 2, campilongo 4, campo 46, caseres 4,
+castillo 16, catacata 2, catacata 2, choque 10, choque 10, choque 10, chuchuy 6,
+copa 10, corbalan 2, cornejo 77, cornejo 77, cornejo 77, cornejo 231, cornejo
+77, costas 217, costas 217, costas 217, day 1, delgado 4, delgado 4, delgado 4,
+delgado 4, dias 268, diaz 69, diaz 69, diaz 69, dominguez 28, echenique 1,
+echenique 1, echenique 1, echenique 1, echenique 1, escobar 5, escudero 5,
+escudero 5, fernandez 30, fernandez 15, fernandez 15, fernandez 15, fernandez
+30, fernandez 15, fernandez 15, fernandez 15, figueroa 175, figueroa 175,
+figueroa 175, figueroa 175, figueroa 175, flor 1, flores 37, flores 37, forcada
+15, forcada 15, fressart 1, frias 6, frias 6, garcia 40, gomez 43, gomez 43,
+gomez 43, gomez 43, gonzalez 34, gudino 102, guemes 10, guerra 2, gutierrez 8,
+guzman 6, guzman 6, heredia 9, herrera 16, herrera 48, herrera 16, herrera 32,
+herrera 48, hoyos 5, ile 10, iradi 4, iradi 4, iriarte 3, isasmendi 24,
+isasmendi 24, isasmendi 24, isasmendi 24, juarez 7, juarez 7, juarez 14, juarez
+7, juarez 7, lamas 3, leguizamon 43, leguizamon 43, linares 120, linares 120,
+linares 120, lopez 293, lopez 293, lopez 293, lopez 293, lopez 293, lozano 6,
+lozano 6, mansilla 5, marin 1, martinez 40, martinez 40, martinez 40, martinez
+40, matienzo 28, matienzo 14, matienzo 14, matienzo 28, medina 4, medina 4,
+medrano 7, mendez 7, mendoza 48, mercado 39, mercado 39, mercado 39, mercado 39,
+miranda 3, molina 70, molina 35, molina 35, molina 35, moya 2, murua 2, murua 2,
+murua 2, murua 2, murua 2, murua 10, murua 2, nunez 9, ojeda 3, ojeda 3,
+ontiveros 7, ortiz 20, ortiz 20, ortiz 20, ortiz 20, outes 32, outes 32, outes
+32, patron 73, paz 73, paz 73, peralta 8, pereyra 7, perez 17, perez 17,
+piatelli 8, pinto 5, pinto 5, plaza 57, plaza 57, povoli 7, prado 2, puca 1,
+quipildor 4, quipildor 4, ramirez 4, ramirez 4, ramos 7, ramos 7, regis 8, regis
+8, regis 8, regis 8, rejis 4, reyes 8, reyes 16, reyes 8, reyes 8, rincon 1,
+rincon 1, robles 3, robles 3, robles 3, robles 3, robles 9, rocha 4, rodriguez
+30, romano 13, romero 30, rosa 11, rosa 11, rosa 11, rosa 11, rosa 11, rosas 3,
+royo 3, royo 3, royo 3, royo 3, ruiz 19, ruiz 19, s. 1753, sajama 7, sanchez 49,
+sanmillan 88, sanmillan 88, sarapura 4, sarapura 4, saravia 156, saravia 156,
+sarmiento 15, sarmiento 15, serrey 33, serrey 33, silvestre 3, sola 15, sola 15,
+soliverez 16, soliverez 16, soria 5, sosa 31, sosa 31, sosa 31, sosa 62, suarez
+11, suarez 11, tamayo 12, tapia 8, torino 20, torino 20, torino 40, torino 20,
+torres 4, torres 4, tula 2, uriburu 12, urquiza 11, urquiza 11, urquiza 11,
+urquiza 11, usandivaras 51, usandivaras 51, vale 27, vega 8, vega 8, velazquez
+2, vera 16, vera 16, vera 16, vidal 3, wayar 5, wierna 8, wierna 8, wierna 8,
+zambrano 11, zambrano 11, zerdan 4, zorrilla 6, zurita 10, zurita 10, zuviria 2
+
+--------------------------------------------------------------------------------
+E.2 · DESTINOS NOMBRADOS EN EL CUERPO (§4.7)
+--------------------------------------------------------------------------------
+
+  comisaria | armamiento. y demas | 17/4
+  comisaria | cen | 6/2
+  comisaria | cendictaminado por el | 6/2
+  comisaria | fiel arma | 17/4
+  comisaria | la | 13/1
+  comisaria | la ia | 13/1
+  comisaria | lo que monasterio | 19/2
+  comisaria | para su liquidacion | 5/4
+  comisaria | partido con el | 17/4
+  comisaria | partido y nom | 17/4
+  comisaria | po | 22/3
+  comisaria | s de | 22/3
+  comisaria | s de campana. | 7/4
+  comisaria | s de policia | 10/3 14/4 9/3
+  comisaria | s rurales y | 9/3
+  comision municipal | departa | 9/2
+  comision municipal | departamento de | 2/4
+  comision municipal | rosario de. | 12/4
+  comuna | extencion de cuarenta | 19/4
+  jueces de paz | cafayatq. | 6/3
+  jueces de paz | de cafayate | 6/3
+  juez de paz | cachi | 16/2
+  juez de paz | del rosario de | 12/4
+  juez de paz | depar | 7/5 8/7
+  juez de paz | departa | 5/2
+  juez de paz | departamento .de cerri | 2/2
+  juez de paz | departamento de cerrillos | 2/2
+  juez de paz | departamentodel rosario de | 8/7
+  juez de paz | departamexito del rosario | 7/5
+  juez de paz | do letras en | 10/2
+  juez de paz | gachi | 16/2
+  juez de paz | letrado | 22/4
+  juez de paz | letrado doctor francisco | 15/4
+  juez de paz | letrado ha dicta | 9/1
+  juez de paz | letrado ha dictaresulta | 9/1
+  juez de paz | letrasen la au | 10/2
+  juez de paz | nu | 19/4
+  juez de paz | num | 18/4
+  juez de paz | propietario y suplente | 21/5
+  juez de paz | propietario y.suplente en | 21/5
+  juez de paz | suplente de la | 9/2
+  juzgado de paz | de oran. | 13/4
+  juzgado de paz | departamento de | 2/2
+  juzgado de paz | departamentqde | 2/2
+  juzgado de paz | el pueblo de | 21/5
+  juzgado de paz | el pueblo ie | 21/5
+  juzgado de paz | la | 16/3
+  juzgado de paz | la ia | 16/3
+  juzgado de paz | la silleta | 11/4
+  juzgado de paz | letrado | 12/2 16/3
+  juzgado de paz | letrado . | 9/1
+  juzgado de paz | letrado a cargo | 16/4
+  municipalidad | aprovechado su precio | 4/3
+  municipalidad | aproveclrado su precio | 4/3
+  municipalidad | carece de justo | 4/3
+  municipalidad | como de propiedad | 3/2
+  municipalidad | como fie propiedad | 3/2
+  municipalidad | con don federico | 2/4
+  municipalidad | confiesa ha | 3/2
+  municipalidad | conforme | 3/2
+  municipalidad | conforme con | 3/2
+  municipalidad | consta a fs. | 5/4
+  municipalidad | consta u | 5/4
+  municipalidad | departamento | 12/3
+  municipalidad | departamento de ri | 12/3
+  municipalidad | en | 4/2
+  municipalidad | en. mayo | 3/2
+  municipalidad | es impro | 4/2
+  municipalidad | es improcedente porno | 4/2
+  municipalidad | es. | 7/4
+  municipalidad | esta | 2/3
+  municipalidad | esta ciudad. | 2/3
+  municipalidad | expresado terreno | 2/3
+  municipalidad | expresado terreno. | 2/3
+  municipalidad | fie salta sobre | 2/3
+  municipalidad | ha po | 2/4
+  municipalidad | ha pofido vender | 2/4
+  municipalidad | hasta que le | 2/4
+  municipalidad | hasta que lesalmente | 2/4
+  municipalidad | hubiera intervenido | 5/3
+  municipalidad | hubiera intervenido en | 5/3
+  municipalidad | la oposicion de | 3/2
+  municipalidad | mayo | 3/2
+  municipalidad | no | 3/2
+  municipalidad | no piido ignorar | 3/2
+  municipalidad | no pudo igno | 3/2
+  municipalidad | no pudo ignorar | 3/2
+  municipalidad | no pudo vender | 3/2
+  municipalidad | no se refireu | 4/2
+  municipalidad | o sas representanres | 2/4
+  municipalidad | o sus representenees | 2/4
+  municipalidad | o.sindico | 12/3
+  municipalidad | o.sindico. salta | 12/3
+  municipalidad | ordena | 9/4
+  municipalidad | pide que por | 4/3
+  municipalidad | por ningim titulo | 2/3
+  municipalidad | por ningun titulo | 2/3
+  municipalidad | que expresa el | 7/3
+  municipalidad | que igualmente niega | 2/4
+  municipalidad | reco | 6/2
+  municipalidad | rivadavia | 12/3
+  municipalidad | salta sobre indema | 2/3
+  municipalidad | sde setiembre de | 5/4
+  municipalidad | sino a iqs | 5/4
+  municipalidad | sino a las | 5/4
+  municipalidad | sobre dichusterrenos | 2/3
+  municipalidad | sobre diclios | 2/3
+  municipalidad | vendio esos | 2/4
+  municipalidad | vendio esos terrenos | 2/4
+  municipalidad | vendio los terrenos | 6/3
+  municipalidad | y con | 4/3
+  municipalidad | y el. | 6/2
+  municipalidad | y no | 5/3
+  municipalidad | y porque sus | 5/3
+  municipalidad | y que por | 3/2
+  municipalidad | ya no era | 5/3
+  municipalidad | ya nu era | 5/3
+  oficina | archivo | 10/3
+  oficina | dpto. | 15/2
+  oficina | dpto. topo | 15/2
+  oficina | en su in | 15/2
+  oficina | hasta | 10/3
+  oficina | para poner | 10/3
+  oficina | para poner al. | 10/3
+  oficina | registro a fs. | 3/2
+  oficina | s de este | 6/4 7/4 8/8
+  oficina | s de la | 1/2
+  oficina | s de. este | 6/4 8/8
+  oficina | s dependientes .. | 1/2
+  oficina | s dependientes art. | 1/2
+  oficina | s judicialas | 1/1
+  oficina | s judiciales le | 21/1
+  oficina | s judiciales o | 14/1 15/1 16/1 17/1 3/1 4/1 5/1 8/1 9/1
+  oficina | s judiciales y | 3/3
+  oficina | s para el | 9/3
+  oficina | s que aquellos | 4/1
+  oficina | su in | 15/2
+  oficina | tecnica municipal | 9/4
+  oficina | topografi | 15/2
+  oficina | topografi. | 15/2
+  oficina | topografica confor | 15/2
+  oficina | topografica conforme lo | 15/2
+  oficina | topografica oir | 15/2
+  oficina | topografica oir a | 15/2
+  receptor de rentas | la | 8/2
+  subcomisaria | bajo de in | 2/4
+  subcomisaria | bajo de inventario.. | 2/4
+
+--------------------------------------------------------------------------------
+E.1 · DUPLICACIÓN Y TINTA
+--------------------------------------------------------------------------------
+
+Pares dhash ≤ 16 (tapas incluidas): 0
+Hojas con tinta < 5 % (mirar; < 0,5 % = blanco): 
+
+--------------------------------------------------------------------------------
+LISTA DE TRABAJO PARA COMPLETAR EL INFORME (lo que el script no hace)
+--------------------------------------------------------------------------------
+
+1. Confirmar la columna perdida en una hoja (repr del renglón + imagen).
+2. Mirar cada recorte de §A y de §B; transcribir desde la imagen.
+3. Mirar enteras las hojas a ojos y las de tinta < 5 %.
+4. Recalcular a mano balances y listas con total (buscar «balance», «total»).
+5. Mirar las discrepancias sumario/cuerpo y los pares de numeración.
+6. Redactar §A, §B, §E y §F con la rúbrica.

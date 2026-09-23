@@ -1,0 +1,8 @@
+2026-09-22 18:22:28 1937: 53 archivos. Etapa 1: extracción.
+2026-09-22 18:22:34   extraídos 25/53
+2026-09-22 18:22:43   extraídos 50/53
+2026-09-22 18:22:44 1937: capa previa util en 1897/1917 hojas (99 %); se ocrizan 20.
+2026-09-22 18:22:44 1937: Etapa 2: OCR de 20 hojas con 6 procesos.
+2026-09-22 18:22:52 1937: Etapa 3-5: búsquedas y controles.
+2026-09-22 18:24:47 1937: Etapa 6: dhash, tinta y recortes.
+2026-09-22 18:24:50 1937: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1937\BO-Salta-1937_la-caldera_PRE-INFORME-LEE_2026-09-22.txt

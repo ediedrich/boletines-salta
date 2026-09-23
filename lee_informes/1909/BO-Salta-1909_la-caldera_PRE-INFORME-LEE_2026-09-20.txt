@@ -1,0 +1,2728 @@
+================================================================================
+PRE-INFORME AUTOMÁTICO LEE (rúbrica v11) — Boletín Oficial de Salta, 1909
+Generado por lee_auto.py el 20/09/2026 09:57.
+ATENCIÓN: nada de este archivo se miró con los ojos. Es la parte mecánica del
+barrido; §A y §B definitivos requieren mirar los recortes y las hojas listadas.
+================================================================================
+
+--------------------------------------------------------------------------------
+§0 · INVENTARIO Y CONTROLES
+--------------------------------------------------------------------------------
+
+Archivos: 98 ({'pdf': 98}); hojas: 398.
+Marca de corte U+0002 en el texto previo: ninguna.
+Columna perdida: NO se verifica automáticamente. Hay que confirmar un renglón
+cortado sobre la imagen (§2.3.3); el OCR propio se corrió igual sobre todo.
+
+Tapas (número, fecha, día, páginas declaradas / presentes):
+           100  N°            ¿fecha?          ?  None/4  
+           101  N°   1909     ¿fecha?          ?  None/4  
+           102  N°            ¿fecha?          ?  None/4  
+           103  N°            ¿fecha?          ?  None/4  
+           104  N°            ¿fecha?          ?  None/4  
+           105  N°            ¿fecha?          ?  None/4  
+           106  N°   1845     ¿fecha?          ?  None/4  
+           107  N°   1845     ¿fecha?          ?  None/4  
+           108  N°   1886     ¿fecha?          ?  None/4  
+           109  N°            ¿fecha?          ?  None/4  
+           110  N°            ¿fecha?          ?  None/4  
+           111  N°            ¿fecha?          ?  None/4  
+           112  N°            ¿fecha?          ?  None/4  
+           113  N°            ¿fecha?          ?  None/4  
+           114  N°            ¿fecha?          ?  None/4  
+           115  N°            ¿fecha?          ?  None/4  
+           116  N°            ¿fecha?          ?  None/4  
+           117  N°            ¿fecha?          ?  None/4  
+           118  N°            ¿fecha?          ?  None/4  
+           119  N°            ¿fecha?          ?  None/4  
+           120  N°            ¿fecha?          ?  None/4  
+            23  N°            ¿fecha?          ?  None/4  
+            24  N°            ¿fecha?          ?  None/4  
+            25  N°            ¿fecha?          ?  None/4  
+            26  N°            ¿fecha?          ?  None/4  
+            27  N°            ¿fecha?          ?  None/4  
+            28  N°            ¿fecha?          ?  None/4  
+            29  N°            ¿fecha?          ?  None/4  
+            30  N°            ¿fecha?          ?  None/3  
+            31  N°            ¿fecha?          ?  None/2  
+            32  N°            ¿fecha?          ?  None/3  
+            33  N°            ¿fecha?          ?  None/4  
+            34  N°            ¿fecha?          ?  None/4  
+            35  N°            ¿fecha?          ?  None/4  
+            36  N°            ¿fecha?          ?  None/4  
+            37  N°            ¿fecha?          ?  None/3  
+            38  N°   1908     ¿fecha?          ?  None/4  
+            39  N°            ¿fecha?          ?  None/3  
+            40  N°            ¿fecha?          ?  None/3  
+            41  N°            ¿fecha?          ?  None/3  
+            42  N°            ¿fecha?          ?  None/4  
+            43  N°            ¿fecha?          ?  None/4  
+            44  N°   1908     ¿fecha?          ?  None/4  
+            45  N°            ¿fecha?          ?  None/4  
+            46  N°            ¿fecha?          ?  None/4  
+            47  N°            ¿fecha?          ?  None/4  
+            48  N°            ¿fecha?          ?  None/4  
+            49  N°            ¿fecha?          ?  None/4  
+            50  N°            ¿fecha?          ?  None/4  
+            51  N°            ¿fecha?          ?  None/4  
+            52  N°            ¿fecha?          ?  None/4  
+            53  N°            ¿fecha?          ?  None/4  
+            54  N°            ¿fecha?          ?  None/4  
+            55  N°            ¿fecha?          ?  None/4  
+            56  N°            ¿fecha?          ?  None/8  
+            57  N°            ¿fecha?          ?  None/8  
+            58  N°            ¿fecha?          ?  None/6  
+            59  N°   1908     ¿fecha?          ?  None/4  
+            60  N°            ¿fecha?          ?  None/4  
+            61  N°   1855     ¿fecha?          ?  None/4  
+            62  N°            ¿fecha?          ?  None/8  
+            63  N°            ¿fecha?          ?  None/4  
+            64  N°            ¿fecha?          ?  None/4  
+            65  N°            ¿fecha?          ?  None/4  
+            66  N°            ¿fecha?          ?  None/4  
+            67  N°            ¿fecha?          ?  None/4  
+            68  N°   1905     ¿fecha?          ?  None/4  
+            69  N°            ¿fecha?          ?  None/4  
+            70  N°            ¿fecha?          ?  None/4  
+            71  N°            ¿fecha?          ?  None/4  
+            72  N°            ¿fecha?          ?  None/4  
+            73  N°            ¿fecha?          ?  None/4  
+            74  N°            ¿fecha?          ?  None/4  
+            75  N°            ¿fecha?          ?  None/4  
+            76  N°            ¿fecha?          ?  None/4  
+            77  N°            ¿fecha?          ?  None/4  
+            78  N°            ¿fecha?          ?  None/4  
+            79  N°   1908     ¿fecha?          ?  None/4  
+            80  N°            ¿fecha?          ?  None/4  
+            81  N°   1904     ¿fecha?          ?  None/4  
+            82  N°   1833     ¿fecha?          ?  None/4  
+            83  N°            ¿fecha?          ?  None/4  
+            84  N°            ¿fecha?          ?  None/4  
+            85  N°            ¿fecha?          ?  None/4  
+            86  N°            ¿fecha?          ?  None/4  
+            87  N°            ¿fecha?          ?  None/4  
+            88  N°            ¿fecha?          ?  None/4  
+            89  N°            ¿fecha?          ?  None/4  
+            90  N°            ¿fecha?          ?  None/4  
+            91  N°            ¿fecha?          ?  None/4  
+            92  N°            ¿fecha?          ?  None/4  
+            93  N°            ¿fecha?          ?  None/4  
+            94  N°   1908     ¿fecha?          ?  None/4  
+            95  N°            ¿fecha?          ?  None/4  
+            96  N°            ¿fecha?          ?  None/4  
+            97  N°   4105     ¿fecha?          ?  None/4  
+            98  N°            ¿fecha?          ?  None/4  
+            99  N°            ¿fecha?          ?  None/4  
+
+Cotejo sumario/cuerpo (sumario del previo; cuerpo = previo sin sumario +
+propio):
+  discrepancias: 0 (mirar en la imagen; suelen ser ruido de dígitos)
+
+--------------------------------------------------------------------------------
+§1 · CONFIANZA DEL OCR PROPIO (tesseract, psm 3)
+--------------------------------------------------------------------------------
+
+Media: 82.5; publicables 0, a verificar 385, a ojos 13.
+Hojas a ojos (mirarlas enteras, §4.8): 105 h3, 23 h1, 24 h2, 26 h4, 28 h2, 28
+h3, 28 h4, 29 h2, 29 h4, 30 h2, 43 h4, 50 h3, 62 h8
+
+--------------------------------------------------------------------------------
+§0bis · AUTORIDAD Y NUMERACIÓN (conteos por edición, prev/prop)
+--------------------------------------------------------------------------------
+
+  100: gobernador 1/2; feriado 1/1
+  101: 
+  102: gobernador 2/2
+  103: gobernador 1/1
+  104: gobernador 2/1
+  105: gobernador 2/0
+  106: gobernador 1/1; feriado 1/1
+  107: 
+  108: gobernador 1/0
+  109: 
+  110: feriado 1/1
+  111: 
+  112: 
+  113: encargase_int 1/1
+  114: 
+  115: 
+  116: 
+  117: gobernador 2/2
+  118: 
+  119: 
+  120: 
+  23: gobernador 1/2
+  24: gobernador 1/0
+  25: encargase_int 1/1; ausencia_titular 1/1; feriado 1/1
+  26: 
+  27: gobernador 2/1
+  28: 
+  29: 
+  30: gobernador 1/1
+  31: 
+  32: gobernador 1/1
+  33: 
+  34: 
+  35: 
+  36: 
+  37: 
+  38: 
+  39: 
+  40: gobernador 2/1
+  41: gobernador 1/1
+  42: 
+  43: gobernador 1/1; feriado 0/1
+  44: 
+  45: 
+  46: feriado 1/1
+  47: 
+  48: 
+  49: gobernador 1/1
+  50: feriado 1/1
+  51: gobernador 1/2; feriado 1/1
+  52: 
+  53: 
+  54: gobernador 1/2; ausencia_titular 1/1
+  55: gobernador 1/1; feriado 2/2
+  56: 
+  57: 
+  58: gobernador 2/2
+  59: gobernador 2/1; feriado 1/1
+  60: gobernador 1/1
+  61: gobernador 1/1
+  62: feriado 3/3
+  63: feriado 2/2
+  64: gobernador 1/1; feriado 1/1
+  65: 
+  66: gobernador 1/1; reintegro 0/1
+  67: 
+  68: feriado 1/1
+  69: feriado 1/1
+  70: 
+  71: 
+  72: reintegro 1/1
+  73: gobernador 1/1; feriado 1/1
+  74: reintegro 0/1; feriado 0/1
+  75: feriado 2/1
+  76: 
+  77: gobernador 2/2
+  78: feriado 1/1
+  79: 
+  80: gobernador 1/1; feriado 1/1
+  81: feriado 1/1
+  82: gobernador 0/1
+  83: gobernador 2/0
+  84: 
+  85: feriado 2/2
+  86: gobernador 1/1
+  87: feriado 1/1
+  88: 
+  89: 
+  90: 
+  91: gobernador 1/1
+  92: 
+  93: gobernador 2/1
+  94: 
+  95: 
+  96: 
+  97: gobernador 1/1
+  98: feriado 1/1
+  99: gobernador 2/1
+
+Decretos detectados: 0 números distintos. Cambios de ministerio entre números
+cercanos: 0 (muchos = numeración común; pocos = series separadas). Pares
+contiguos para mirar:
+
+--------------------------------------------------------------------------------
+§A · CANDIDATOS DEL ANILLO 1 (sin mirar)
+--------------------------------------------------------------------------------
+
+- 105 h3 [prop+prev] literal/normalizada «cald» recorte: A1_105_h3_0.jpg
+    ’ottling. francisco lopez linares y. felipe parian. / suplente—electo
+    echazii. /    / caldera / i titulares —sres. adolfo vidal, abelardo’ /
+    ’figueroa y augusto regis.  /    / ■ /
+- 105 h3 [prop+prev] literal/normalizada «cald» recorte: A1_105_h3_1.jpg
+    sarlo deaj'erma—sr. amadeo de-la / - cuesta. ,  / . a / cerrillos--sr.
+    segundo gomez. / caldera—-sr. escolastico m. aparicio. / campo sanio—ia
+    seccion—sr. benigno / perez. / camp
+- 106 h2 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    ra).  /   / juzgado del chimen / causa contra javier arancibia, por /
+    homicidio a pedro calderon /      / salta, setiembre 10 de 1909. / y vistos:
+    en la causa- criminal segui­ / da
+- 106 h2 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    inos y comprobo efec­ / tivamente que habia sido muerto de un / balazo el
+    expresado calderon. . / 2° que recibida la declaracion del / dueno de casa
+    donde tuvo lugar- el he
+- 106 h2 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    clarante -le / sirviera una copa de cognac, cuyo licor / por indicacion
+    del-mismo - calderon le / sirvio eh una copa de tomar agua, en / una
+    cantidad dos veces ‘mas o menos
+- 106 h2 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    ntidad dos veces ‘mas o menos / antes- de llenarse y lo demas agua, de /
+    cuya copa, calderon invito a .arancibia; / "que en esa forma tomaron dos
+    vueltas,' / que a las once
+- 106 h2 [prop+prev] literal/normalizada «cald» (FP conocido: calderon)
+    los diez minutos, le comunico / maria’moreno.que estaban por pelear /
+    arancibia con calderon el' primero ar­ / mado de un cuchillo en la mano
+    dere­ / cha y el revolver en l
+- 106 h2 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    iendo en esta / actitud al patio donde le disparo un tifo / de revolver
+    arancibia a calderon hi­ / riendolo en el pecho a la altura de un /
+    centimetro de la tetilla derecha
+- 106 h2 [prop+prev] literal/normalizada «cald» (FP conocido: calderon)
+    no epifanio arancibia, a com­ / prar cigarrillos y fosforos y fue cuando   /
+    pedro, calderon lo .'invito que se bajara / y en seguida* le brindo una
+    copa.de / aguardiente;
+- 106 h2 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    iria despues, solo si, en la noche / de ese dia se recordo, estando en la
+    casa / de calderon, pero ya estaba detenido y / cerca de el, el cadaver del
+    citado cal­ / deron.  /
+- 106 h2 [prop+prev] literal/normalizada «cald» (FP conocido: calderon)
+    ue se ha constatado que. ja­ / vier arancibia dio muerte de un balazo  /   /
+    .a pedro calderon, no es menos, cierto /
+- 113 h4 [prev] literal/normalizada «cald» recorte: A1_113_h4_11.jpg
+        / •dichosbienes’se- encuentran] en el / eotrero de castillo,
+        departamento de / la caldera, de donde los recibira el / comprador. / ..
+        sera nula toda compra que se hi  / cie
+- 114 h2 [prev] literal/normalizada «cald» recorte: A1_114_h2_12.jpg
+     sido administrador de las / referidas fincas ubicadas en el departa­ /
+     mento de la caldera. / que, para, poder establecer la cosa de­ / mandada
+     menester es estudiar la acc
+- 25 h4 [prop+prev] literal/normalizada «cald» recorte: A1_25_h4_13.jpg
+    sforo ..herrera,’ -geronimo / al varado,’ guillermo marquiegui, jo­ /
+    sefa-s. dea alcalde;■' ¿maximo vega,, / lino herha'ndezi'higinia salguero, /
+    micaela, mercedes y clara
+- 26 h3 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    ra el de san esteban a don sixto / lopez' y para, el de cnarteaderos a don’
+    / pedao calderon. . / art. 2o nombrase igualmente comi-   / sario suplente
+    del departamento de c
+- 28 h2 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    io f, sarmiento,.rafaein. alsina) / rafael a. villegas,.desiderio atanda^ /
+    r celso calderon.  /      / seccion rosario de lerma - atana: primera' serie
+    / propietarios:-'  / ' /
+- 28 h2 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    elisondo.  / ’  / ' ’ ’ / suplentes:' ‘  / • / desiderio diez, : joi‘ge
+    tofino, florentin calderon, •• eliseo cabahilla,' / odilon '.riva's /
+    segunda serie / propietarios: / francisc
+- 32 h2 [prev] literal/normalizada «cald» recorte: A1_32_h2_17.jpg
+    llos, san / carlos, vina, campo santo, rosario de­ / la frontera, rosario de
+    lerma, caldera, / molinos, metan, rivadavia y candelaria.   / art. 2o
+    designase el dia domingo
+- 33 h2 [prev] literal/normalizada «cald» recorte: A1_33_h2_18.jpg
+    cional en el trayecto desde / el angosto de arias hasta / castanares y parte
+    de la* / calderilla, segun comproban / te num. 3.  / » / por gastos de
+    alumbrado pu­ / blico, impresi
+- 33 h2 [prev] literal/normalizada «cald» recorte: A1_33_h2_19.jpg
+    iago m. „opez de un lazareto ‘con motivo / ■  / 7”  / de la peste ta
+    viruela, segun ' / caldera, enero 15 de 1909. comprobante numero 7.  / » / ,
+    „ _ , , _  / . remuneracion al t
+- 33 h2 [prop+prev] literal/normalizada «cald» recorte: A1_33_h2_20.jpg
+    ese.  / bracio publico, segun comlopez. lprobaiua num.-13‘. / 200.— / 180, /
+    $ 1483.77' / caldera; dbre. 31 de 1908.' / angel fernandez. / ’ p. .m. . /
+    garlos matienzo.  /   / departam
+- 33 h4 [prop+prev] literal/normalizada «cald» recorte: A1_33_h4_21.jpg
+    l interesado. / las haciendas las recibira el comprador / del potrero de
+    castillo (.caldera)'donde se / hara la entrega. / salta, febrero, 8 de 19o9.
+    / manuel nunez de la ros
+- 35 h3 [prop+prev] literal/normalizada «cald» recorte: A1_35_h3_22.jpg
+    las propuestas presentadas por / el comisario de policia del departa­ /
+    mento de la caldera para el nombra, miento de comisario de partido / el p.
+    e.-de la provincia .■ / d
+- 35 h3 [prop+prev] literal/normalizada «cald» recorte: A1_35_h3_23.jpg
+    iar del partido de san-alejo; y' / santa rufina, a don angel fernandez; /
+    del de la calderilla a don genaro moli­ / na, del de vaqueros a don-adolfo
+    agote, / del de los sau
+- 36 h3 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    cicio del / ano de-1909: / para el pueblo la merced, navor / boedo; san
+    agustin celso calderon: sumalao, ignacio sarmiento, sancha y / ranchita,
+    sinfoioso bravo: san martin
+- 36 h3 [prev] literal/normalizada «cald» recorte: A1_36_h3_25.jpg
+     / j. murua del' cargo de miembro de la comision municipal del departamento
+     de la / caldera— /   el p. e. de la provincia /    /    / decreta: /    / .
+     / arfe. io nombrase pan, integ
+- 36 h3 [prev] literal/normalizada «cald» recorte: A1_36_h3_26.jpg
+    nor francisco c. filpo y suplente a / don pablo aguero y del departam'ento /
+    de la’ caldera a los senores carlos. matienzo y augusto regis, propietario y
+    / suplente respe
+- 37 h3 [prev] literal/normalizada «cald» recorte: A1_37_h3_27.jpg
+     senor au­ / gusto regis del cargo de juez de paz / suplente del
+     departamento de la calde­ / ra y siendh.jiecesario designar la pei? / sona
+     que debe-:-reemplazailo, de acue
+- 51 h2 [prev] literal/normalizada «cald» recorte: A1_51_h2_28.jpg
+    prevenida en el art. 33 del codi-go rural. / d. zambrano, hijo. / en este
+    pueblo de caldera, capital del / departamento del mismo nombre, a los / ocho
+    dias del mes de abril
+- 51 h3 [prev] literal/normalizada «cald» recorte: A1_51_h3_29.jpg
+     /  correspondiente ha elevado el comisario ■ , / de policia del
+     departamento de la calde- conforme — / ra, para la provision del cargo de
+     comisario dela estacion mojotor
+- 51 h3 [prop+prev] literal/normalizada «cald» recorte: A1_51_h3_30.jpg
+    guerrero del cargo de miembro de la / comision municipal del departamento
+    / de la caldera.  / . / el p. ejecutivo de la provincia / decreta: .  /   /
+    art. io nombrase mienbro d
+- 56 h5 [prop+prev] literal/normalizada «cald» (FP conocido: calderon)
+    mael / 832 surlin eliseo / caseros 1022 / zapatero / 30 / no / no / 9§5
+    avellaneda adolfo / 833 calderon daniel / 25 de mayo / jornalero / 31 / no /
+    no / 966 mansanel cornelio / 834 mendez tomas
+- 56 h7 [prev] literal/normalizada «cald» (FP conocido: calderon)
+     / no 1094 ibanez manuel / dean funes / jornalero / 22 / si / no / js /
+     zapatero / 26 / no / no [1095 calderon ignacio / estacion f. c. / carrero /
+     37 / si / no / carpintero / 30' / no / no 1096 lozano ma
+- 62 h5 [prev] literal/normalizada «cald» (FP conocido: calderon)
+     liendro / 14 fernando f. cornejo / 115 andres ponce • / 1 216 pilar avila /
+     15 ensebio calderon / 116 justino meriles / 1 217 antonio barrios / 16 /
+     benito silvestre / 117 manuel al
+- 62 h7 [prev] literal/normalizada «cald» recorte: A1_62_h7_34.jpg
+    ingo campos / 105 delfin arroyo ’ / 1 206 manuel leal / 306 pascual
+    valdivieso / 5 jose calderos! / 106 juan p. villa ' / i 207 nicolas inojosa
+    / '307 carmero visuara / 6 lorenzo s
+- 62 h7 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    que diaz 161 inosencio acuna / 261 jose pio nino / 362 nicolas carenzo / ~6t
+    dermidio calderon / 162 modesto cuse / 262 francisco guerrero / 363 jose e.
+    aguirre / 62 isidfe-.'ojj
+- 62 h8 [prev] literal/normalizada «cald» (FP conocido: calderon)
+    601.1 /  6r / 62 / 63 / 64 / 65 / ¿qse lindor cabana  / bernardo garcia ” /
+    roque diaz bermidio calderon / ^y^ojjopez / florencio-^,,-. / angel
+    palaveciifo    / luisvcesar / 66 / 67 / 68 / 69 / 70. /
+- 84 h2 [prop+prev] literal/normalizada «cald» recorte: A1_84_h2_37.jpg
+    z  / manueljsaravia, / anselmo castro ,; / abraham suarez / pablo valdez /
+    felipe armella / caldera / v propietarios / abelardo figueroa / camilo
+    caceres / carlos murua / juan chuichui / g
+- 85 h4 [prop+prev] literal/normalizada «cald» recorte: A1_85_h4_38.jpg
+    aie' / para la primera y segunda serie el / atrio de la iglesia parroquial.
+    / seccion caldera /   para la primera serie'el atrio de la / iglesia
+    parroquial.  /     / seccion camp
+- 89 h4 [prev] literal/normalizada «cald» recorte: A1_89_h4_39.jpg
+    uzgados de paz de / los departamentos de rivadavia, cande­ / laria, anta
+    (piquete), caldera,/rosario / de la frontera -y parroquia de la can­ /
+    delaria de esta ciudad, en l
+- 89 h4 [prop+prev] literal/normalizada «cald» recorte: A1_89_h4_40.jpg
+    la­ / cionandose los'demas conforme a ..esta / numeracion; en el
+    departamento de la / caldera, se dara el-numero 178-al nume­ / ro .1 de la
+    ampliacion, y asi sucesiva­ / ment
+- 91 h3 [prev] literal/normalizada «cald» recorte: A1_91_h3_41.jpg
+    n la propuesta presentada / por el senor comisario de policia / departamento
+    de la 'caldera, / el.p. ejecutivo de la pro: inda / decreta: / de.i / art.
+    1° nombrase comisario au
+- 92 h4 [prop+prev] literal/normalizada «cald» recorte: A1_92_h4_42.jpg
+     y acciones a una decima parte / de. la finca angosto de arrie1 / ta,
+     ubicada en la caldera ‘y cuyos / limites son: al este propiedad de ou‘ /
+     lio mercado', augusto rejis y
+- 106 h2 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    23.—(continuara). /  / | /  / ¿ / [causa contra javier arancibia, por / j
+    homicidio a pero: calderon ' /  / juzgado del crimen /  / salta, sebiembre
+    10 de 1909. /  / “y vistos: en la-cansa
+- 106 h2 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    e habia / cometido un homicidio en la. persona del / -comisario auxiliar.
+    don pedro calderon / en el pueblo denominado «cuarteadero», / se traslado al
+    jugar del hecho acomp
+- 106 h2 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    las 10 de la mafnana, concurrio: a casa del- declarante, / el comisario don
+    pedro calderon y que / momentos despues- -tlego el sujeto. japvier arancibia
+    y que- despues
+- 113 h4 [prop] literal/normalizada «cald» recorte: A1_113_h4_46.jpg
+    ima-“dichos bienes se enruentranjen el / potrero de castillo, departamento
+    de / la: caldera, de donde los recibira el / ¿comprador, o o / - sera nule
+    toda compra que se hic
+- 114 h2 [prop] literal/normalizada «cald» recorte: A1_114_h2_47.jpg
+    er sido administrador de las / referidas fincas ubitadas en el departamento
+    de la caldera, * /  / que, para poder establecer la cosa demandada menester
+    es estudiar la acc
+- 26 h3 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    z y para el de cnarteaderos adon' / termino “de ley, presidente del consejo
+    pedao calderon. : / de higiene de. la provincia, al senor| art, 90 nombrase
+    ienalmente comid
+- 26 h4 [prop] literal/normalizada «cald» recorte: A1_26_h4_49.jpg
+    l decreto sobre / cornejo, paulino echazn,, fernando p. / my y ventura,
+    sarmiento, /  / caldera. /  / mo que el presupuesto degastos para el |
+    contabilidad y procedimiento admi
+- 28 h2 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    ornejo, mie / .no elisondo. suplentes: / desiderio diez, * toigo torino,
+    flo-rentin calderon,-odilon “rivas : po /  / boletin of cial. /  / ramon
+    navarto, julio figueroa s; / fac
+- 28 h2 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    tos: b: eckbardt: segundo r.fran> /  / rafael a. villegas, desiderio ar anda
+    / ¿celso calderon. /  / dad rosario de lerma /  / ; primera serd: /  / n :|
+    propietarios: / : deiimidio: ¿d
+- 29 h2 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    ra 6l- «de, san los ciudadanos que deben, desempenar la / - | agustin:a don
+    celso calderon, -para* el judicatate de'paz “en tax, “dos secciones /
+    .de:general :belgrano-
+- 32 h2 [prop] literal/normalizada «cald» recorte: A1_32_h2_53.jpg
+    po-san— / to, cafayate, santa victoria, rosario / de la frontera, rosario de
+    lerma, caldera, molinos, metan, rivadavia y can: / delaria + elegir sus
+    representantes 4 / las
+- 32 h2 [prop] literal/normalizada «cald» recorte: A1_32_h2_54.jpg
+    llos, san / carlos, vina, campo santo, rosario de: / la frontera, rosario de
+    lerma, caldera, / molinos, metan, rivadavia y candelaria, /  / art, 20
+    designase -€l dia domingo
+- 33 h2 [prop] literal/normalizada «cald» recorte: A1_33_h2_55.jpg
+     : $ 1483.17: / el tesoro ascal la sitmacion dea mie | al consejo gral, de
+     educa. caldera; dbre. 31 de 1908.” / timus de la catastrofe. . + | cion
+     porel 20 ", adicional
+- 33 h2 [prop] literal/normalizada «cald» recorte: A1_33_h2_56.jpg
+    6 1eedi| castanares y. parte de la' : : . / ficacion, ya que todo loque se
+    refie* calderilla, segun comproban incluyo a esta el balance anual de la, /
+    a ra ejecu | 4e n
+- 36 h3 [prop] literal/normalizada «cald» recorte: A1_36_h3_57.jpg
+    la | y siendo necesario designar la persona| doctor don suntiago -m. lopez.
+    ** /  / caldera—. que debe reemplazarlo— : salta, / a” qa lo dispuesto por
+    el codigo rural ene
+- 36 h3 [prop] literal/normalizada «cald» recorte: A1_36_h3_58.jpg
+    enor francisco o. filpo y suplente a / don pablo agiero y del departaniento
+    / de la caldera a los senores carlos matienzo y augusto ' regis, propietario
+    y / suplente yesp
+- 36 h3 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    1909: . /  / a para el pueblo. la merced, navor guillaunce / boedo; san
+    agustin celso calderon: su- v /  / malao, ienacio sarmiento, sancha y| de 0
+    cl un) nuquese; pabliquese
+- 37 h3 [prop] literal/normalizada «cald» recorte: A1_37_h3_60.jpg
+    l senor augusto regis del cargo de juez de paz / suplente vel departamento.
+    de la caldera y siendo necesario designar la per-| /  / «sona que
+    debe..reemplazallo, de acuer
+- 51 h2 [prop] literal/normalizada «cald» recorte: A1_51_h2_61.jpg
+    quedado acordada la siguiente sentencia: /  / d. zambrano, fijo. /  / en
+    este pueblo de caldera, capital del / departamento del mismo nombre, a los /
+    ocho dias del mes de abril
+- 51 h3 [prop] literal/normalizada «cald» recorte: A1_51_h3_62.jpg
+    rgano / correspondiente ha elevado el comisario / de policia del
+    departamento de la caldera, para la provision del cargo de comisario de la
+    estacion mojotoro— /  / linares.
+- 56 h7 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    1092 ¡rivero roman / i|nof1093 |juarez felino ' / no [1094 'ibanez manuel /
+    no ¡1095 ¡calderon ignacio / o | no [1096 ¡lozano marcelino / no 41097
+    [davalos j. belisario / no ¿1
+- 59 h4 [prop] literal/normalizada «cald» recorte: A1_59_h4_64.jpg
+    nte.—las / fincas a deslindarse; se. encuentran ubicadas en el departamento
+    de la caldera y bajo los siguientes limites: por el / sud con propiedad
+    delos senores garzon
+- 62 h5 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    2 |jose g. visitacion / 13 [prudencio cardoso / 14 [fernando f. cornejo / 15
+    ¡eusebio calderon / 16 [benito silvestre / 17 ¡mariano chocobar / 18
+    [vicente arias / - 19 [david cho
+- 62 h7 [prop] literal/normalizada «cald» (FP conocido: calderon)
+     cabrera / 58-1jose lindor cabana / 39 [bernardo garcia / £%. roque diaz  61
+     permidio calderon / 62 ¡is sia lopez / 63 [florentiusre: / 64. [angel
+     palaveciio= / 65 tmiscesar / 66 ¡
+- 62 h7 [prop] literal/normalizada «cald» recorte: A1_62_h7_67.jpg
+     campos ¡ 105 ¡delfin arroyo 206 [manuel leal ¡ 306 [pascual valdivieso / 5
+     |jose calderosi ¡| 106 juan p. villa * i 207 [nicolas inojosa 1307 (carmero
+     visuara / 6 [lor
+- 84 h2 [prop] literal/normalizada «cald» (FP conocido: calderon)
+    pedro j. aranda / jose maria grallo /  / segundo r. franco / desiderio
+    alanda /  / . celso: calderon / . froilan soria /  / 22 serie /  / miguel
+    t.: boedo" / emis alfaro /  / jose m. rodriguez
+- 89 h4 [prop] literal/normalizada «cald» recorte: A1_89_h4_69.jpg
+    juzgados de paz de /  / los departamentos de rivadavia, candelaria, anta
+    (piguete), caldera, rosario /  / de la frontera -y parroquia -de la can-]| /
+    / uelaria de esta cindad,
+- 91 h3 [prop] literal/normalizada «cald» recorte: A1_91_h3_70.jpg
+    propuesta presentada | por elsenor comisario de “policia del. / departamento
+    dela caldera, /  / el :p. ejecutivo de la pro:incia. /  / decreta: /  /
+    «sufridos por- los vecinos de
+- 105 h3 [prop+prev] laxa «caldera» recorte: A1_105_h3_71.jpg
+    ’ottling. francisco lopez linares y. felipe parian. / suplente—electo
+    echazii. /    / caldera / i titulares —sres. adolfo vidal, abelardo’ /
+    ’figueroa y augusto regis.  /    / ■ / sup
+- 105 h3 [prop+prev] laxa «caldera» recorte: A1_105_h3_72.jpg
+    sarlo deaj'erma—sr. amadeo de-la / - cuesta. ,  / . a / cerrillos--sr.
+    segundo gomez. / caldera—-sr. escolastico m. aparicio. / campo sanio—ia
+    seccion—sr. benigno / perez. / campo s
+- 106 h2 [prev] laxa «caldero» (FP conocido: calderon)
+    ra).  /   / juzgado del chimen / causa contra javier arancibia, por /
+    homicidio a pedro calderon /      / salta, setiembre 10 de 1909. / y vistos:
+    en la causa- criminal segui­ / da a
+- 106 h2 [prev] laxa «caldero» (FP conocido: calderon)
+    inos y comprobo efec­ / tivamente que habia sido muerto de un / balazo el
+    expresado calderon. . / 2° que recibida la declaracion del / dueno de casa
+    donde tuvo lugar- el he'ch
+- 106 h2 [prev] laxa «caldero» (FP conocido: calderon)
+    clarante -le / sirviera una copa de cognac, cuyo licor / por indicacion
+    del-mismo - calderon le / sirvio eh una copa de tomar agua, en / una
+    cantidad dos veces ‘mas o menos / an
+- 106 h2 [prev] laxa «caldero» (FP conocido: calderon)
+    ntidad dos veces ‘mas o menos / antes- de llenarse y lo demas agua, de /
+    cuya copa, calderon invito a .arancibia; / "que en esa forma tomaron dos
+    vueltas,' / que a las once,-l
+- 106 h2 [prop+prev] laxa «caldero» (FP conocido: calderon)
+    los diez minutos, le comunico / maria’moreno.que estaban por pelear /
+    arancibia con calderon el' primero ar­ / mado de un cuchillo en la mano
+    dere­ / cha y el revolver en la i
+- 106 h2 [prev] laxa «caldero» (FP conocido: calderon)
+    iendo en esta / actitud al patio donde le disparo un tifo / de revolver
+    arancibia a calderon hi­ / riendolo en el pecho a la altura de un /
+    centimetro de la tetilla derecha de
+- 106 h2 [prop+prev] laxa «caldero» (FP conocido: calderon)
+    no epifanio arancibia, a com­ / prar cigarrillos y fosforos y fue cuando   /
+    pedro, calderon lo .'invito que se bajara / y en seguida* le brindo una
+    copa.de / aguardiente; que
+- 106 h2 [prev] laxa «caldero» (FP conocido: calderon)
+    iria despues, solo si, en la noche / de ese dia se recordo, estando en la
+    casa / de calderon, pero ya estaba detenido y / cerca de el, el cadaver del
+    citado cal­ / deron.  /    /
+- 106 h2 [prop+prev] laxa «caldero» (FP conocido: calderon)
+    ue se ha constatado que. ja­ / vier arancibia dio muerte de un balazo  /   /
+    .a pedro calderon, no es menos, cierto /
+- 113 h4 [prev] laxa «caldera» recorte: A1_113_h4_82.jpg
+        / •dichosbienes’se- encuentran] en el / eotrero de castillo,
+        departamento de / la caldera, de donde los recibira el / comprador. / ..
+        sera nula toda compra que se hi  / ciere
+- 114 h2 [prev] laxa «caldera» recorte: A1_114_h2_83.jpg
+     sido administrador de las / referidas fincas ubicadas en el departa­ /
+     mento de la caldera. / que, para, poder establecer la cosa de­ / mandada
+     menester es estudiar la accion
+- 26 h3 [prev] laxa «caldero» (FP conocido: calderon)
+    ra el de san esteban a don sixto / lopez' y para, el de cnarteaderos a don’
+    / pedao calderon. . / art. 2o nombrase igualmente comi-   / sario suplente
+    del departamento de ce­ /
+- 28 h2 [prev] laxa «caldero» (FP conocido: calderon)
+    io f, sarmiento,.rafaein. alsina) / rafael a. villegas,.desiderio atanda^ /
+    r celso calderon.  /      / seccion rosario de lerma - atana: primera' serie
+    / propietarios:-'  / ' / jor
+- 28 h2 [prev] laxa «caldero» (FP conocido: calderon)
+    elisondo.  / ’  / ' ’ ’ / suplentes:' ‘  / • / desiderio diez, : joi‘ge
+    tofino, florentin calderon, •• eliseo cabahilla,' / odilon '.riva's /
+    segunda serie / propietarios: / francisco t
+- 32 h2 [prev] laxa «caldera» recorte: A1_32_h2_87.jpg
+    llos, san / carlos, vina, campo santo, rosario de­ / la frontera, rosario de
+    lerma, caldera, / molinos, metan, rivadavia y candelaria.   / art. 2o
+    designase el dia domingo 7 / d
+- 33 h2 [prev] laxa «caldera» recorte: A1_33_h2_88.jpg
+    iago m. „opez de un lazareto ‘con motivo / ■  / 7”  / de la peste ta
+    viruela, segun ' / caldera, enero 15 de 1909. comprobante numero 7.  / » / ,
+    „ _ , , _  / . remuneracion al teso
+- 33 h2 [prop+prev] laxa «caldera» recorte: A1_33_h2_89.jpg
+    ese.  / bracio publico, segun comlopez. lprobaiua num.-13‘. / 200.— / 180, /
+    $ 1483.77' / caldera; dbre. 31 de 1908.' / angel fernandez. / ’ p. .m. . /
+    garlos matienzo.  /   / departament
+- 33 h4 [prop+prev] laxa «caldera» recorte: A1_33_h4_90.jpg
+    l interesado. / las haciendas las recibira el comprador / del potrero de
+    castillo (.caldera)'donde se / hara la entrega. / salta, febrero, 8 de 19o9.
+    / manuel nunez de la rosa. /
+- 35 h3 [prop+prev] laxa «caldera» recorte: A1_35_h3_91.jpg
+    las propuestas presentadas por / el comisario de policia del departa­ /
+    mento de la caldera para el nombra, miento de comisario de partido / el p.
+    e.-de la provincia .■ / decr
+- 36 h3 [prev] laxa «caldero» (FP conocido: calderon)
+    cicio del / ano de-1909: / para el pueblo la merced, navor / boedo; san
+    agustin celso calderon: sumalao, ignacio sarmiento, sancha y / ranchita,
+    sinfoioso bravo: san martin, / r
+- 36 h3 [prev] laxa «caldera» recorte: A1_36_h3_93.jpg
+     / j. murua del' cargo de miembro de la comision municipal del departamento
+     de la / caldera— /   el p. e. de la provincia /    /    / decreta: /    / .
+     / arfe. io nombrase pan, integrar
+- 36 h3 [prev] laxa «caldera» recorte: A1_36_h3_94.jpg
+    nor francisco c. filpo y suplente a / don pablo aguero y del departam'ento /
+    de la’ caldera a los senores carlos. matienzo y augusto regis, propietario y
+    / suplente respecti
+- 51 h2 [prev] laxa «caldera» recorte: A1_51_h2_95.jpg
+    prevenida en el art. 33 del codi-go rural. / d. zambrano, hijo. / en este
+    pueblo de caldera, capital del / departamento del mismo nombre, a los / ocho
+    dias del mes de abril de
+- 51 h3 [prop+prev] laxa «caldera» recorte: A1_51_h3_96.jpg
+    guerrero del cargo de miembro de la / comision municipal del departamento
+    / de la caldera.  / . / el p. ejecutivo de la provincia / decreta: .  /   /
+    art. io nombrase mienbro de l
+- 56 h5 [prop+prev] laxa «caldero» (FP conocido: calderon)
+    mael / 832 surlin eliseo / caseros 1022 / zapatero / 30 / no / no / 9§5
+    avellaneda adolfo / 833 calderon daniel / 25 de mayo / jornalero / 31 / no /
+    no / 966 mansanel cornelio / 834 mendez tomas • /
+- 56 h7 [prev] laxa «caldero» (FP conocido: calderon)
+     / no 1094 ibanez manuel / dean funes / jornalero / 22 / si / no / js /
+     zapatero / 26 / no / no [1095 calderon ignacio / estacion f. c. / carrero /
+     37 / si / no / carpintero / 30' / no / no 1096 lozano marce
+- 62 h5 [prev] laxa «caldero» (FP conocido: calderon)
+     liendro / 14 fernando f. cornejo / 115 andres ponce • / 1 216 pilar avila /
+     15 ensebio calderon / 116 justino meriles / 1 217 antonio barrios / 16 /
+     benito silvestre / 117 manuel albez
+- 62 h7 [prev] laxa «caldero» recorte: A1_62_h7_100.jpg
+    ingo campos / 105 delfin arroyo ’ / 1 206 manuel leal / 306 pascual
+    valdivieso / 5 jose calderos! / 106 juan p. villa ' / i 207 nicolas inojosa
+    / '307 carmero visuara / 6 lorenzo sequ
+- 62 h7 [prev] laxa «caldero» (FP conocido: calderon)
+    que diaz 161 inosencio acuna / 261 jose pio nino / 362 nicolas carenzo / ~6t
+    dermidio calderon / 162 modesto cuse / 262 francisco guerrero / 363 jose e.
+    aguirre / 62 isidfe-.'ojjo15
+- 62 h8 [prev] laxa «caldero» (FP conocido: calderon)
+    601.1 /  6r / 62 / 63 / 64 / 65 / ¿qse lindor cabana  / bernardo garcia ” /
+    roque diaz bermidio calderon / ^y^ojjopez / florencio-^,,-. / angel
+    palaveciifo    / luisvcesar / 66 / 67 / 68 / 69 / 70. / 71 /
+- 84 h2 [prop+prev] laxa «caldera» recorte: A1_84_h2_103.jpg
+    z  / manueljsaravia, / anselmo castro ,; / abraham suarez / pablo valdez /
+    felipe armella / caldera / v propietarios / abelardo figueroa / camilo
+    caceres / carlos murua / juan chuichui / gena
+- 85 h4 [prop+prev] laxa «caldera» recorte: A1_85_h4_104.jpg
+    aie' / para la primera y segunda serie el / atrio de la iglesia parroquial.
+    / seccion caldera /   para la primera serie'el atrio de la / iglesia
+    parroquial.  /     / seccion campo s
+- 89 h4 [prev] laxa «caldera» recorte: A1_89_h4_105.jpg
+    uzgados de paz de / los departamentos de rivadavia, cande­ / laria, anta
+    (piquete), caldera,/rosario / de la frontera -y parroquia de la can­ /
+    delaria de esta ciudad, en los
+- 89 h4 [prop+prev] laxa «caldera» recorte: A1_89_h4_106.jpg
+    la­ / cionandose los'demas conforme a ..esta / numeracion; en el
+    departamento de la / caldera, se dara el-numero 178-al nume­ / ro .1 de la
+    ampliacion, y asi sucesiva­ / mente;
+- 91 h3 [prev] laxa «caldera» recorte: A1_91_h3_107.jpg
+    n la propuesta presentada / por el senor comisario de policia / departamento
+    de la 'caldera, / el.p. ejecutivo de la pro: inda / decreta: / de.i / art.
+    1° nombrase comisario auxil
+- 92 h4 [prop+prev] laxa «caldera» recorte: A1_92_h4_108.jpg
+     y acciones a una decima parte / de. la finca angosto de arrie1 / ta,
+     ubicada en la caldera ‘y cuyos / limites son: al este propiedad de ou‘ /
+     lio mercado', augusto rejis y su
+- 106 h2 [prop] laxa «caldero» (FP conocido: calderon)
+    23.—(continuara). /  / | /  / ¿ / [causa contra javier arancibia, por / j
+    homicidio a pero: calderon ' /  / juzgado del crimen /  / salta, sebiembre
+    10 de 1909. /  / “y vistos: en la-cansa. c
+- 106 h2 [prop] laxa «caldero» (FP conocido: calderon)
+    e habia / cometido un homicidio en la. persona del / -comisario auxiliar.
+    don pedro calderon / en el pueblo denominado «cuarteadero», / se traslado al
+    jugar del hecho acompa: /
+- 106 h2 [prop] laxa «caldero» (FP conocido: calderon)
+    las 10 de la mafnana, concurrio: a casa del- declarante, / el comisario don
+    pedro calderon y que / momentos despues- -tlego el sujeto. japvier arancibia
+    y que- despues * d
+- 113 h4 [prop] laxa «caldera» recorte: A1_113_h4_112.jpg
+    ima-“dichos bienes se enruentranjen el / potrero de castillo, departamento
+    de / la: caldera, de donde los recibira el / ¿comprador, o o / - sera nule
+    toda compra que se hicier
+- 114 h2 [prop] laxa «caldera» recorte: A1_114_h2_113.jpg
+    er sido administrador de las / referidas fincas ubitadas en el departamento
+    de la caldera, * /  / que, para poder establecer la cosa demandada menester
+    es estudiar la accion
+- 26 h3 [prop] laxa «caldero» (FP conocido: calderon)
+    z y para el de cnarteaderos adon' / termino “de ley, presidente del consejo
+    pedao calderon. : / de higiene de. la provincia, al senor| art, 90 nombrase
+    ienalmente comidoct
+- 26 h4 [prop] laxa «caldera» recorte: A1_26_h4_115.jpg
+    l decreto sobre / cornejo, paulino echazn,, fernando p. / my y ventura,
+    sarmiento, /  / caldera. /  / mo que el presupuesto degastos para el |
+    contabilidad y procedimiento admi: /  /
+- 28 h2 [prop] laxa «caldero» (FP conocido: calderon)
+    ornejo, mie / .no elisondo. suplentes: / desiderio diez, * toigo torino,
+    flo-rentin calderon,-odilon “rivas : po /  / boletin of cial. /  / ramon
+    navarto, julio figueroa s; / facund
+- 28 h2 [prop] laxa «caldero» (FP conocido: calderon)
+    tos: b: eckbardt: segundo r.fran> /  / rafael a. villegas, desiderio ar anda
+    / ¿celso calderon. /  / dad rosario de lerma /  / ; primera serd: /  / n :|
+    propietarios: / : deiimidio: ¿diez
+- 29 h2 [prop] laxa «caldero» (FP conocido: calderon)
+    ra 6l- «de, san los ciudadanos que deben, desempenar la / - | agustin:a don
+    celso calderon, -para* el judicatate de'paz “en tax, “dos secciones /
+    .de:general :belgrano- 43
+- 32 h2 [prop] laxa «caldera» recorte: A1_32_h2_119.jpg
+    po-san— / to, cafayate, santa victoria, rosario / de la frontera, rosario de
+    lerma, caldera, molinos, metan, rivadavia y can: / delaria + elegir sus
+    representantes 4 / las hon
+- 32 h2 [prop] laxa «caldera» recorte: A1_32_h2_120.jpg
+    llos, san / carlos, vina, campo santo, rosario de: / la frontera, rosario de
+    lerma, caldera, / molinos, metan, rivadavia y candelaria, /  / art, 20
+    designase -€l dia domingo 7 / d
+- 33 h2 [prop] laxa «caldera» recorte: A1_33_h2_121.jpg
+     : $ 1483.17: / el tesoro ascal la sitmacion dea mie | al consejo gral, de
+     educa. caldera; dbre. 31 de 1908.” / timus de la catastrofe. . + | cion
+     porel 20 ", adicional aa
+- 36 h3 [prop] laxa «caldera» recorte: A1_36_h3_122.jpg
+    la | y siendo necesario designar la persona| doctor don suntiago -m. lopez.
+    ** /  / caldera—. que debe reemplazarlo— : salta, / a” qa lo dispuesto por
+    el codigo rural enel / -
+- 36 h3 [prop] laxa «caldera» recorte: A1_36_h3_123.jpg
+    enor francisco o. filpo y suplente a / don pablo agiero y del departaniento
+    / de la caldera a los senores carlos matienzo y augusto ' regis, propietario
+    y / suplente yespect
+- 36 h3 [prop] laxa «caldero» (FP conocido: calderon)
+    1909: . /  / a para el pueblo. la merced, navor guillaunce / boedo; san
+    agustin celso calderon: su- v /  / malao, ienacio sarmiento, sancha y| de 0
+    cl un) nuquese; pabliquese y /
+- 37 h3 [prop] laxa «caldera» recorte: A1_37_h3_125.jpg
+    l senor augusto regis del cargo de juez de paz / suplente vel departamento.
+    de la caldera y siendo necesario designar la per-| /  / «sona que
+    debe..reemplazallo, de acuerdo /
+- 51 h2 [prop] laxa «caldera» recorte: A1_51_h2_126.jpg
+    quedado acordada la siguiente sentencia: /  / d. zambrano, fijo. /  / en
+    este pueblo de caldera, capital del / departamento del mismo nombre, a los /
+    ocho dias del mes de abril de
+- 51 h3 [prop] laxa «caldera» recorte: A1_51_h3_127.jpg
+    rgano / correspondiente ha elevado el comisario / de policia del
+    departamento de la caldera, para la provision del cargo de comisario de la
+    estacion mojotoro— /  / linares. sa
+- 56 h7 [prop] laxa «caldero» (FP conocido: calderon)
+    1092 ¡rivero roman / i|nof1093 |juarez felino ' / no [1094 'ibanez manuel /
+    no ¡1095 ¡calderon ignacio / o | no [1096 ¡lozano marcelino / no 41097
+    [davalos j. belisario / no ¿1098
+- 59 h4 [prop] laxa «caldera» recorte: A1_59_h4_129.jpg
+    nte.—las / fincas a deslindarse; se. encuentran ubicadas en el departamento
+    de la caldera y bajo los siguientes limites: por el / sud con propiedad
+    delos senores garzon yp
+- 62 h5 [prop] laxa «caldero» (FP conocido: calderon)
+    2 |jose g. visitacion / 13 [prudencio cardoso / 14 [fernando f. cornejo / 15
+    ¡eusebio calderon / 16 [benito silvestre / 17 ¡mariano chocobar / 18
+    [vicente arias / - 19 [david chocob
+- 62 h7 [prop] laxa «caldero» (FP conocido: calderon)
+     cabrera / 58-1jose lindor cabana / 39 [bernardo garcia / £%. roque diaz  61
+     permidio calderon / 62 ¡is sia lopez / 63 [florentiusre: / 64. [angel
+     palaveciio= / 65 tmiscesar / 66 ¡jul
+- 62 h7 [prop] laxa «caldero» recorte: A1_62_h7_132.jpg
+     campos ¡ 105 ¡delfin arroyo 206 [manuel leal ¡ 306 [pascual valdivieso / 5
+     |jose calderosi ¡| 106 juan p. villa * i 207 [nicolas inojosa 1307 (carmero
+     visuara / 6 [lorenz
+- 84 h2 [prop] laxa «caldero» (FP conocido: calderon)
+    pedro j. aranda / jose maria grallo /  / segundo r. franco / desiderio
+    alanda /  / . celso: calderon / . froilan soria /  / 22 serie /  / miguel
+    t.: boedo" / emis alfaro /  / jose m. rodriguez' / a
+- 89 h4 [prop] laxa «caldera» recorte: A1_89_h4_134.jpg
+    juzgados de paz de /  / los departamentos de rivadavia, candelaria, anta
+    (piguete), caldera, rosario /  / de la frontera -y parroquia -de la can-]| /
+    / uelaria de esta cindad, en
+- 91 h3 [prop] laxa «caldera» recorte: A1_91_h3_135.jpg
+    propuesta presentada | por elsenor comisario de “policia del. / departamento
+    dela caldera, /  / el :p. ejecutivo de la pro:incia. /  / decreta: /  /
+    «sufridos por- los vecinos de-la
+- 106 h2 [prop] laxa-espacio «cal
+dero» (FP conocido: calderon)
+     casa / de calderon, pero ya estaba detenido y / cerca de el, el cadaver del
+     citado cal / deron. /  / 40 que en el mismo sentido del re“sultando
+     primero, declara maria moreno, de
+- 80 h4 [prop] laxa-espacio «cal
+dena» recorte: A1_80_h4_137.jpg
+    e / declarara en quiebra al comerciante senor / jose querio /  / que el
+    senor agente fiscal / denara el-arresto del fallido. /  / que de los
+    antecedentes acumulados en / este juicio, i
+- 59 h3 [prev] difusa 0.80 vs caldera «calavera» recorte: A1_59_h3_138.jpg
+    bordo», «ti< / lian», «chi'vilme», «viniaco», «losios» «las / ¡«lajas», «la
+    vina», «calavera», ‘«fulares», / «entre rios», «potrero de *diaz», : «que-'
+    / lirada- de escoipe», «
+- 67 h3 [prev] difusa 0.83 vs caldera «aldea» recorte: A1_67_h3_139.jpg
+    mparar, por ejemplo, el / dano.que infiere una injuria contenida / en un
+    pasquin do aldea, que solo circu­ / la entre holgazanes y mentecatos, con /
+    la reproduccion de la in
+- 71 h1 [prev] difusa 0.84 vs calderilla «cuadrilla» (FP conocido: cuadrilla)
+    n n. y jorge plovanichah, / en cuya circunstancia llego kalofatich, /
+    capataz de la cuadrilla y quiso impediri les la jugada para que fueran al
+    traba. , .  / ¡ jo al dia sigui
+- 83 h4 [prev] difusa 0.92 vs caldera «calera» (FP conocido: calera)
+    an andres, y pasando por divisadero to­ / ma ‘la cordillera del badondo, o
+    la es­ / calera, y baja al rio de santa c>uz chico / -camino a .b juy,,
+    siguiendo por el cerro de
+- 107 h4 [prop] difusa 0.92 vs caldera «calera» (FP conocido: calera)
+    del / corriente mes, para la, construccion de un / cla destinado a la
+    policia de la calera. 3 : / las propuestas deberan presenterse en /
+    planillas que dara a.los interesados
+- 120 h3 [prop] difusa 0.80 vs caldera «caderias» recorte: A1_120_h3_143.jpg
+    quienes ha / tenido contratos; en la 11%,'a las personas a quienes vendio
+    las mer caderias / unas al. precio de factura mas el flete, / otras a
+    precios mas bajos del costo y
+- 59 h3 [prop] difusa 0.80 vs caldera «calavera» recorte: A1_59_h3_144.jpg
+    », «loslos»'«las | art. 22-queda aceptada la fidhza otros / idlajas», «la
+    vina», «calavera», «pulares», cida por 'el senor napoleon piedrabue-: /
+    «entre rios», «potrero de
+- 65 h4 [prop] difusa 0.80 vs caldera «caderias» recorte: A1_65_h4_145.jpg
+     las 4 / punto, vendere a la mas al oferta y / dinero de contado:un surtido
+     de mer' / caderias de almacen, balanzas, mesas,. / bancos, lamparas y '
+     otros, embarga' / dos a pedro
+- 67 h3 [prop] difusa 0.83 vs caldera «aldea» recorte: A1_67_h3_146.jpg
+    arar, por ejemplo, el /  / dano.que infiere una injuria contenida en “un
+    pasquin de aldea, que solo. cirenja entre bolgazanes y mentecatos. con / la
+    reproduccion de la inj
+- 71 h1 [prop] difusa 0.84 vs calderilla «cuadrilla» (FP conocido: cuadrilla)
+    n n. y jorge plovanichah, / en cuya circunstancia llego kalofatich, /
+    capataz de la cuadrilla y quisoimpedirles la jugada para que fueran al
+    traba«jo al dia siguiente, porqu
+- 83 h4 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    finca / san andres, y pasando por divisadero tnma la cordillera del badondo,
+    o la escalera, y baja 'al rio de santa cruz chico / «camino a jujuy,
+    siguiendo por el cerro de /
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — ANILLO 2 (sin mirar)
+--------------------------------------------------------------------------------
+
+- 35 h3 [prop+prev] vaqueros
+    fina, a don angel fernandez; / del de la calderilla a don genaro moli­ / na,
+    del de vaqueros a don-adolfo agote, / del de los sauces y angostos de arias
+    /   a don 'julio mercad
+- 37 h1 [prev] vaqueros
+    in apo­ / do, de 23 anos de edad, soltero, jorna­ / lero, argentino,
+    domiciliado en vaqueros, / acusado por robo y lesiones a juan tejerina y /
+    considerando:   / 1° que por confe
+- 51 h2 [prev] vaqueros
+    gos, teodoro reyes; / los penones, livorio guerrero; chalcanio, hector
+    echenique; vaqueros, higinio juarez; wierna, dario moya;  / del potrero de
+    castillo, don laurea­ / no q
+- 60 h3 [prop+prev] vaqueros
+    e ano, se encontro el / exponente en-la casa de negocio de jq-; / se a.
+    molina, .en vaqueros, tomando li­ / cor. de cuyas’ resultas se puso ebrio y
+    / se retiro a dormir en un m
+- 37 h1 [prop] vaqueros
+     sin apodo, de 23 anos de edad, soltero, jornas / lero, argentino,
+     domiciliado en vaqueros, / acusado por robo. y lesiones 'a juan tejerina y
+     /  / considerando: /  / 12 que por con
+- 51 h2 [prev] yacones
+     s iverio caceres; id de valencia, benancio / ruiloba; lesser, david
+     segovia; los yacones, antonio vera; los sauces y an­ / gosto de arrieta y
+     queceria, miguel geballos; b
+- 35 h3 [prop] yacones
+    linato a don silverio caceres;. del de lesser'a don marcelo / lamas, y del
+    de los yacones a don vietoriano viveron : /  / art, 3% -comuniquese,
+    publiquese «y / dese al r. a / “s
+- 102 h1 [prop+prev] wierna
+    rendida por / el actor  /   / resulta: / 1°—que la declaracion de la testigo
+    se­ / rafina wierna, es nula por; cuanto, al / practicarse esa diligencia se
+    ha omitido / hacerla prest
+- 105 h1 [prev] wierna
+    sus / yvierna que pide la suspension de la / orden de- entrega ■ contra
+    dicho senor / wierna de la cantidad de ' doscientos / pesos que el superior
+    tribunal de jus­ / ticia fij
+- 105 h1 [prev] wierna
+    tos. / que a ese fin nada importa que sea / cosa juzgada y resulta ‘ que-
+    don jesus / wierna"tiene el derecho de tener a su. / lado dicho, sus hijos
+    menores lo "que no / stssri
+- 105 h1 [prop+prev] wierna
+    den para el pago delas expensas-de / este juicio es ya cosa resuelta que el
+    / senor wierna debe pagar la suma-de / doscientos pesos y que esta cantidad
+    / debe no solamente im
+- 105 h1 [prop+prev] wierna
+    e hacen lugar a’ ellos y rechazando / por consiguiente las pretensiones
+    dei-senor wierna.- con costas. regulo los ho­ / norarios devengados por el
+    doctor agus­ / tin rojas
+- 31 h2 [prop+prev] wierna
+    eslimites; al norte / el rio segundo; al sud, «el zanjon» de los / senores
+    bautista wierna y ade.odato / torena; al naciente, iq testamentaria de /
+    padilla; y ¿al oeste con d
+- 32 h1 [prop+prev] wierna
+    ra fallar la excepcion de / nulidad de la ejecucion seguida contra / el
+    senor jesus wierna dentro de este / juicio por alimentos alos menores ruiz /
+    [ excepcion opuesta por e
+- 32 h1 [prop+prev] wierna
+    de este / juicio por alimentos alos menores ruiz / [ excepcion opuesta por
+    el senor wierna / en su escrito de fs. 47, las razones en / que se funda, el
+    traslado corrido, la c
+- 32 h1 [prop+prev] wierna
+    lmente causa motivo para la nulidad / opuesta, como excepcion, por el senor
+    / jesus wierna. . / el ejecutado, principia por decir que / ha pedido la
+    suspension de la pension /
+- 32 h1 [prop+prev] wierna
+    entarlos, afirmando que el / juez nada proveyo ai respecto. / desde luego,
+    el senor wierna asevera / una inexactitud, pues que el suscrito juez /
+    resolvio ese pedido, ordenan
+- 32 h1 [prop+prev] wierna
+     se debio intimar / el pago, tampoco es una causa de nuli­ / dad, pues que
+     el senor wierna conocia / lo que adeudaba por pension a sue hi­ / jos, y
+     porque ademas,- en el mand
+- 32 h2 [prop+prev] wierna
+    ntro de este juicio por / alimentos a los menores ruiz, ha opuesto.el senor
+    jesus wierna, ordenando en / consecuencia, se lleve adelante la ejecucion
+    hasta el trance y re
+- 37 h2 [prop+prev] wierna
+    a, para el yeso ¿y / sus puestos y manuel rios.  / ’  / / / manuel rios,
+    para francisco wierna,   / anta;'saladillo, los pozos y purisima. / manuel
+    zerda, pocitos represa, pa­ / lo
+- 50 h4 [prev] wierna
+    a: / ar.t. 19 nombrase miembro de la re­ / ferida comision-municipal, al
+    senor jose / wierna en reemplazo del senor rossi; /   / art. 2o comuniquese,
+    publiquese y / dese al r. of
+- 51 h2 [prev] wierna
+    nones, livorio guerrero; chalcanio, hector echenique; vaqueros, higinio
+    juarez; wierna, dario moya;  / del potrero de castillo, don laurea­ / no
+    quipildor; id de gallinat
+- 53 h3 [prev] wierna
+    re otros, el de­ / recho de «patria'potestad». / que comprendiendose asi,'
+    el senor / wierna pide' y 'solicita la entrega de / sus hijos naturales que
+    se ‘ encuentran / en pode
+- 53 h3 [prop+prev] wierna
+    s. / bien, pues, vamos a estudiar si de la / prueba rendida resulta que
+    dicho senor / wierna puede ser privado y restringido ¡ / en sus derechos de
+    patria potestad.la senora
+- 53 h3 [prop+prev] wierna
+    a.hacerse cargo de sus hijos / naturales. ...  / •  / •  / . v / la
+    resistencia del senor wierna a sa­ / tisfacer la. cuota- alimenticia que el
+    sus­ / crito le impuso pasara a sus
+- 53 h3 [prop+prev] wierna
+    sa cir­ / cunstancia mala conducta, pues que. esa / resistencia la origina
+    el senor wierna / en la creencia de que, siendo padre / natural, y siendo el
+    el que esta conde­ / nad
+- 53 h3 [prop+prev] wierna
+    ede / deducirse q4 los citados menoros antes del / reconocimiento que
+    hiciere el sr wierna / estuvieron en poder de este, esto no pue-' / de
+    producir el efecto de’privarsele
+- 53 h3 [prev] wierna
+    r1 a sus hijos naturales. / en tercer lugar, dona luisa ruiz adu­ / ce que
+    el senor wierna no observa bue­ / na conducta y que constantemente se /
+    encuentra en estado de' ebr
+- 53 h3 [prop+prev] wierna
+    na / por entrega de los menores emi­ / lio, francisco, bernardino, ce­ / sar
+    y jacoba wierna contra dona’luisa ruiz.   / ■salta, abril 24 de 1909. / y
+    vistos: esta causa seguid
+- 53 h3 [prop+prev] wierna
+    na por entrega de los meno­ / res emilio, francisco, bernardino, ce­ / sar y
+    jacoba wierna, contra dona lui-. / sa ruiz, los hechos y el derecho expues­
+    / tos en el escrito d
+- 53 h3 [prop+prev] wierna
+     al juez deja existencia demoti.-.   / vos eficientes para privar al senor
+     jesus. / wierna de sus. derechos de patria po-  /   / . testad, y de
+     privarle da tener a su lado / hi
+- 53 h3 [prop+prev] wierna
+     calidad de,  / los testigos cilauto por su numero, hacen-   / suponer que
+     el senor wierna es capaz   / ide ejercer su autoridad y sus derechos, / de
+     padre natural de los men
+- 53 h3 [prop+prev] wierna
+     amistad y parentesco con   / ninguna de las partes. / el argumento de que
+     el senor wierna / carece de medios naturales para soste­ / ner a sus hijos,
+     no tiene valor legal' a
+- 53 h3 [prop+prev] wierna
+    nda, ordenando en consecuen­ / cia, sean entregados a su padre natural, /
+    don jesus wierna,- los citados menores / que tuvieran mas de cinco, anos
+    de.edad, / aplicando asi, p
+- 53 h4 [prop+prev] wierna
+    l porvenir, / .son: al norte,propiedades de los seiiqres   / pedro f.
+    canepa, jesus wierna, augusto / f, torino y.el camihb de la quebrada de /
+    rio ancho y cerrillos; al' sud
+- 56 h4 [prev] wierna
+    zenon artas—secretario-   / 82 v. jn 13 / habiendose presentado la senora"
+    ceferina wierna de davids solicitando reposi­ / cion de titulos de una
+    propiedad ubicada / en esta
+- 56 h6 [prev] wierna
+    26 taritolay jose   / sanl; / 35 / no no ¡1027 ’ silvestre jose esteban / 55
+    / si si 1028 wierna rafael / alsi'32 / si si 1029 mendoza jose • / alvfi /
+    31 / no si 1030 hoyos manuel / alv* /
+- 56 h8 [prop+prev] wierna
+    ro / 45 / no / no 1164 pereyra ramon / espana / estudiante / 18 / si / no /
+    albanil / 29 / si / no 1165 wierna victorio / alsina / sastre / 58 / si / no
+    / bea • / electricista / 24 ’si no. 1166 espinosa nic
+- 84 h3 [prop+prev] wierna
+    ancisco mesones domingo- sanchez / franciscb montellano telesforo zapata /
+    norberto wierna  / borja soldevila / benigno perez / pastor cordoba /
+    santiago mora / cafayate /    ia sgri
+- 95 h1 [prop+prev] wierna
+    e do / jesus wierna y luisa ruiz en su ca­ / racter de madre natural de los
+    menores / wierna.  /    /   / •juzgo procedente el'auto recurrido; / pero
+    exigua, la cantidad fijada pai
+- 95 h1 [prop+prev] wierna
+    gado de] dr-j. figueroa s. / juicio seguido por dona luisa ruiz. / contra
+    don jesds wierna sobre / alimentos e incidente sobre el / monto fijado para
+    las expensas. / en salta,
+- 95 h1 [prop+prev] wierna
+    e acuerdos- para fallar / esta causa seguida por dona ropa ruiz. / contra
+    don jesus wierna sobre alimen­ / tos e incidente sobre el monto fijado pa­ /
+    ra las expensas, el sen
+- 99 h1 [prop+prev] wierna
+    jrtr wal fe justicia  /  causa sobre entrega, de1 menores seguido por don
+    jesus.- wierna /    / contra donaluisabuiz. /     en salta, a once de
+    setiembre del /   ' ano mil nove
+- 99 h1 [prev] wierna
+    justicia en su salon de audiencias pa­ / ra fallar la cansa seguida por don
+    jesus / wierna contra luisa luiz, sobre entre­ / ga de menores, el- senor
+    presidente declaro, ab
+- 99 h1 [prop+prev] wierna
+    iada en esta causa; sentencia que / manda entregar a su padre natural,' don
+    / jesus'wierna,' sus.hijos menores de mas / de cinco anos‘y rechaza las
+    pretensio­ / nes del deman
+- 105 h1 [prop] wierna
+    te juicio. y. diligencias de embargo / porlas resistencias inmotivadas del
+    se|nor-wierna a dar buenamente:los que el / juez se resolvio fijar “como
+    cuota alimenticia, /  / po
+- 105 h1 [prop] wierna
+    cen, lugar a£ ellos y revhazando / por consiguiente las pretensiones
+    del-se-, / nor wierna: con tostas. regulo los honorarios. devepgados* por el
+    doctor agustin rojas y p
+- 105 h1 [prop] wierna
+    sus / vwierna que pide la suspension de la / orden' de entrega . contra
+    dicho senor / wierna de la cantidad de” doscientos / pesos que el superior
+    tribunal de jus|ticia fijo
+- 105 h1 [prop] wierna
+    a juzgada y resulta '-que- don jesus; fs. 62, seguida por el senor federico
+    $. / |wierna tiene el derecho de tener a sa, | rodas contra don toribio.
+    lucero, el in“lado
+- 50 h4 [prop] wierna
+    eta: /  / art. 19 nombrase miembro «de la referida comision municipal al
+    senor jose / wierna en reemplazo del senor rossi. /  / a /  / es copia—* /
+    / al-senor juez de. paz del departa
+- 51 h2 [prop] wierna
+    nones, livorio guerrero; chalcanio, hector echenique; vaqueros, higinio
+    juarez; wierna, dario moya;' / del potrero de castillo, don laureano
+    quipildor; id de gallinatos
+- 53 h3 [prop] wierna
+    elva la / presente contienda. /  / en segundo lugar, la senora ruiz sostiene
+    q el sr. wierna hizo abandono de / sus hijos, por cuanto dice que estos no /
+    / david gudino. / causa s
+- 53 h3 [prop] wierna
+     huiz, /  / salta, “abril 24 de 1909. /  / -y vistos: esta' causa seguida
+     por don / jesus wierna por entrega de los menores emilio, francisco,
+     bernardino, cesar y jacoba wierna
+- 53 h3 [prop] wierna
+    , 39.) : /  / considerando: y examinando la prueba producida 4 / . que el
+    senor jesus wierna reconoce | ese respecto, tenemos que las declaraciones
+    que todo padre debe a su
+- 53 h3 [prop] wierna
+    siciones recordadas por los tundamen- : / stos legales que invoca el seno!
+    jesus /  / wierna, / fallo: /  / esta demanda por este entablada contra dona
+    luisa ruiz, por entrega de
+- 53 h4 [prop] wierna
+     de.don facun-: / do lopez, al sud ¿on esta misma el ca /  / -mino publico,
+     don jesus wierna' y candor /  / arancibia; al poniente con propiedad de. /
+     pasquini, al: norte ton los
+- 56 h4 [prop] wierna
+    enon arias—secretario82 v. jn 13. z : /  / habiendose presentado la
+    senora;ceferina wierna de davids solicitando reposicion de titulos de una
+    propiedad ubicada / en esta ci
+- 56 h6 [prop] wierna
+    oisos / chacana eliseo . / ursagasta felix / taritolay jose /  / “silvestre
+    jose esteban /  / wierna rafael / mandoza jose hoyos manuel /  / izarapura
+    zenon /  / rejis justiniano / ¡caiinzo ma
+- 84 h2 [prop] wierna
+    , cornejo vicente torino / odilon.rivas miceno elizondo / amadeo de la
+    cuesta jesus¿wierna .. / maximo. torino - eulogio rojas / 22 er /  / adolfo
+    diez - antenor diez gomez / carlo
+- 95 h1 [prop] wierna
+     en los juicias por »limentos - y: enirega de menores, segnidos entre don /
+     jesus wierna y luisa ruiz en su caracter de madre nutural de los menores /
+     wierna. /  / -juzgo pro
+- 35 h3 [prop+prev] mojotoro
+    n teodoro -reyes, ' del de /   penones y chalchanio a don liborio / gerrero,
+    del de mojotoro a don modesto / mantilla, del de potrero de castillo a / don
+    zacarias maidana, del
+- 51 h2 [prev] mojotoro
+    os sauces y an­ / gosto de arrieta y queceria, miguel geballos; bandera
+    angosta y mojotoro, da­ / niel arambulojmojotorillo y chaguadero, /
+    desiderio gumiel. con lo cual se d
+- 51 h3 [prev] mojotoro
+    la calde- conforme — / ra, para la provision del cargo de comisario dela
+    estacion mojotoro—  / lr. . , . . / ‘ministerio de / hacienda / salta, abril
+    22 de 1909. / por razones de m
+- 51 h3 [prop+prev] mojotoro
+    vicio / art. 1° nombrase comisar        li-1 ^^co~ / cia del partido de la
+    estacion mojotoro, \ bl ¿obernador de la prom      / bomprension del
+    departamento de la cal-1. 1 / de
+- 53 h2 [prop+prev] mojotoro
+    s sarmiento, argentino, / de 32 anos de edad' soltero, sin apodo y /
+    domiciliado en mojotoro, jurisdiccion del / departamento de campo santo,
+    acusado' / por lesiones a gregorio
+- 97 h4 [prop+prev] mojotoro
+     vista la solicitad presentada por el / senor comisario de policia de la
+     estacion / mojotoro, / el .poder ejecutivo de la provincia / decreta: /
+     art. 1° asignase ata comisaria re
+- 51 h2 [prop] mojotoro
+     los sauces y angosto de arrieta y queceria, miguel ceballos; bandera
+     angosta y mojotoro, daniel arambulo; mojotorillo y chaguadero, / desiderio
+     gumiel. con lo cual se da
+- 51 h3 [prop] mojotoro
+    cia / decreta: /  / “art. 19 nombrase comisario de policia del partido de la
+    estacion mojotoro, / comprension del departamento de la caldera, al senor
+    benjamin lopez. /  / art, 29
+- 35 h3 [prop+prev] lesser
+     abraham’fernandez, / del de potrero de gallinato a don silverio
+     caceresy-jlel de lessera don marcelo / lamas, y del^de los facones a don
+     vic­ / toriano vivero..^ / art. 3o -
+- 51 h2 [prev] lesser
+    uipildor; id de gallinatos, s iverio caceres; id de valencia, benancio /
+    ruiloba; lesser, david segovia; los yacones, antonio vera; los sauces y an­
+    / gosto de arrieta y
+- 58 h4 [prev] lesser
+    , sin apodo,, /  argentino, de 18 anos de edad, casado, /  labrador,
+    domiciliado en lesser, acusado por atentado a la autoridad y / considerando:
+    /   /    /      . t /    / 1° que
+- 58 h5 [prev] lesser
+    aldes / 117 gabriel estrada / 215 jose i. romano / 313 pascual palavecino /
+    118 mariano lesser / 216 belisario copa / 314 meliton yapura / 119 mari i n
+    toledo / 217 andres lopez / 315
+- 62 h5 [prev] lesser
+    8 / ruan vicente decima / 269 idoroteo velez / 68-1lermenejildo borja  / |
+    169 ieliseo .lesser / 270 ¿lgapito vilte  /    /   / 69 ijuis martinez  / 1
+    170 2lenon mariscal
+- 62 h8 [prev] lesser
+    ez / manuel villafane / secundino quesada / agustin martinez / pedro gustado
+    / candelario lesser / marcial gutierrez / moises masias / abel soria /
+    ernesto maidana / marcelo carriso / juli
+- 84 h1 [prev] lesser
+    cornejo /   jose m. cutes   / jose inigo i / welindo toledo  / manuel
+    albeza-    / eliseo lesser  / francisco g. orias / abelardo cuello / manuel
+    peralta /  jesus m. boj as / cachi / propi
+- 97 h4 [prop+prev] lesser
+     /   /   /    / decreta: /    / art. io nombrase para ocupar dicho / puesto
+     al senor angel j. lesser con el / sueldo que le esta asignado y con an­ /
+     tiguedad del 24 del mes ppdo. / "art
+- 51 h2 [prop] lesser
+    pildor; id de gallinatos, s 1lverio caceres; id de valencia, benancio. /
+    ruiloba; lesser, david segovia; los ya!cones, antonio vera; los sauces y
+    angosto de arrieta y q
+- 58 h4 [prop] lesser
+    , sin apodo,. / argentir o, de 18 anos “de edad, casado / labrador,
+    domiciliato en "lesser, -adu¡sado por atentado ala autoridad y /  /
+    considerando: /  / 12 que por las constanc
+- 58 h5 [prop] lesser
+    elarde / 116 [juan cuestas /  / 116 [jose 4. torres / 117 [gabriel estrada /
+    118 ¡mariano lesser / 119 [martin poledo / 120 [ramirez torino / 121
+    [froilan toledo / 122 [teodoro gonzale
+- 62 h5 [prop] lesser
+    ras / 166 |rosa cabrera / 167 ¡anacleto vinabal / 168 juan vicente decima /
+    169 [eliseo lesser / 170 |zenon mariscal /  / n de /  / serie n. 4 /  / y /
+    orden nombres /  / patricio flores / anastac
+- 84 h1 [prop] lesser
+    tro /  / prudencio m. palacios"joaquin cornejo /  / jose m. outes / welindo
+    toledo / eliseo lesser /  / jose inigo '! / manuel albeza: / francisco g.
+    orias /  / gachi /  / 1%. serie /  / propietario
+- 103 h4 [prev] castellanos
+    punto nom­ / brar curador a los bienes de la supuesta / ausente al doctor
+    juan jose castellanos, / dandose posesion del cargo o interven­ / cion en
+    esta causa—al 2° punto—de acuer
+- 106 h1 [prop+prev] castellanos
+    ido del jazmin, dpto. del / rosario de la'.frontera, de propiedad, / de don
+    juan j. castellanos, practicado  / por el sr, walter hesling, deducido / por
+    los senores amadeo cansino
+- 106 h1 [prop+prev] castellanos
+    e a fs. 57, despues de llenadas / las . formalidades de ley, a peticion del
+    / senor castellanos, se manda practicar / el deslinde de la mencionada'finca
+    por / el agrimensor senor-
+- 106 h1 [prop+prev] castellanos
+     des-   / prende de los.titulos presentados al agri-   / mensor y en los
+     del. senor castellanos, / constando en ellos que sus "propiedades /
+     arrancan desde el -rio sali hasta las /
+- 106 h1 [prev] castellanos
+    rio sali, midiendo desde un algarrobo / grande que esta junto- a ,la casa
+    del / sr. castellanos, yendo su fondo hasta / la serrania, colindando con la
+    propiedad / de dn. q. arias;
+- 106 h2 [prev] castellanos
+    des, porque esta fue /  la linea aceptada por don pio inostrosa, vendedor
+    del sr. castellanos—veracta de fs. 36; que no puede- desconocerse el mojon
+    de piedras ni el del jri
+- 106 h2 [prev] castellanos
+     el / .juezdr. cornejo ha pasado a autori­ / dad de cosa juzgada y que el
+     mismo sr. / castellanos puso, hace anos, un mojon / de madera junto al de
+     piedra y ademas / esa. linea "est
+- 106 h2 [prev] castellanos
+    endidos en lo que fue de dn. juan /   ¿e la cruz mirtos, / 3o que a fs. .119
+    el sr. castellanos, / evacuando el traslado conferido, pide / se rechazo la
+    oposicion al negar la efic
+- 107 h1 [prev] castellanos
+    moritas a cuyo / pie esta el mojon. siendo esta propie.dad¡ contigua a la
+    del sr. castellanos, el / mojon ho puede estar sino donde se ha / colocado.
+    los-actores no han compro-,
+- 108 h1 [prop+prev] castellanos
+     y 6 respectiva­ / mente, despues de cuatro o cinco propie­ / dades de la
+     del senor castellanos recien / esta la del sr. chavarria, la gue por esta /
+     circustaneia, a estar a sus p
+- 108 h1 [prop+prev] castellanos
+     87 v. y 88 no han si­ / do comprobados. 4.° que en cuanto a la / confesion
+     del sr. castellanos.—fs. 115— / de que existe un mojon como a dos -o tres /
+     cuadras dela orilla del rio
+- 108 h2 [prev] castellanos
+    rrenos que quedan por / el deslinde en la parte ndr este de la / finca del
+    senor s. castellanos a fsea. la / legua nor oeste de loque antes -fue de /
+    .los choro-moros—no es pruden
+- 108 h2 [prev] castellanos
+    rresponda.  / ’  / , / por todo' lo expuesto,'rias; conctirdantes del
+    alegato del sr,‘castellanos e in-¡ / tenden los actores, un reconocimiento
+    de / que era el marcado por el alamb
+- 108 h2 [prev] castellanos
+    . cansino por confeso—preg. 7\ / pag. 184, resulta que el fue colocado por /
+    el dr. castellanos, en julio-de 1904. corroboran la contradiccion en que
+    incu­ / rre el senor chavar
+- 108 h2 [prev] castellanos
+     el dijo que no la /   veia: / por otra parte, la creencia' que haya /
+     tenido el dr. castellanos de que el li­ / mite de su finca era diferente
+     del que / en realidad le corresponde
+- 108 h2 [prop+prev] castellanos
+    onfiesan fs. 181 / y 185 que cuando se hizo el deslinde y / recorrieron con
+    el i>r, castellanos la / serrania no -existia-puesto o. rancho al­ / guno en
+    los .altos y en los huecos
+- 108 h2 [prev] castellanos
+    la ocupado .en. la construccion / de dos habitaciones, fs-. 185 v. 7? que /
+    eisenor castellanos ha comprobado, que / forme del departamento topografico,
+    / que deben tenerse por es
+- 108 h2 [prev] castellanos
+     efecto regulo los .honorarios / de los doctores m. landivar, carlos /
+     serrey j. j. castellanos y procurador / elias gallardo en las; sumas de
+     quinien­ / tos, cuatrocientos setent
+- 23 h2 [prev] castellanos
+    ralta, 7° bernardo-frias, 8* carlos /   / aranda, 9o vicente tamayo, 10 juan
+    jo­ / se castellanos, 11 dario arias, 12 au­ / gusto f. torino, 13 mar tiu
+    barrantes, 14 / virgilio figu
+- 25 h4 [prop+prev] castellanos
+    arranza, pedro pausen, mariano taritolay, rufina garcia, rufi­ / na lamas,
+    pedrp, castellanos, moises / o. legarfibay, tomas gitizman, ade­ / la c. de
+    ruiz, rafael del cario, ma
+- 26 h4 [prop+prev] castellanos
+     / -senores. miguel arias, rudecindo / aranda, julio. sarmiento, doctor juan
+     / ■ jose castellanos y'carlos b. eckardt. / oiii'coana / senores: indalecio
+     zuviria, ernesto / lacrois, pr
+- 28 h2 [prev] castellanos
+      / i eduardo loppz, ^sidprojr^^jopezjt / ricardo t?. figueroa,
+      -ayeljnoja.raoz, / *. castellanos, andres iivento, '■suplentes: ' . 3
+      7‘.;-77 i? / 7 tio mbreho^w^j^. 'i      /
+- 28 h4 [prop+prev] castellanos
+    ietarios:      /    /      / leonardo perez, .napoleon salas, luis / moreno,
+    luciano j. castellanos, demadel avila,-               / suplentes: / segundo
+    moreno, eliseo. hoyos, an­ / to
+- 40 h3 [prev] castellanos
+    lta marzo 8. / dei9n9-y visto: en la ejecucion que si-   / gue el doctor
+    juan jose .castellanos con­ / tra los senores luis marquez, maria r. / de
+    marquez e isidoro miraza por cob
+- 46 h3 [prop+prev] castellanos
+    nominado candelaria, en / la circunsferencia de los puntos moyecorral,
+    lagunita y castellanos, a don be-^ / nito escobar, al mismo objeto. / del
+    lugar corral viejo, en la circun
+- 51 h4 [prev] castellanos
+    de dona ramona r. de marquez, / eq5l&:,'ejecucion sgguida por el doctor /
+    jimn>. j. castellanos contra la suce­ / sion? de don francieco .cari. a
+    saber: / tres-bueyes.       /   / dos
+- 52 h4 [prev] castellanos
+    an y de rosario jauregui; al naciente la estancia de las vi­ / boras, la
+    estancia castellanos o el quebrachal .y el rio de los guanacos, al po­ /
+    niente las altas cumbres del
+- 56 h6 [prev] castellanos
+    1046 grande benancio- c. / esn, / 23 / si no 1047 valdez martin • / bal y /
+    26 / si no 1048 castellanos j ose l. / esp / 29 / si no 1049 tula antonio ‘
+    / neti / 21 / •si si 1050 araveua carlos / it
+- 57 h6 [prev] castellanos
+    no / no 1419 barrios ramon / lage / 1289 ochoa benancio / espana. / herrero
+    / 19 / si / no 1420 castellanos jose felix / belg; / 1290 mendieta blas /
+    san lorenzo / labrador / 40 / no / no 1421 vega jos
+- 62 h5 [prop+prev] castellanos
+    valdivieso / 7 eugenio correa / 108 guillermo diaz / 209 ciriaco gutierrez /
+    8 bernardo castellanos / 109 jose cruz / 210 francisco aramayo / 9 juan r.
+    mamani / 11o jose juarez / 211 manuel
+- 62 h7 [prev] castellanos
+    anuel lagos / 353 mauricio acosta / 52 eulogio jurado / 153 vicente heredia
+    / 253 / pedro castellanos / 354 / bruno arebalo / 53 hijinio corderio / 154
+    silvano urquiza / 254 sixto medeiros / 35
+- 62 h8 [prev] castellanos
+     / honorio valdez / teofilo garcia / liborio moreira / manuel leanes /
+     manuel lagos / pedro castellanos / sixto medeiros / eladio corbalan / david
+     ovejero / florencio cordoba / juan tomas carri
+- 71 h3 [prev] castellanos
+    sos 6) mensuales. / con costas. regulanselos honorarios de. / los doctores
+    gudino y castellanos por / su.trabajo en este juicio ep las sumas / de.;
+    diez y veinticinco pesos hi^ re
+- 78 h1 [prev] castellanos
+    en. su salon de audiencias, pa­ / ra fallar la causa seguida contra don1 /
+    bernardo'castellanos-por calumnia al / senor j. daniel mendez, el senor
+    presi­ / dente declaro abierta l
+- 78 h1 [prop+prev] castellanos
+    ncia subscriben la presen­ / te por ante mi de que doy fe—pio a. /
+    saravia—bernardo castellanos.  / flavio arias. / ante mi— / santos 2o
+    mendosa. / e. s, / pasado el cuarto intermedio y
+- 78 h2 [prev] castellanos
+     la ac­ / cion por calumnia deducida por don j. / daniel mendez contra don
+     bernardo / castellanos, revocase la misma en / •cuanto exime de costas al
+     querellante, / e imponese a este
+- 80 h1 [prop+prev] castellanos
+    fermin barroso. - ~ ’ / la cuestion controvertida entre las / causa contra
+    bernardo castellanos por / calumnia a j. daniel mendez. / en salta a veinte
+    y dos de julio de / mil noveci
+- 80 h1 [prop+prev] castellanos
+    — / informo in voce el senor abogado dr. / pio a. saravia, como abogado del
+    se­ / nor castellanos, quien se hallaba pre­ / sente. / se termino este acto
+    y el tribunal / resolvio pasar
+- 80 h1 [prop+prev] castellanos
+    ancia subscriben la presente / por ante mi de que doy fe—pio u..
+    satavia—bernando castellanos. / flavio arias. / ante mi — / santos 2°
+    mendoza. /  e 8. / pasado el cuarto intermedio y
+- 80 h2 [prev] castellanos
+     la ac­ / cion por calumnia deducida por don j. / daniel mendez contra don
+     bernardo / castellanos. ' revocase la misma en / cuanto exime de costas al
+     querellante, / e imponese a est
+- 82 h2 [prop+prev] castellanos
+     la. suma de sesenta -pesos mo­ / neda nacional ($ 60) y los del doctor /
+     juan jose castellanos por su trabajo / como defensor de.los herederos del
+     obli­ / gado ulibarri, en la su
+- 84 h1 [prop+prev] castellanos
+    gran / felipe fregenal / candelaria—capital / propietarios / policarpo
+    bomero / juan jose castellanos / isidoro lopez / bamon b. sanmillan /
+    fernando f. cornejo /   alfonso orlando / .isauro’
+- 84 h2 [prop+prev] castellanos
+    lorencio e. binela / jose l. yanez / bernardo gutierrez' / serie / «
+    suplentes / benjamin castellanos / santos guzman / jnan b. yanez / rodolfo
+    rios / jose saravia. ,2a serie / francisco vald
+- 86 h1 [prev] castellanos
+    ie jiisiiina, / juicio sobre escrituracion seguido por /        / el doctor
+    juan jose castellanos, contra los herederos'del / senor jesus ma. matorras.
+    / en salta, a veinticinco’de‘
+- 86 h1 [prev] castellanos
+    re rebeldia en / .el juicio seguido,* por escrituracion, por / el’ doctor
+    juan jose castellanos con­ / tra los herederos de jesus maria mato­ / rras,
+    el senor presidente declaro a
+- 87 h2 [prev] castellanos
+    r derecho al bien raiz / embargado, por ejecucion seguida por el / doctor
+    juan jose castellanos por cobro / - de honorarios, de la que •  /    /   /
+    c  /       /    / resulta:   / -  / io—que
+- 87 h2 [prop+prev] castellanos
+    s indica­ / das cuya patria potestad ejerce. / 2o que corrido traslado, - el
+    doctor / castellanos solicita el rechazo de la ter­ / ceria, fundandose en
+    que los titulos / presentados
+- 92 h3 [prop+prev] castellanos
+    e ha pagado / 'con el deposito hecho por el senor to­ / rres, o.su apoderado
+    doctor castellanos / ¿ hombre de su representado‘torres. / que el
+    abogado.defensor del causan­ / te,, en
+- 103 h4 [prop] castellanos
+    erpunto nombrar curador a los bienes de ja supuesta / ausente al doctor juan
+    jose castellanos, / dandose posesion del cargo u intervencion en-esta
+    causa—al 20 punto—de acuerdo
+- 106 h1 [prop] castellanos
+     / rio sali, midiendo:desde un algarrobo / erande que esta ¡junto a la casa
+     del / sr. castellanos, yendo su fondo hasta, / la serrania, colindando con
+     la propiedad / de dn. q. arias
+- 106 h2 [prop] castellanos
+    , porque esta fue | /  / la linea aceptada. por don pio inostrosa, vendedor
+    del sr. castellanos—ver / acta de is. 36; que no puede: desconocerse
+    el:mojon de piedras ni el del ri
+- 106 h2 [prop] castellanos
+     el /  / juez-dr. cornejo ha pasado a “autoridad de cosa juzgada y que el
+     mismo sr. / castellanos puso, hace anos, un mojon / de madera junto'al de
+     piedra y ademas / €esa.linea esta
+- 106 h2 [prop] castellanos
+    mprendidos en lo que ¿ue de do. juan / ae la cruz matos, /  / 39 quea ts.
+    .119 el sr. castellanos, / evacuando el traslado «conferido, pide / se
+    rechaze la oposicion al negar la efi
+- 108 h2 [prop] castellanos
+    0... /  / los actores no han comprobado su afirmacion:de que hace anos a que
+    el sr. / castellanos coloco: un poste al lado del / mojoncito de. piedras
+    —fs, 111. tenien«do al sr. g
+- 108 h2 [prop] castellanos
+     resulta que el fue colocado por! art. 214 del c. de p.—que los accio-. /  /
+     el dr. castellanos , en julio de 1904, corroboran la contradiccion en que
+     incurre el senor chavarr
+- 108 h2 [prop] castellanos
+    . seguido, al ser / nuevamento preguntado dise que: en el / punto mencionado
+    el dr, castellanos le /  / nantes no han comprobado, como lo ha. /
+    sostenido, que se haya operado a su f
+- 108 h2 [prop] castellanos
+    ra soria tenia un puesveia: /  / por otra parte, la creencia que haya /
+    tenido el dr. castellanos de que el limite de su fica era: diferente del que
+    / en realidad le corresponde,
+- 108 h2 [prop] castellanos
+    nfiesan fs. 181 / “y 185 que cuando se hizo el deslinde y] / recorrieron con
+    el dr, castellanos. la / serrania no «existia «puesto o. rancho alguno en
+    -los .altos y. en los. hue
+- 108 h2 [prop] castellanos
+    o efecto regulo los.honorarios / de los doctores m.. landivar, carlos /
+    serrey j.j. castellanos y procurador / elias gallardo eu las. sumas de
+    guinienlos, cuatrocientos setenta
+- 108 h2 [prop] castellanos
+    cupado .en.. la construccion / -de dos habitaciones, fs. 185 v: 72 que | el
+    senor castellanos ha comprobado. «que /  / que corresponda. * /  / tes del
+    alegato del sr,” castellanos 8
+- 23 h2 [prop] castellanos
+    peralta, 7” bernardo: frias, 8*- carlos / aranda, 90 vicente tamayo, 10 juan
+    jose castellanos, 11 dario” arias, 12 angusto pf. torino, 13 martin
+    barrantes, 14 / virgilio figue
+- 28 h2 [prop] castellanos
+    duardo - lopez, : -isidoro.. br jsopeza / ricardo p. figueroa, -ayelino.-.
+    “ana0% / castellanos, andres hvento. /  / a /  / . marcos , tha, valentin
+    aguilar, justo vilte; fermin. agui
+- 40 h3 [prop] castellanos
+    cto.—salta, marzo 1o de 1909.— /  / en la ejecucion seguida por el doctor /
+    juan jose castellanos contra la sucesion / de don francisco cari el senor
+    juez de /  / condenados por los t
+- 40 h3 [prop] castellanos
+    alta marzo 8. / de 109 —y visto: en la ejecucion que. sigue el doctor - juan
+    jose castellanos conpenitenciaria, donde cada dia se hota ya |tra los
+    senores luis marquez, mari
+- 51 h4 [prop] castellanos
+     lugar el 30 del presente mes / a horas 2p. m. 4 objeto de oir el informe /
+     / an, j, castellanos contra la sucesion de don francieco cari. :a saber: /
+     / tres: bueyes. y / dos toros.
+- 52 h4 [prop] castellanos
+    llan y de rosario jauregui; al nacients la estancia de las viboras, la
+    estancia castellanos o el quebrachal y el rio de los guanacos, al poniente
+    las altas cumbres del cer
+- 56 h6 [prop] castellanos
+    re emeterio / armata jose / arriola victor /  / 5 ¡grande benancio: c. /  /
+    valdez martin + / castellanos jose la, /  / tula antonio * /  / aravyeua
+    carlos /  / rivera bonifacio / fernandez justinian
+- 57 h6 [prop] castellanos
+    ros albanil 1419 [barrios ramon / 1289 lochoa benancio espana, "herrero no
+    (1420 [castellanos jose felix / 1290 [mendieta blas [san lorenzo labrador no
+    (1421 [vega jose lino / 1
+- 62 h7 [prop] castellanos
+     /  / ¡ 250 [liborio moreira /  / ¡251 [manuel leanes /  / ¡252 ¡manuel
+     lagos /  / ¡ 253 ¡pedro castellanos /  / e 254 [sixto medeiros /  / ¡255
+     [eladio corbalan /  / [256 [david ovejero /  / ¡ 257 [flor
+- 78 h1 [prop] castellanos
+     a los / siguientes terminos: /  / ino 4 don justo g. alba, y siendo este |
+     bernardo" castellanos: «por calumnia al / titulo ineficaz para trasmitir el
+     domi- | senor j. daniel men
+- 78 h1 [prop] castellanos
+    io / arias—a. m. ovejero. /  / ante mi— / : santos 22 mendoza. /  / causa
+    contra bernar' do castellanos por / -calamnias a j. daniel mendez. /  /
+    .demostrado, como lo” esta en autos, |' /  / “q
+- 78 h2 [prop] castellanos
+    e la 'aucion por calumnia deducida por don j. / daniel mendez contra don
+    bernardo / castellanos, / «cuanto exime de costas al querellante, / e
+    imponese a este el pago de ellas en /
+- 80 h2 [prop] castellanos
+    a accion por calumnia deducida por don j. / daniel menuez contra don
+    bernardo | 5 / castellanos. * revocase la misma en / cuanto exime de costas
+    al querejlante, / e imponese a est
+- 86 h1 [prop] castellanos
+    e febeldia -en / ,el juicio seguido, por escrituracion, por. / -el doctor
+    juan jose castellanos con'rras, el senor presidente deslaro abierta la
+    (audiencia.—por ser el "auto r
+- 87 h2 [prop] castellanos
+    on de sus /  / hijos menores en el pedido contra la. misma por /  / el
+    doctor juan jose castellanos, /  / “salta, agosto.9 de 1909. * /  / y
+    visros:—en la terceria deducida / por.dona pasto
+- 92 h3 [prop] castellanos
+    etan; de la que / resulta: /  / que a fs, 4 presenta el escrito de demanda
+    el' doctor castellanos, adjuntando'a ella el poder que acredita su
+    persoueria y la boleta por lo. que
+- 35 h3 [prop+prev] gallinato
+     maidana, del de potrero / de vaiencia-a-don abraham’fernandez, / del de
+     potrero de gallinato a don silverio caceresy-jlel de lessera don marcelo /
+     lamas, y del^de los facones
+- 51 h2 [prev] gallinato
+    ; wierna, dario moya;  / del potrero de castillo, don laurea­ / no
+    quipildor; id de gallinatos, s iverio caceres; id de valencia, benancio /
+    ruiloba; lesser, david segovia; lo
+- 51 h2 [prop] gallinato
+    ez; wierna, dario moya;' / del potrero de castillo, don laureano quipildor;
+    id de gallinatos, s 1lverio caceres; id de valencia, benancio. / ruiloba;
+    lesser, david segovia;
+- 37 h2 [prev] campo alegre
+     esquinita, pozo dela yegua. .• / felipe matorros, para raimundo es-, /
+     eajadilla y campo alegre. ,  / \   / anibal ceballos, para palos
+     blancos,cabeza dela vaca,.moyar tortugas, p
+- 59 h3 [prev] campo alegre
+    uso los lugares denominados «mollar» / o «santa lucia»,' «pedregal»,
+    «puesto» y / ¡«campo alegre».  /    /   / i art. -2° los jueces de paz ya
+    nom­ / brados, lo mismo que el encargado
+- 59 h3 [prop] campo alegre
+    so: los- lugares denominados '<mollar> " / 6«santa lucia», «pedregal,
+    «puesto» y / «campo alegre».  ' $ / : art, 20 “los jueces. de paz ya
+    nombrados, lo'mismo que. el encargado d
+- 108 h2 [prev] durazno
+    ce desde hace treinta / anos que la senora soria tenia un pues­ / to en el
+    alto del durazno, fs. 95 y por / que esi e es el unico que dice conoce el /
+    puesto-de «contreras» de
+- 112 h4 [prop+prev] durazno
+     / del mismo solicitante y al sud el rio de / yatasto.—cuarta—denominada
+     pozo del   / durazno y limita: al norte, con propiedad / de wenceslao
+     sarwia y l.erederos de / alejo cor
+- 114 h4 [prop+prev] durazno
+    dad' / del mismo solicitante^ al sude! rio de / yatasto.—cuarta—denominada
+    ppzo del / durazno y limita: al norte, con propiedad / de 'wenceslao sar^via
+    y herederos de / alejo co
+- 108 h2 [prop] durazno
+    inca, que como se sabe se componia. de* cuatro leguas, - nu. /  / to en el
+    alto del durazno, fs. 95 y por /  / que esig es el unico que dice conoce el
+    / puesto-de «contreras» de
+- 114 h1 [prev] santa rufina
+     y[cuentas de administracion de las fincas /                       / «san
+     alejo» y «santa rufina», los heel doctor lopez, dijo:—viene, en ape­ /
+     lacion la sentencia de fecha juni
+- 114 h2 [prop+prev] santa rufina
+    r los / demandantes como cpndominos con el / demandado en las fincas «san
+    alejo» y / «santa rufina» esta comprobado. por los / testimonios de
+    escrituras publicas de / de fs. 1 a fs.
+- 114 h2 [prev] santa rufina
+    894, respectivamente, los dere­ / chos y acciones sobre las fincas «san /
+    alejo» y «santa rufina», segun consta / de los documentos de fs. 1 a fs. 11
+    vta., / y de fs. 22 a 23 vta.
+- 114 h2 [prev] santa rufina
+    que / el senor jose m. fernandez ftre adminis­ / trador de la finca «san
+    alejo» y '«santa / rufina» desde el ano 1892 hasta el / 1903.,  / ' / en
+    efecto, el testigo manuel.ramos / al con
+- 35 h3 [prop+prev] santa rufina
+    al / senor jacinto gu entero; y comisario /   auxiliar del partido de
+    san-alejo; y' / santa rufina, a don angel fernandez; / del de la calderilla
+    a don genaro moli­ / na, del de vaqu
+- 114 h1 [prop] santa rufina
+    contra don* angel -fernandez, en este juicio sobre rendicion de /  / «san
+    alejo» y «santa rufina», los he
+- 114 h2 [prop] santa rufina
+    894, respectivamente, los derechos y, acciones sobre las fincas «san. /
+    alejo» y «santa rufina», segin consta / de. los documentos de fs. 1a fs. 11
+    vta, / y de fs. 22 a 23 vta. d
+- 114 h1 [prev] san alejo
+    avia, figueroa y[cuentas de administracion de las fincas /
+    / «san alejo» y «santa rufina», los heel doctor lopez, dijo:—viene, en ape­
+    / lacion la senten
+- 114 h2 [prev] san alejo
+    er invocado por los / demandantes como cpndominos con el / demandado en las
+    fincas «san alejo» y / «santa rufina» esta comprobado. por los / testimonios
+    de escrituras publicas d
+- 114 h2 [prop+prev] san alejo
+     con servicios personales o su / equivalente en dinero pagan los arren­ /
+     deros de «san alejo»; que en esa plani-_ / ha el demandado omite hacer
+     figurar la / cantidad de ganado
+- 114 h2 [prev] san alejo
+    con servicios -personales o su equivalen­ / te en dinero pagan los
+    arrenderos de / «san alejo»; que en esa planilla el de­ / mandado omite
+    hacer figurarla cantidad / de ganado q
+- 114 h2 [prop+prev] san alejo
+    chas / 1892 y .1894, respectivamente, los dere­ / chos y acciones sobre las
+    fincas «san / alejo» y «santa rufina», segun consta / de los documentos de
+    fs. 1 a fs. 11 vta., / y de
+- 114 h2 [prev] san alejo
+    e se comprueba que / el senor jose m. fernandez ftre adminis­ / trador de la
+    finca «san alejo» y '«santa / rufina» desde el ano 1892 hasta el / 1903.,  /
+    ' / en efecto, el testigo m
+- 114 h2 [prop+prev] san alejo
+    er cierto que el senor / jose m. fernandez ha sido administra­ / dor de la
+    finca ’ «san alejo» y «santa. / rufina» «desde el ano de 1892 hasta el /
+    1903 en el que fallecio»; y u
+- 114 h2 [prev] san alejo
+    florinda fernandez la parte que les co­ / rrespondia en los arriendos de la
+    finca«san alejo» por el ano de 1900. efecti­ / vamente por los documentos de
+    fs. 112y 113 se. com
+- 114 h3 [prev] san alejo
+    s que correspondia a' / los demandantes del producido de arrien­ / dos de ja
+    finca «san alejos, ’ lo que por / otra parte no puede afirmarse que esto /
+    solo sean las rentas prod
+- 115 h2 [prop+prev] san alejo
+    on servicios per­ / sonales o su equivalente en dinero pa­ / gan los
+    arrenderos de «san alejo». / _ estudiando este punto debemos prin­ / cipiar
+    por establecer que si hubo obli­
+- 115 h2 [prop+prev] san alejo
+    culo 2680. / que, ademas si el senor fernandez ha / ocupado con su ganado la
+    finca «san / alejo» con ello no ha hecho sino usar de / la facultad que le
+    acuerda el articulo / 2712
+- 115 h2 [prev] san alejo
+    sta en la obli­ / gacion de resolvera cerca de lo’quepu-  /   / do producir
+    la finca «san alejo» con / motivo de las corridas, por cuanto este / hecho
+    no ha sido articulado- al ob
+- 115 h2 [prop+prev] san alejo
+    deros) es­ / tan obligados a rendir cuentas de- la  /   / administracion de
+    la finca «san alejo»-  /   /
+- 51 h2 [prev] san alejo
+    tamento pa­ / ra el ejercicio del corriente ano a los / senores siguientes:
+    / seccion san alejo y santajrufina, an­ / dres v. matienzo; la despensa,
+    abdon / choque; los porongos,
+- 59 h4 [prev] san alejo
+    .'abvarado.   / uen -el. .-juicio ^obre„¡division de condominio .de las,,
+    fincas ,san alejo,. y(.santa> / rpfipa. seguido por los .spnqresybeni'tez /
+    y. aguijar con ¡tra_-i% j
+- 114 h1 [prop] san alejo
+    to / r. aguilar contra don* angel -fernandez, en este juicio sobre rendicion
+    de /  / «san alejo» y «santa rufina», los he
+- 114 h2 [prop] san alejo
+    r inyubado por los / demandantes como. condominos con el / demandado en las
+    fincas «san alejo» y / «santa rufina» esta comprobado . por los /
+    testimonios de escrituras “publicas
+- 114 h2 [prop] san alejo
+    que se comprueba, que / el senor jose m. fernandez fue administrador de la
+    finca «san alejo» y “«santa, / rufina» desde :el ano 1892 hasta el / 1903..
+    /  / en efecto, el testigo m
+- 114 h2 [prop] san alejo
+    do ser cierto que el senor / jose m. fernandez ha sido administrador de la
+    finca «san alejo» y «santa. / rufina» «desde el ano de 1892 hasta el11903 en
+    el que fallecio»; y u
+- 114 h3 [prop] san alejo
+    egas que correspondia 4 / los demandantes del producido de arriexdos de ja
+    finca «san alejo»,” io que por / otra parte no puede afirmarse - que esto /
+    “solo sean las rentas pr
+- 115 h2 [prop] san alejo
+    comun de. la / finca desde que el demandado fue tambien condomino en.el
+    inmueble «san / alejo» y siendo asi ha podido usar de / la facultad acordada
+    por .el articulo / 2,68: dul
+- 115 h2 [prop] san alejo
+    do no esta en la obligacion de resolyera cerca de loque pudo producir la
+    finca «san alejo» con / motivo de las corridas, por cuanto este: / hecho no
+    ha sido articulado: al o
+- 51 h2 [prop] san alejo
+    rtamento para el ejercicio del corriente ano a los / senores siguientes: /
+    / seccion san alejo y santajrafina, andres v. matienzo; la despensa, abdon /
+    choque; los porongos, te
+- 36 h3 [prev] murua
+     habiendo aceptado en la fecha la re­ / nuncia presentada por el senor
+     silvano / j. murua del' cargo de miembro de la comision municipal del
+     departamento de la / caldera— /
+- 84 h2 [prev] murua
+    z / felipe armella / caldera / v propietarios / abelardo figueroa / camilo
+    caceres / carlos murua / juan chuichui / genaro molina / ia'serie  /   /
+    suplentes   / lucas molina / adolfo vidal / s
+- 36 h3 [prop] murua
+    sentada por «el senor silvano | misario de policia del distrito del galpon e
+    / j. murua del cargo de miembro de la co- | por renuncia del s;.. victor m.
+    saravial a s.
+- 84 h2 [prop] murua
+     /  / caldera /  / qu serib /  / + propietarios / abelardo figueroa /  /
+     camilo caceres . /  / carlos murua / juan chuichui /  / suplentes / lucas
+     molina / adolfo vidal / silvano murua / 'angel- fernan
+- 97 h4 [prop] murua
+     n / edictos /  / habiendose declarado “abierio el juicio / tostamentario de
+     don carlos murua, se / ciia,. llama y emplaza a todos lo5 “que / se crean
+     con derecho en el comparez
+- 62 h7 [prop+prev] chaile
+    o caro / 217 pedro chanchorra / 317 / marcelino sarate / 16 luciano ramirez
+    / 117 meliton chaile / 218 felipe salea / 318 justiniano vazquez / 17 ciro
+    .alvarez / 118 angel pistan / 219 m
+- 26 h3 [prop] chaile
+    a el de san miguel a don / | cesar canepa villar, para el de olmos / a don
+    ceferino chaile y para el del pueblo de cerrillos a don doroteo neri.' /  /
+    - art. 3% comuniquese,
+- 32 h3 [prop] chaile
+    z; colon, samuel nasareno giampauli; san miguel, / alberto zerpa; olmos,
+    ceferino chaile; / la candelaria, jose m. saavedra, / mariano gudino. / j.
+    de p. /  / edicto de policia / s
+- 99 h4 [prop] chaile
+    al. / lamederd blarido segatativo de 'propiddad /  / bo /  / e- 18 de| y /
+    / letin /  / de lugas chaile: el senor juez, doctor / tulio eigueroa s ha
+    ordenado se cite por / 3v dias.en edic
+- 90 h2 [prev] teodolinda
+    alta, agosto 18 de 1909. / y vistos:—en la querella criminal / interpuesta
+    por dona teodolinda rodri­ / guez contra maria v. de tejerina por / injurias
+    graves, de la que /    / resul
+- 90 h2 [prop+prev] teodolinda
+    en direccion al buen pastor, pataudp en el petitorio, ,que la accion'ins-
+    saba. teodolinda .rodriguez por la / taurada es simpiementepor injurias.gra-
+    calle caseros y oyo q
+- 90 h2 [prev] teodolinda
+    iente.—r / miguel coca, fs. 2 dice: que es cierto su   / contenido, que no
+    conoce a teodolinda / rodriguez y le consta por haber oido / que le dijo
+    esas palabras «una puta, / hembr
+- 90 h3 [prop+prev] teodolinda
+     / corre a fs. 74'^igualmente al testigo / aurelio mendoza- por amistad:
+     intima / con teodolinda rodriguez,habiendo re / . soltado falsa segun
+     declaracion de. iqs /    / testigos fs.
+- 90 h2 [prop] teodolinda
+    iente. — / miguel coca, fs. 2 dice: que € es cierto sn / contenido, que no
+    conoce a teodolinda / rodriguez y le consta por haber oido / que le dijo
+    esas palabras «una puta, / hembr
+- 90 h2 [prop] teodolinda
+    ta, agosto 18 de 1909. /  / “y visros:—en la querella criminal / interpuesta
+    por dona teodolinda rodriguez- contra matia v. de tejerina por / injurias
+    graves, de la que /  / resulta:
+- 90 h2 [prop] teodolinda
+    direccion al buen pastor, pal / tando en el petitorio, que la accion
+    'ins-|saba'. teodolinda ¿rodriguez por la / taurada es simplemente por
+    injurias. gra- ¡calle caseros y oy
+- 105 h2 [prop+prev] isasmendi
+    ne­ / rales para 1910 en la'siguiente forma:. / capital / titulares—sres.
+    ricardo j,_ isasmendi,. / ciriaco garci a y jose davalos leguizamon. ... /
+    suplente—sr. ceferino velarde
+- 105 h3 [prop+prev] isasmendi
+    s. dermidio diez gomez, / • juan e,‘ nunez y jose lino vazquez. /
+    suplente—sr. jose isasmendi. / la vina . / (segunda seccion) /
+    titulares—sres. guillermo villa, eliseo / peralta y
+- 105 h3 [prev] isasmendi
+    o. /   laolinos / titulares—sres. abertano colina, anto. nio solaligue
+    yjosedavalos-isasmendi.    /   / suplente—sr. julio s. mariani.   / la poma
+    / titulares—sres. gualberto diaz,
+- 110 h4 [prev] isasmendi
+    a se hara al contado, / en el acto exigire el 10 ojo.como / sefir.  /      /
+    / n lopez isasmendi. / 410vdb,6 / . ±cuo1gos / por el presente se cita a los
+    que se / ¡ crean con derechos
+- 111 h4 [prop+prev] isasmendi
+     parte. ja finca / el carmen de los senores felix usandivaras y saturnino
+     sanchez isasmendi; / por el este, en parte esta ultima, finca y / y la
+     hacienda de angastaco de dona
+- 120 h3 [prev] isasmendi (FP conocido: mercaderias)
+    s, y de / papel adecuado; que reconoce-igualmente la carta de fs, 1 05
+    dirijida a isasmendi y cia pidiendole las mercaderias, / indicadas en la
+    denuncia, como igual­ / mente e
+- 120 h4 [prop+prev] isasmendi
+    suarez, / en donde puede consultarse el inven­ / tario de [ja imprenta.. ’ /
+    n. lopez isasmendi. / 4l0vdb3t / edietos / habiendose declarado abierto el
+    juicio / sucesorio del senor ma
+- 26 h4 [prev] isasmendi
+     domingo patrbii costas. / •ff^o.llnos / “senores: ave'rtano colina, jose
+     la­ / valos isasmendi, federico*3 austerlizt, / ap'tonino solatigue e
+     isidro m. cardo b a. /     / poma   / “
+- 30 h1 [prev] isasmendi
+     senores doctor robustiano patron costas,- doctor abraham / cornejo,
+     jlicardo- j. isasmendi y nestor; / patron costas, una pertenencia de la /
+     mina de oro y cobre, bajo la den
+- 30 h1 [prop+prev] isasmendi
+     los senores doctor robustiano patro costas, doctor abraham / cornejo,
+     ricardo j. isasmendi y nestor / patron costas, una pertenencia de la mi­ /
+     na de oro, ubicada en el luga
+- 30 h1 [prop+prev] isasmendi
+     senores doctor ro-’ / bustiano patron costas,’doctor abraham / cornejo,
+     ricardo j. isasmendi y nestor / patron costas; una pertenencia de la mi­ /
+     na de oro y cobre, bajo la de
+- 30 h2 [prop+prev] isasmendi
+    los senores doctor robustiano patron costas, doctor abi-ham / cornejo,
+    ricardo j. isasmendi y nestor / "patron ‘costas, una perten'en'ci’iv de la /
+    inina da cobre y oro, ubi'c
+- 30 h2 [prev] isasmendi
+    os senores: doctor robustiano patron costas, doctor abraham / cornejo,
+    ricardo j.'isasmendi y nestor / patron costas, una pertetiencia de lami­ /
+    na de cobre y oro, ubicada en
+- 30 h2 [prop+prev] isasmendi
+    ostas, en / •repr§sehtx(ii.o.ni.de-fflis; derechos y .de. los /
+    senores-‘ricardo j. isasmendi, nestor / ; patron costais ydo'ctor abraham
+    corne­ / jo, solicitandola .concesion d
+- 30 h2 [prev] isasmendi
+    es: doctor jrobustia.no patron costas, doctor xbraham ■ /    / cornejo-,
+    ricardo j. isasmendi y nestor / patron costas; una pertenencia de la mi­ /
+    na de cobre y oro, ubicada en
+- 45 h4 [prop+prev] isasmendi
+    robustiano patron costas, en su nombre y en / el de sus' socios senores
+    ricardo x isasmendi, doctor david -ovejero, abraham / cornejo y luis patron
+    .costas a s. s. / •con el d
+- 50 h4 [prev] isasmendi
+    ,ja suce­ / sion que se declara abierta’ por auto de / la fecha, de la
+    senora juana isasmendi / cortes para que durante treinta dias que / se
+    publicara el presente ocurran a tom
+- 53 h4 [prev] isasmendi
+     doctor alejandro bassanby' se-  / cretaria del suscrito ibs senores ricardo
+     / j. isasmendii y nestor patron costas co-   / mq propietarios de la finca
+     el porvenir; / ubicada
+- 54 h4 [prev] isasmendi
+     fondo 48 metros 36 eras. ’ ! / ugandivaras, por el senor ricardo ,ji m  /
+     alvarado / isasmendi, ambos reemplazantes,' com- zzlllyj  / martiliero /
+     prendidos en lalistajle cuarent
+- 56 h5 [prop+prev] isasmendi
+    do / 830 diego p. zavaleta / espana 456 / empleado / 34 / si / si / 963
+    choque juan / 831 lopez isasmendi nicolas / 20 de febrero 41 / id / 31 / si
+    / si / 964 galvan ismael / 832 surlin eliseo / casero
+- 57 h5 [prev] isasmendi
+    17 cabello francisco  /   / santa fe / albanil / 24 / si / no 1348 burgos
+    felipe / san i / 1218 isasmendi roman / guemes / sastre / 24 / si / no 1349
+    frejenal felipe / casej / 1219 alvarado raimundo
+- 57 h8 [prev] isasmendi
+    l-’tiuu / .....id                . -18- -siuu' / no / jlu4-3 / 1520 /
+    x'igutjiua uiaiiahu / isasmendi¿tose-b¿    /   / l/usurus / gaseros     /
+    comerciante / - id  / • / 3u / -27si / si / *31 / mo  / 'unes
+- 57 h8 [prop+prev] isasmendi
+    rdan luis / mitre / abastecedor / 23 / si no / la / labrador • / 28 / no /
+    no 1554 vega alejandro / isasmendi / jornalero / 32 / si / no / j 30 /
+    empleado / 21 / si / no 1555 mollinedo jose octavio / alvarado
+- 69 h4 [prev] isasmendi
+    del / plazo fijado, seran rematados por el mar­ / tiliero publico don
+    nicolas lopez isasmendi e* dia'lt de.octubre proximo —sal­ / ta, julio 2 de
+    lflo9.—ernesto arias—es­ / crib
+- 76 h1 [prev] isasmendi
+    ausa instaurada a / raiz de la denuncia.hecha a f. una, por / el senor jose
+    davales isasmendi, por / lesiones y robo a el inferidas contra los / senores
+    juan serra bernabe, sin
+- 76 h1 [prop+prev] isasmendi
+     en la calle ca­ / seros al oeste, / resulta: / 1°—que a f. 1 el senor jose
+     lava­ / los isasmendi denuncia que el’ dia 23 / de septiembre de 1905, como
+     a 'las / nueve de la. manana
+- 78 h3 [prop+prev] isasmendi
+    ario. / causa contra sebastian guaimas por / hurto ¿le ganado al senor ri­ /
+    cardo j.-isasmendi, / salta, julio 27 de 1909. / y vistos:—en la causa
+    criminal se;uida contra sebasti
+- 78 h3 [prop+prev] isasmendi
+    lvez existir mas robos / de animales, en salvaguarda de los in­ / tereses
+    del senor isasmendi, solicita se / hagan las averiguaciones del caso. /
+    26—que recibida la indagatoria
+- 78 h3 [prop+prev] isasmendi
+    como cinco anos el declarante estubo trabajando en la - hacienda de don /
+    ricardo isasmendi y que cuando termi­ / no su obligacion se vino a su casa y
+    / alli su padre sebastia
+- 78 h3 [prop+prev] isasmendi
+    guai­ / mas en su indagatoria confiesa de una. / vaca barrosa overa de don
+    ricardo* / isasmendi y otras dos, blanca y colora-, / da, no sabe de quienes
+    eran y en la epo­ / ca que
+- 78 h4 [prop+prev] isasmendi
+     tenia en su poder / varias prendas que habia recibido en / propiedad de la
+     familia isasmendi y / por el oeste con la calle publica que / gira hacia el
+     rio. / la venta esta ordena
+- 84 h1 [prev] isasmendi
+     isidoro_vazquez / lino 2a vazquez / carmen soto / julio p. nunez /
+     propietarios ■ / jose isasmendi / an'gel vargas / cesar b. dpzo / dermidio
+     diez gomez / distrito—“coronel toldes” /    /
+- 84 h3 [prop+prev] isasmendi
+    o / jose avila / 2a seccion—ia serie / luis belisario lopez angel morales /
+    saturnino s.isasmendi primitivo guanea / quintinrivero / jose fernandez /
+    moises romero /   ' propietarios / jo
+- 99 h4 [prev] isasmendi
+    or el nor­ / te, con “el luracatao1*, de propiedad de / los heredarosle don
+    fwcardo;isasmendi; / por el sud,- corf ios campire’de -“gualnn“ / y
+    “compuel“ de propiedad, ahora,, d
+- 110 h4 [prop] isasmendi
+    aza /  / linares / santiago m, loruz; /  / hemates /  / a a a a o a pa oro /
+    / por nieslas lopez isasmendi /  / judicia: /  / una maquina de imprenta
+    «marinont> /  / por dispusicion del sr juez de p
+- 110 h4 [prop] isasmendi
+    veota se hara al contado, /  / eu el acto exigire el 10 «o como /  / senr. >
+    : / n “lopmz isasmendi. /  / 4104db.6 /  / s aerrvaoealre arte sa anita ana
+    /  / ic oa . / foros /  / a e mr rm ha /  / por
+- 120 h2 [prop] isasmendi
+    l senor.adolfo garcia pinto como representante-de la razon social de esta
+    plaza isasmendi y cia. denunciando: que / a fines del mes de ¿enero del
+    corriente / ano recibieron
+- 120 h4 [prop] isasmendi
+    quese y dese al / oficial. o /  / santiago m. lobez, /  / a e ar es /  / k /
+    / por nicolas lonez isasmendi / judicial / — utiles y. maquinas de<imprenta
+    /  / el viernes 21 de dictembre a las 10 /
+- 26 h4 [prop] isasmendi
+    e y domingo patron costas. /  / molinos /  / "senores: avertano colina, jose
+    da-| / valos isasmendi, j'ederico austerlizt, /  / antonino solaligue e
+    isiiio m. cardoba. - galpon dino l
+- 30 h1 [prop] isasmendi
+    s senores doctor robustiano patron costas, doctor abraham. / cornejo,
+    ricardo: j. isasmendi y nestor: /  / mina de-oro y cobre, bajo la denomina:
+    / cion de - «constancia», ubica
+- 30 h1 [prop] isasmendi
+    os senores doctor robustiano. patro costas, doctor -abraham / cornejo,
+    ricardo j. isasmendi y nestor /  / tadora», conforme lo tienen solicitado en
+    /
+- 30 h2 [prop] isasmendi
+    senores: doe tor robustiano patron costas, doctor abraliam / -gornejo,
+    ricardo-j. isasmendi-y nestor: / -patron.costas, mapertenencia delumi«ha de
+    oro. y. cobtey ubieada -en
+- 30 h2 [prop] isasmendi
+    stas, doctor abraliam ' /  / o li /  / . . a /  / js" copia: - * /  / e s /
+    / cornejo; rie ardo j. isasmendi y nestor / patron costas; una pertenencia
+    de la mi[ma de cobre y oro, ubicada en
+- 30 h2 [prop] isasmendi
+    es: doctor ro: : / bustiano- patron costas, doctor abraham: / cornejo,
+    ricardo. j.. isasmendi y a nestor / patron costas; ima pertenencia de la so
+    / na de oro'y egbre; bajo la d
+- 50 h4 [prop] isasmendi
+    la suesion 'que se declara 'abierta por auto de * / la fecha, de la senoras
+    juana isasmendi cortes para que durante treinta dias que / se publicara el
+    presente ocurran a tom
+- 53 h4 [prop] isasmendi
+    doctor alejandro bassani,y! se-. / cretaria del suscrito los senores”
+    ricardo. / j.-isasmendii y nestor patron costas domo propietarios de la
+    finca. el. porvenir; / ubicada en
+- 54 h4 [prop] isasmendi
+    .. soga, siendolo a su vez el senor e elix / usandivaras, por el senor
+    ricardo de / isasmendi, ambos reemplazantes, ' comprendidos en la lista, de
+    cuarenta mayores / contribuy
+- 57 h5 [prop] isasmendi
+    ez andres / 1215 [carrizo ramon / 1216 [rueda agustin / 1217 [cabello
+    francisco / 1218 |isasmendi roman / 1219 ¡alvarado raimundo / 1220 [ruiz
+    rufino /  / 1221 ¡ruiz ponciano / 1222 [osan
+- 57 h8 [prop] isasmendi
+     / , abastecedor a abastecedor / jornalero / 0 pintor / b sastre / yo
+     empleado /  / zapatero /  / isasmendi-j ose-b7 / brazu florentin no | no
+     [1522 [aquino mariano / no+ no-1523 |arias jose /
+- 76 h1 [prop] isasmendi
+    ssani /  / — /  / causa. contra juan serra bernabe por /  / denuncia del
+    senor jose davalos isasmendi. /  / salta, diciembre 22 de 1908, /  / y
+    vistos; esta causa instaurada a / raiz de la de
+- 76 h2 [prop] isasmendi
+    %—esta comprobado que el senor / dia siguiente por el resto, que como di-
+    davalos isasmendi ha sido agredido y / ez minutos buscaron la cartera sin
+    €n-|herido por los senore
+- 84 h1 [prop] isasmendi
+    o / “sixto tbanez / jesus meriles / - angel m. tbanez /  / vina /  / je /
+    propietarios. * /  / jose isasmendi /  / serie | / suplentes / pedro
+    pastrana /  / benjamin, figueroa isidoro vazquez /  / lino 2*
+- 99 h4 [prop] isasmendi
+    de esta heredad / una traccion que colinda.al. norte con / terrenos de don
+    ricardo «isasmendi; al / 'sud.con' el camino de' campo santo; al / “este
+    terrenos de -la poblacion y a
+- 101 h3 [prop+prev] quintin
+    i:  / : ;  /    /   david gudino /   /     / .. e. s. ’   / juzgado ded
+    crimen   / causa contra quintina m. de apaza /    / por calumnia a nicanor
+    quinteros..    /        / salta, setiembre 2
+- 101 h3 [prop+prev] quintin
+    le dijo nada sobre ese docu­ / mento; el senor ramon d. san’ millan  /
+    expresa,gque quintina monteros de apa   / za, le manifesto al declarante,
+    que si  / padre .don-justinian
+- 101 h3 [prev] quintin
+    y 25, el primero no da / razon de su dicho y el segundo que na­ / da le ha
+    dicho la quintina m. de apaza. / hay que observar que al primero se le / ha
+    tomado su declaracion' s
+- 101 h4 [prop+prev] quintin
+    querellante los termi­ / nos* de su querella, se absuelve de culpa / y pena
+    a dona, quintina montero de / apaza, con. costas al demandante, re­ /
+    gulando los -honorarios ■ del
+- 106 h1 [prop+prev] quintin
+    las / cumbres altas de las serranias a colin­ / dar con la propiedad que fue
+    de dn, / quintin y nicolas arias, despues, de-los / apaza; que el agrimensor
+    expresa que / entre los
+- 28 h3 [prev] quintin
+     / suplentes:  / ... , t . / 1 ‘ pedro' 'rbjas;. valefib'.crtlz, sfa&iibl /
+     i"'ib'ayiez/quintin’ iiivbi;o',‘ isiuro' l'mo!rbi les.  / -  / •  / ' ■ •
+     / . /       •geicoio5i¿o¿faia5e / f
+- 31 h2 [prop+prev] quintin
+    el de sala.' isculla -a eloii / vicente- chinchilla, para ei de gasa /
+    grande a don quintin'gutierrez; y pa­ / ra. el de qolansuli a don juan cruz.
+    / ‘ arfe. 3° nombrase comis
+- 31 h2 [prop+prev] quintin
+    rero-de.griburu-a / don belisario sosa y subcomisario a don /   abdon
+    sai-apura y a quintin lamas, / para el de la cuesta grande a don eus­ /
+    taquio sarapura, para el de tncah
+- 84 h2 [prev] quintin
+     / ' ¿propietarios / martin gutierrez / tomas f. vargas / emilio aleman /
+     andres madrigal / quintin gutierrez / lilis lamas /  gataliiib poclaya' /
+     cecilio guzinah / zenon bautista / metan /
+- 84 h3 [prop+prev] quintin
+    serie / luis belisario lopez angel morales / saturnino s.isasmendi primitivo
+    guanea / quintinrivero / jose fernandez / moises romero /   ' propietarios /
+    jose miguelserrano / teofilo
+- 84 h4 [prop+prev] quintin
+    boletin oficial / •35,1. / - -- —felipe s. lopez  /   / quintin diaz /
+    federico guzman ■ / julio r. ansterlitz' / ambrosio. diaz / crisostomo
+    salgado / c
+- 84 h4 [prev] quintin
+    azarte   / simon acosta / alejandro f cornejo ernesto r. berra / miguel s.
+    tonino. / 3a / quintin romano / eduardo leal / r onofre'sanchez / serie /
+    pedro a. salinas / guillermo cabra! / se
+- 88 h3 [prev] quintin
+    tanislao / gomez, valeriano*'*arganaras, juan /      serrano, macedoni.o
+    cisne.ros, quintin /    romano, pedro.romano, adolfo diaz / samuel paz m -
+    torras, manuel nl-fva / rrn,
+- 101 h3 [prop] quintin
+    ta y 25, el primero no da / razon de:su dicho y el segundo que nadale ha
+    dicho la quintina: m. de apaza. / hay que observar que al primero se le: /
+    ha tomado su declaracion
+- 28 h3 [prop] quintin
+    cabezas, domingo villagran, / suplentes: “pedro” rojas; vdlenio «cruz, 8 esa
+    / lane quintin riveto :o, sia 0 -mor: / to les. o. /  / « havian- velazquez;
+    fuetndo “eaias;; . / «ruf
+- 84 h2 [prop] quintin
+     montellano /  / fanor sanchez. /  / juan r. herrera / angel f, cano -: /
+     clemente subelza /  / quintin gutierrez / luis lamas / catalino poclaya” /
+     cecilio guzman / zenon bautista: /  / metan /  / 1
+- 84 h4 [prop] quintin
+    ie / luis :b. arroyo / simeon moreno / amadeo, cabral /  / miguel $. torino.
+    . / “$2 gerie /  / quintin romano .. /  / eduardo leal /  / aniceto torino /
+    jose, l. barros : /  / segundo lorrosa / cesa
+- 88 h3 [prop] quintin
+    z, estanislao / gomez.” valeriano argaanaras, “juan' / serrano, macedonio
+    cisneros, quintin / romano, pedro, romano, adolf: diaz / samuel paz
+    m-torras. manuel niiva / rro, guitt
+- 110 h2 [prev] nogales
+    ­ / mas de eso la ha abandonado por com­ / pleto haciendo vida marital con
+    dona / ana nogales; que con motivo de eso, / cuando le hacia observaciones
+    la inju­ / riaba y estropea
+- 110 h2 [prev] nogales
+     vta. / ha comprobado igualmente, que el / demandada hace vida marital con
+     dona / ana nogales—ver fs. 15 a 17,19 vta. y / 20 yta sobre este punto,
+     como lo -ha / declarado la cam
+- 62 h5 [prop+prev] nogales
+    illermo gonza 137 nemecio quipildor' / 238 juan c. diaz / 37 jose cardozo /
+    138 angel nogales 239 franquilo torres / 38 segundo cordoba  / i 139 jose
+    antonio cruz / 240 benjamin c
+- 62 h7 [prev] nogales
+    amas / 113 juan reinaga. / 214 pedro ovando / 314 jose prado / 13 felipe
+    rios / 114 pablo nogales / 1 215 zenon molina / 315 victorino torres / 14
+    manuel aquino / 115 jose ibanez / 216 ra
+- 62 h7 [prev] nogales
+    fin gomez / 46 / elosario sarmiento / 147 octaviano acuna / 248 santiago
+    aban / 348 / pablo nogales / 47 manuel ogalvo  / 1 148 pedro marquiegue /
+    249 honorio valdez / 349 pedro valencia /
+- 62 h8 [prev] nogales
+    nio segovia / jose maria martinez / mariano maites / laureano cruz / delfin
+    gomez / pablo nogales / pedro valencia / jose urengles / daniel lopez /
+    benedicto cordoba / mauricio acosta / bru
+- 110 h2 [prop] nogales
+     ademas de eso la ha abandonado por completo haciendo vida marital con dona
+     / ana nogales; que con motivo de eso, / cuando le hacia observaciones la
+     injuriaba y estropeaba
+- 110 h2 [prop] nogales
+     7 vta. /  / ea comprobado igualmente, que / demandado hace vida marital con
+     dona / ana nogales—ver fs. 15 4 17,19 vta. y / 20.vta sobre este punto,
+     como lo-ha / declarado la cama
+- 52 h4 [prop] nogales
+    iguanas, - la estancia vieja y la estancia / de las viboras; al sud, el
+    arroyo de nogales, el fuerte, terrenos de los herederos / de don david
+    'sanmillan y de rosario jaur
+- 62 h7 [prop] nogales
+     / 66 ¡julio cesar / 47 laomstin vera /  / i-165 / pg /  / .4 113 ¡juan
+     reinaga. / i 114 |pablo nogales /  / 115 [jose tbanez /  / b 116 [rosario
+     caro /  / 117 [meliton chaile /  / i 118 ¡angel pista
+- 62 h7 [prop] nogales
+    ez /  / 345 |mariano maites /  / | 346 [laureano cruz / ¡ 347 [delfin gomez
+    /  / ¡ 348 [pablo nogales /  / 349 [pedro valencia /  / i 350 ¡jose urengles
+    /  / i- 351 daniel lopez . /  / ¡ 352 ¡bened
+- 62 h8 [prop] nogales
+     /  / ¡ 144 [manuel torino /  / g 145 [pascual arce. /  / ¡ 347 [delfin
+     gomez /  / ¡ 348 ¡pablo nogales /  / ¡y 349 [pedro valencia /  / i- 350
+     |jose urengles /  / y 351 .¡daniel lopez /  / 352 ¡bene
+- 35 h2 [prop+prev] el cajon
+    una hoja de / la puerta, y una vez que entro encontro / que del dinero que
+    tenia en el cajon del / mostrador le faltaba mas o menos la' su­ / ma de
+    treinta y dos pesos / ■ 2o—(¿n
+- 33 h3 [prev] manzano
+    rios, mi ceno elizondo; / timbo, san ramon y santa rosa, sr, ce­ / cilio
+    rodriguez; manzano, sr. felix fal­ / tan; cerro negro, sr. francisco tapia,
+    / rosario de lerma, febrer
+- 69 h4 [prev] manzano
+    o­ / samente exponen: que en el departamen­ / to del. rosario de lerma,
+    partido del / manzano, y finca de la senora delfina / humacata de lacci y en
+    el nacimiento / llamado de s
+- 87 h4 [prev] manzano
+    caseros y buenos ai­ / res, la finca «cerro del tirao», situa­ / da en el
+    partido .‘manzano, departa­ / mento del rosario de lerma, con li­ / mites:
+    norte, propiedad de los se
+- 33 h3 [prop] manzano
+    e timbo, san ramon y santa rosa, sr. cesa unio e o hal > * 29 |ejlio
+    rodriguez; manzano, sr. felix farber del pe se desi e fan; cerro negro, sr.
+    francisco tapia. / enana
+- 69 h4 [prop] manzano
+    io de lerma, partido del / 8 00 pl “-joge 'm. outes 9909 zenon arias,
+    eserctanig? manzano, y finca de la senora delfina /  / - s. 8 ? __
+    habiendose presentado el doctor carl
+- 87 h4 [prop] manzano
+     remate, pudiendo reclamas :u devolucion del importe de los /  / |da en el
+     partido "manzano, departamentodel rosario de lerma, con ti/luacion fiscal:
+     1,000 pesos. /  / por pae
+- 57 h6 [prev] lagunilla
+     / jjuiire / swiiu. / u.w / --- dx / ±lu irsui / 1 unes n.gusliu.  /   /
+     jecllt / 1261 / ruiz roque / lagunilla / empleado / 33 / si / no 1392
+     flores jesus  / '  /   / casen / 1262 sosa justino / id / id / 54 / si / n
+- 95 h4 [prev] lagunilla
+    cesion y 1 a montana de / los herederos-de, don ramon sanmillan; / al norte,
+    con la lagunilla de dona lucin­ / da qifircz y al oeste, con las higuerillas
+    / de losherederos de do
+- 95 h4 [prop] lagunilla
+    ocesion y la montana de / los herederos .de don ramon sanmillan; / al norte,
+    con la lagunilla de dona lucinda quiraz y al. oeste, con las hignenillas /
+    delos herederos de den
+- 108 h3 [prop+prev] betania
+    ro balcedo, de 25 anos de / edad, casado, jornalero, argentino, do­ /
+    miciliado. en betania, - departamento de / campo santo, acusado por
+    homicidio / en la persona de. jose ib
+- 108 h3 [prop+prev] betania
+    o., no" recordando la. hora / por haber estado ebrio, se encontraba / eh su
+    casa de betania, acompanado de / teodolfo arias, medardo arias, rosen­ / do
+    aguero, juan andrade, j
+- 43 h3 [prop+prev] betania
+    n apo­ / do, de 30 anos de edad, .soltero, jorna­ / lero, argentino,
+    domiciliado en betania. / departamento de campo santo, acusado / por
+    lesiones a-jose hoyos, jy /    /     / cons
+- 36 h3 [prev] las mesadas
+    scarate; tolombom, / maniiel gallo: quebrada loroguasi, pe­ / dro magno: la
+    laguna, las mesadas; / la bolsa, planchonef y quisca, alberto / ramirez; rio
+    colorado y alisar,- ‘ jose
+- 36 h3 [prop] las mesadas
+     ascarate; tolombom, / manuel gallo: quebrada loroguasi,; pedro magno: la
+     laguna, las mesadas. / la bolsa, planchonet y quisca, alberto / ramirez;
+     "rio colorado y alisar, * jose
+- 33 h3 [prev] entre rios
+    n, sr, hnrmenejildo diez; puca­ / ra 2° seccion, sr. mateo gandino;. san /
+    martin y entre rios, mi ceno elizondo; / timbo, san ramon y santa rosa, sr,
+    ce­ / cilio rodriguez; manz
+- 55 h4 [prop+prev] entre rios
+    235 / boletin oficial / probacion del cobro. de sueldos de los concursados,
+    entre rios entre florr / empleados de la administracion la cohs- .da y 20 de
+    febrero y por o
+- 59 h3 [prev] entre rios
+    'vilme», «viniaco», «losios» «las / ¡«lajas», «la vina», «calavera»,
+    ‘«fulares», / «entre rios», «potrero de *diaz», : «que-' / lirada- de
+    escoipe», «tipa!», «santa: ro­ / sa», y
+- 62 h2 [prev] entre rios
+    e esas for­ / malidades es suficiente para fundar su / nulidad.—fallos del
+    s. t. de entre rios / y o.tros mas que pueden verse en el libro, /
+    .indicado. / atento lo expuesto,—voto
+- 62 h2 [prop+prev] entre rios
+    iuoi, pagina 158 —igual doc­ / trina sustenta el fallo del superior tri­ /
+    bunal de entre rios'' que se registra en / el tomo 2o, pagina 319.—doctor
+    moritan. / y bien-nadie puede
+- 97 h1 [prev] entre rios
+     / ‘acequia denominada, del molino pertene­ / ciente a las fincas .«bella
+     vista» y «entre / rios», ubicadas en ni departamento de / chicoana, de
+     propiedad, la- primera, deldemand
+- 97 h1 [prev] entre rios
+    la / division del agua de la acequia del’mo­ / lino, de las fincas «bella
+    vista» y «entre / rios» en. dos, partes iguales, como * tam­ / bien el
+    reconocimiento de dominio exclu­ /
+- 33 h3 [prop] entre rios
+    o diez; pucases p puta 5 a 92 seccion, sr. mateo gandino; . san / : 79 |
+    martin y entre rios, miceno elizondo; / aa pta por ing ps se timbo, san
+    ramon y santa rosa, sr. cesa
+- 59 h3 [prop] entre rios
+    as», «la vina», «calavera», «pulares», cida por 'el senor napoleon
+    piedrabue-: / «entre rios», «potrero de «diaz», -«que- | da, la «cual,
+    debera extenderse por la. / suma, de
+- 62 h2 [prop] entre rios
+    e esas formalidadeses suficiente para fundar su / nuylidad.—pfallos del $,
+    'p. de entre rios /  / y otros mas que pueden verse en el libro. /  /
+    indicado. : , /  / . atento lo expuesto
+- 97 h1 [prop] entre rios
+    e la /  / acequia denominada. del molino perteneciente ¿las fincas «bella
+    vista» y «entre / rios», ubicadas en el departamento de / chicoana, de
+    propiedad, la primera, del: / deman
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — ACTORES (nombre completo o con inicial) (sin mirar)
+--------------------------------------------------------------------------------
+
+- 34 h4 [prev] teofilo reyes (2465) completo
+     provincia /     / decreta:.  /   /   / art. io nombrase para ocupar dicho /
+     cargo al senor teofilo reyes [hijo]. / art.,-2° el nombrado, recibira del
+     renundiante el archivo y libros pert
+- 34 h4 [prop] teofilo reyes (2465) completo
+     costado izquierdo /  / decreta: /  / art. 19 nombrase para ocupar dicho /
+     cargo al senor teofilo reyes [hijo]. del pecho. o / art. 2% el nombrado,
+     recibira del re-[- art 60 fs prohibid
+- 90 h2 [prop+prev] manuel patron (2514) completo
+    riguez, la tejerina je dijo al declafante que era ella a quien se
+    dirijia;—jose manuel patron y juan fran­ / cisco figueroa absuelven el
+    intefrogatario por haber oido y no fij
+- 106 h1 [prop+prev] dario arias (2553) completo
+    ling, cuya ope­ / racion correde fs. 58 a 79. / 2o que a fs. 107 se presenta
+    el dr. / dario arias pidiendo, en nombre de sus / mandantes, se desapruebe
+    el deslinde / en la parte pro
+- 23 h2 [prev] dario arias (2553) completo
+    do-frias, 8* carlos /   / aranda, 9o vicente tamayo, 10 juan jo­ / se
+    castellanos, 11 dario arias, 12 au­ / gusto f. torino, 13 mar tiu barrantes,
+    14 / virgilio figueroa, 15 francis
+- 26 h2 [prev] dario arias (2553) completo
+    a el documento de fs 3. / empero, se dice, por las,partes repre­ / sentadas
+    por don dario arias y procu­ / rador j. daniel mendez. que la prue­ / ba de
+    testigos en el caso «sub ju
+- 26 h3 [prev] dario arias (2553) completo
+    ano y rosa sarapura e inocencio catacata, representados / p’or los senores
+    doctor dario arias y pro­ / curador j. daniel mendez. / que igual cosa
+    acontece con los here­ / deros re
+- 26 h3 [prev] dario arias (2553) completo
+      / que consta que dona paulina catacata / de quipildor, representada por el
+      doctor / dario arias, voluntariamente ingresa / como dona felipa, en este
+      juicio,’ reco­ / nociendo el c
+- 59 h2 [prev] dario arias (2553) completo
+    os. autos. desglosese el poder ge­ / neral que corre af. 1 y entreguese al /
+    doctor dario arias, ’ dejandose constan-tanci'a en autos. ’  /      / ■  /
+    adrian f. cornejo. / ante mi—  /
+- 69 h2 [prop+prev] dario arias (2553) completo
+    aravia quien por / escrituracion; con .costas;—regulase 'el? / honorario del
+    doctor dario arias en la / suma de doscientos cincuenta pesos mo­ / neda
+    nacional. / repongase los sello
+- 77 h2 [prev] dario arias (2553) completo
+    no encontrar merito para exi­ / mir de ellaa, regulando los honorarios / del
+    doctor dario arias y procurador j / daniel mendez en las sumas de doscien­ /
+    tos y ochenta pesos m/n,
+- 84 h1 [prop+prev] dario arias (2553) completo
+    sco gallardo /   mariano junco / num. s4 / bafael sanmillan • abelardo lopez
+    / si serie / dario arias, / • santiago isella   /  jesus m..boj as  /
+    ernesto arias / guillermo marquiegui manue
+- 23 h2 [prop] dario arias (2553) completo
+    ardo: frias, 8*- carlos / aranda, 90 vicente tamayo, 10 juan jose
+    castellanos, 11 dario” arias, 12 angusto pf. torino, 13 martin barrantes, 14
+    / virgilio figueroa, 15 francisco
+- 26 h2 [prop] dario arias (2553) completo
+    era el documento de fs 3 /  / empero, se dice, por las partes pepresentadas
+    por don dario arias y procurador j. daniel mendez. que la prueba de testigos
+    en el caso «sub judice
+- 26 h3 [prop] dario arias (2553) completo
+    tano y rosa sarapura e inocencio catacata, representados / por los senores
+    doctor dario arias y procurador j. daniel mendez. /  / que igual cosa
+    acontece con los herederos repre
+- 26 h3 [prop] dario arias (2553) completo
+    que consta que dona paulina catacata, / de quipildor, representada por el.
+    doctor / dario arias, voluntariamente ingresa / como dona felipa, en este
+    juicio; reconociendo el cred
+- 59 h2 [prop] dario arias (2553) completo
+    los. autos, desglosese el poder general que corre:a £ 1 y entreguese al' /
+    doctof dario arias, dejandose constad= / tancia en autos. . / n apriaw e.
+    cornejo. /  / ante mi -— / camilo
+- 77 h2 [prop] dario arias (2553) completo
+    r no encontrar merito para eximir de ellas, regulando los honorarios / del
+    doctor dario arias y procurador j. / daniel mendez en las sumas de
+    doscientos y ochenta pesos mp, re
+- 84 h2 [prop] silvano murua (2675) completo
+    milo caceres . /  / carlos murua / juan chuichui /  / suplentes / lucas
+    molina / adolfo vidal / silvano murua / 'angel- fernandez /  / genaro molina
+    - jose manuel. aiaro / - truya / "propietarios “su
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — NÚMEROS ARRASTRADOS (sin mirar)
+--------------------------------------------------------------------------------
+
+- 57 h6 [prev] 1392
+    sliu.  /   / jecllt / 1261 / ruiz roque / lagunilla / empleado / 33 / si /
+    no 1392 flores jesus  / '  /   / casen / 1262 sosa justino / id / id / 54 /
+    si / no 1
+- 65 h4 [prop+prev] 2000
+    metro con cuatro lineas / rectas para formar el rectangulo de 2.000 /
+    hectareas. como quedan encerradas den­ / tro de-los limites e
+- 27 h4 [prop] 2000
+    te, jose m! / bernis: lo riega una acequia vecinal, /  / partido / -2000 /
+    veudev-—uuuna finca «arenales», / de velarde. base de venta p
+- 56 h4 [prop] 2000
+     barros y. / cia. la suma de dos mil pesos moneda / nacional ($ 2000) para
+     gastos de propaganda y publicaciones, debiendo insert
+- 52 h2 [prev] 2472
+    a, y no.del dominio o derecho de po­ / seer (articulos 2468 y 2472
+    del.c.,c.) . / 3o que alegando.de bien probado., la / parte dem
+- 94 h2 [prev] 2472
+    icia a'si mismo, concordan.do 'a disposicion del articulo ' 2472 y /
+    2470—vease leon wodon, tomo i, n. / 39, siendo ’el interdic
+- 52 h2 [prop] 2472
+    a porcion del agua |matare potest.. 'seer (articulos 2468 y 2472 del.c. cl.)
+    . / que corre por la acequia. yatasto, por que po
+- 94 h2 [prop] 2472
+     no ha producido” ninguna / ,do "ta disposicion .del articulo 2472 y | —que
+     de esta prueba resulta-?pso facto / 2470—vease. leon
+- 94 h1 [prop+prev] 2535
+    nstitucion y los / derechos, que establece el articulo 2502 / a 2535 y
+    concordantes del -c. civil, / siendo don lorenzo cazon quie
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — FÓRMULAS DE REEMPLAZO (sin mirar)
+--------------------------------------------------------------------------------
+
+- 102 h4 [prev] en reemplazo de
+    benjamin zorrilla, tomas / ¡juarez lizarraga y. ernesto lacrois. / art. 2°
+    nombrase en reemplazo del / primero y ultimo delos nombrados, se­ / nores
+    zorrilla y lacrois, a los senores /
+- 118 h4 [prop+prev] en reemplazo de
+     la ofi­ / cina del registro civil de san jose de. / orquera a don santiago
+     alvarez en / reemplazo de don moises saravia. / art. 20- el nombrado
+     recibira del sa­ / liente el archivo y d
+- 119 h4 [prop+prev] en reemplazo de
+    ro civil de la 2 sec­ /  cion del departamento de anta, a don /   ventura
+    sarmiento en reemplazo del sefior pablo e. saravia. / art. 2° el nombrado
+    recibira del’saliente el archivo
+- 50 h4 [prev] en reemplazo de
+    . 19 nombrase miembro de la re­ / ferida comision-municipal, al senor jose /
+    wierna en reemplazo del senor rossi; /   / art. 2o comuniquese, publiquese y
+    / dese al r. oficial. • / linares
+- 68 h4 [prev] en reemplazo de
+    ma y cerrillos a elejir / .un diputado.por cada uno de ellos a la / h.
+    legislatura, en reemplazo de los ce­ / santes. / art. 2o designase el dia
+    domingo ti / de julio proximo venidero p
+- 90 h3 [prev] en reemplazo de
+    1® nombrase enfermero' del de­ / partamento de policia, al senor antonio. /
+    acosta, en reemplazo de don luis zilli. / art. 2° comuniquese, publiquese y
+    / dese al r. oficial. .  /      /
+- 50 h4 [prop] en reemplazo de
+    rt. 19 nombrase miembro «de la referida comision municipal al senor jose /
+    wierna en reemplazo del senor rossi. /  / a /  / es copia—* /  / al-senor
+    juez de. paz del departamento. “> * ¡el
+- 68 h4 [prop] en reemplazo de
+    ma y cerrillos 4 elejir / un diputado por cada uno de ellos a la / he.
+    legislatura, en reemplazo delos cosantes. /  / art, 22 designase el dia
+    domingo 11 / de julio proximo venidero par
+- 90 h3 [prop] en reemplazo de
+    p. ejscano de la provincia. / decreta: / arts 1% nombrase enfermero ' del
+    deacosta, en reemplazo de don luis zili, / art, 22 comuniquese, publiquese y
+    / dese al r. oficial. a /  / : linar
+- 32 h2 [prev] vacante dejada
+    n zorrilla, / "wenceslao lozano," policarpo ruiz de los / llanos .y para
+    •llenar la vacante dejada / por el senor benjamin caucoto a don / antonio
+    lopez. / art. 2o comuniquese, publiqu
+- 48 h3 [prop+prev] vacante dejada
+    al senor comisario de la tri  / seccion don rosendo cullell y .para ocu-.  /
+    par la vacante dejada por este, al senor  / sub-comisario, don
+    tristan|3uarez. / .' art. 2° comuniques.e,
+- 49 h3 [prev] vacante dejada
+    scribiente de la misma oficina,*. / don modesto moreno. •. / art. 3o para
+    llenar la-vacante dejada, / por este ultimo, nombrase a don .fealtazar
+    echazu.  /      / art. 4o comuniquese,
+- 69 h3 [prop+prev] vacante dejada
+    al senor oficial inspector de. / policia, don carlos a. botelli y para ocu­
+    / parla vacante dejada por este, al se­ / nor meritorio del departamento de
+    polina'don diogenes e. moren
+- 32 h2 [prop] vacante dejada
+    njamin zorrilla, / wenceslao lozano, policarpo ruiz de los / llanos y
+    parallenar la vacante dejada / por el senor benjamin caucoto a don / antonio
+    lopez. /  / art, 2% comuniquese, publiq
+- 49 h3 [prop] vacante dejada
+    al escribiente de la misma oficina; / don modesto moreno. /  / art. 39-para
+    llenar la vacante dejada: / por este ultimo, nombrase a don.baltazar echazu.
+    /  / art, 4% comuniquese, publiqu
+- 48 h4 [prev] en su reemplazo
+    departamen­ / to de chieoana el senor emilio eigueroa y nombrase.
+    interinaiiienie en su / reemplazo, al senor francisco. dessens. / art.-2 / *
+    /  comuniquese, publiquese y / dese alr. ofi
+- 113 h3 [prop] en su reemplazo
+    civil de la 2% seccion del departamento de oran don reynerio cuello y /  /
+    nombrase en su reemplazo, al senor don jose pintado. o / art. 22 el nombrado
+    recibira del saliente el arch
+- 48 h4 [prop] en su reemplazo
+     del departamento de chicoana el senor emilio figueroa y nombrase
+     interinamenie en su / reemplazo, al senor francisco dessens. /  / a a a aa
+     aaa aa a a aa aaa aaa aaa aaa a a a —_— /
+
+Apellidos sueltos (resultados; agrupar por contexto en el CSV y filtrar
+homónimos): aleman 113, alvarez 54, arevalo 1, arias 973, castillo 39, chocobar
+17, daher 5, delgado 36, flores 132, godoy 1, guerrero 18, guerrero 18, heras 4,
+lopez 820, magno 5, medrano 20, mejias 1, mercado 27, murua 5, nunez 76, oliva
+4, patron 83, prieto 1, puca 7, regis 31, reyes 49, sarapura 31, saravia 453,
+sivila 1, sosa 141, sosa 141, suarez 55, tapia 36, vega 55
+
+--------------------------------------------------------------------------------
+E.2 · DESTINOS NOMBRADOS EN EL CUERPO (§4.7)
+--------------------------------------------------------------------------------
+
+  comisaria | art. | 97/3
+  comisaria | auxiliar de policia | 37/2
+  comisaria | bajo de inventario. | 57/3
+  comisaria | bajo deinventario. | 57/3
+  comisaria | bajo inventario | 50/3
+  comisaria | bajo inyentarioj | 50/3
+  comisaria | c. de limay | 104/4
+  comisaria | cerrillos | 91/2
+  comisaria | cesario designar la | 104/4
+  comisaria | con el | 92/2
+  comisaria | con el sueldo | 116/3
+  comisaria | de | 34/4
+  comisaria | del partido de | 74/4
+  comisaria | depar | 115/3
+  comisaria | depari amento de | 93/4
+  comisaria | departamento de catayate | 115/3
+  comisaria | departamento de metan | 93/4
+  comisaria | departamento de santa | 116/3
+  comisaria | do cerrillos | 91/2
+  comisaria | el pueblo de | 90/3
+  comisaria | general | 78/2
+  comisaria | general giiemes y | 117/3
+  comisaria | general guemes y | 117/3
+  comisaria | investiga | 94/3
+  comisaria | investigaciones de la | 94/3
+  comisaria | investigaciones y los | 55/4
+  comisaria | la | 104/2 78/2
+  comisaria | la merced. | 116/4
+  comisaria | la merced. . | 116/4
+  comisaria | la seccion don | 30/3
+  comisaria | la seccion donde | 30/3
+  comisaria | municipal | 33/2 33/3
+  comisaria | partido del algarrobal | 48/3
+  comisaria | por don | 96/3
+  comisaria | queda reducido a | 117/3
+  comisaria | refe | 97/4
+  comisaria | referido distrito | 104/4
+  comisaria | referido. distrito | 104/4
+  comisaria | respectiva | 103/2
+  comisaria | s auxiliares | 26/3
+  comisaria | s de | 29/2
+  comisaria | s de campana | 93/3
+  comisaria | s de campana. | 93/3
+  comisaria | s de par | 25/3
+  comisaria | s de partido | 27/3 29/2 31/1 34/3 77/4
+  comisaria | s de partiflo | 27/3
+  comisaria | s de parves | 25/3
+  comisaria | s de policia | 44/3 80/3
+  comisaria | s de seccion | 66/3
+  comisaria | s. | 93/4
+  comisaria | s. de partido | 27/3
+  comisaria | se tomen | 120/2
+  comisaria | servicio de | 71/1
+  comisaria | y por la | 93/3
+  comision municipal | a los senores | 99/3
+  comision municipal | al senor abelar | 36/3
+  comision municipal | al senor augusto | 58/4
+  comision municipal | al senor augusttiregis | 58/4
+  comision municipal | al senor jose | 50/4
+  comision municipal | al senor maxi | 57/3
+  comision municipal | al senor maxis | 57/3
+  comision municipal | al senor odi | 102/4
+  comision municipal | al senor odilon | 102/4
+  comision municipal | ce | 97/4
+  comision municipal | cerrillos | 97/4
+  comision municipal | d lenoras | 36/4
+  comision municipal | de | 102/4 50/4
+  comision municipal | de .ja candelaria | 57/4
+  comision municipal | de .la candelaria | 57/4
+  comision municipal | del | 23/4 48/4
+  comision municipal | del departamento de | 32/2
+  comision municipal | del distrito del | 99/3
+  comision municipal | del referido de | 82/3
+  comision municipal | depar | 37/2 66/3
+  comision municipal | deparlamento o distrito | 77/4
+  comision municipal | departa | 29/2 35/3 48/3 51/2
+  comision municipal | departacamilo paqillo | 29/2
+  comision municipal | departamento | 51/3
+  comision municipal | departamento de | 36/3 38/4 53/4
+  comision municipal | departamento de anta | 51/2
+  comision municipal | departamento de la | 33/2 36/3 37/1 37/2
+  comision municipal | departamento de san | 66/3
+  comision municipal | departamento del | 57/3
+  comision municipal | distri | 34/3
+  comision municipal | distrito de la | 34/3
+  comision municipal | emeterio rodas. | 112/3
+  comision municipal | esa localidad | 74/4
+  comision municipal | l | 36/3
+  comision municipal | mismo | 23/4 27/3 48/3 48/4
+  comision municipal | nom | 88/3
+  comision municipal | nombrada | 88/3
+  comision municipal | nomtucion provincial | 88/3
+  comision municipal | que pre | 33/2
+  comision municipal | que pretivo | 33/2
+  comision municipal | referido departamento | 70/4
+  comision municipal | referido departamento a | 32/2
+  comision municipal | ren | 40/2
+  comision municipal | rendi | 37/2
+  comision municipal | rendira cuenta fiel | 40/2
+  comision municipal | y | 35/3
+  comision municipal | y el primero | 34/3 47/4
+  comision municipal | y los propietarios | 37/3
+  comuna | les co | 88/2
+  comuna | les co ipleti | 88/2
+  comuna | les que carezcan | 88/3
+  comuna | les y en | 81/4
+  comuna | les y policiales | 37/1
+  comuna | les yen primei | 81/4
+  jueces de paz | departamento de | 23/4
+  jueces de paz | en ambas localidades. | 33/3
+  jueces de paz | guachi.pas | 80/3
+  jueces de paz | guachipas | 80/3
+  jueces de paz | los de | 80/3
+  jueces de paz | los dedesde la. | 80/3
+  jueces de paz | propietario y suplente | 32/2 35/3
+  jueces de paz | propietarios y | 29/2
+  jueces de paz | propietarios yt | 29/2
+  jueces de paz | que deben funcio | 35/3
+  jueces de paz | que deben funcionar | 35/3 51/2
+  jueces de paz | que deben. | 48/3
+  jueces de paz | que deben. funcionar | 42/3
+  jueces de paz | ya nom | 59/3
+  juez de paz | autorizado | 69/1
+  juez de paz | auxiliar de aquel | 65/4
+  juez de paz | chicoana. vende | 98/4
+  juez de paz | comisionado para su | 65/1
+  juez de paz | con | 58/1
+  juez de paz | de | 115/4
+  juez de paz | de la | 103/3 27/4
+  juez de paz | de la ia | 27/4
+  juez de paz | departamental de chicoama | 107/4
+  juez de paz | departamental de chicoana | 107/4
+  juez de paz | departamento | 50/4 62/4 77/4
+  juez de paz | departamento de | 36/3
+  juez de paz | departamento. | 77/4
+  juez de paz | don balbin diaz | 117/2
+  juez de paz | don balbin diaz. | 117/2
+  juez de paz | don balbina diaz. | 117/2
+  juez de paz | eetrado doctor francisco | 86/4
+  juez de paz | el p | 36/3
+  juez de paz | es copia fiel | 62/4
+  juez de paz | este ultimo | 80/3
+  juez de paz | guachipas. | 62/1
+  juez de paz | habiendose aceptado en | 36/3
+  juez de paz | inferior | 96/2
+  juez de paz | jose figueroa tbrino | 62/4
+  juez de paz | jose figueroa torino | 62/4
+  juez de paz | la | 103/3
+  juez de paz | la locali | 103/4
+  juez de paz | la vina venia | 70/2
+  juez de paz | le | 117/3
+  juez de paz | leirnor | 120/4
+  juez de paz | letra | 117/3
+  juez de paz | letrado con fecha | 42/4
+  juez de paz | letrado de fe | 40/1
+  juez de paz | letrado de fecha | 40/1
+  juez de paz | letrado doctor francisco | 66/4 77/4
+  juez de paz | letrado doctor francisen | 66/4
+  juez de paz | letrado dr. erancisco | 110/4
+  juez de paz | letrado dr. francisco | 110/4
+  juez de paz | letrado para el | 117/3
+  juez de paz | letrado y | 94/2
+  juez de paz | letrado y en | 117/3
+  juez de paz | oran | 58/1 64/4
+  juez de paz | oran es valida | 111/1
+  juez de paz | oran. | 58/1
+  juez de paz | por ricardo lopez | 119/4
+  juez de paz | pro | 23/4 38/4 51/3 53/4
+  juez de paz | propie | 33/3 34/3 35/3 36/3 36/4 37/2 37/3 97/4
+  juez de paz | propietario de la | 35/3
+  juez de paz | propietario del citado | 38/4
+  juez de paz | propietario del departamen | 36/3
+  juez de paz | propietario del distrito | 97/4
+  juez de paz | propietario del referido | 37/2 47/4
+  juez de paz | propietario y suplente | 33/3
+  juez de paz | pueblo de | 97/2
+  juez de paz | pueblo de . | 97/2
+  juez de paz | que ordenara | 34/1
+  juez de paz | que sus | 62/4
+  juez de paz | respectivo | 77/3
+  juez de paz | rosario | 113/3
+  juez de paz | rosario de | 113/3
+  juez de paz | rosario de lerma | 113/3
+  juez de paz | rosario de. | 113/3
+  juez de paz | rosariq | 113/3
+  juez de paz | rpspectiw | 77/3
+  juez de paz | san | 91/4
+  juez de paz | su | 103/4 27/3 37/3 48/3 48/4 80/3
+  juez de paz | suplen | 48/3 48/4 52/4 74/4
+  juez de paz | suplenie del departamento | 74/4
+  juez de paz | suplente | 27/3
+  juez de paz | suplente de la | 48/3 80/3
+  juez de paz | suplente del citado | 48/4
+  juez de paz | suplente del departamen | 74/4
+  juez de paz | suplente del departamento | 37/3 48/4
+  juez de paz | suplente del expresado | 52/4
+  juez de paz | suplente del referido | 37/3 48/4 74/4 80/3
+  juez de paz | suplente dela | 103/4
+  juez de paz | suplente vel departamento. | 37/3
+  juez de paz | suplente. | 102/4
+  juez de paz | tra | 117/2
+  juzgado de paz | a | 46/3
+  juzgado de paz | abarca. | 80/3
+  juzgado de paz | al constituir el | 80/3
+  juzgado de paz | carril | 36/2
+  juzgado de paz | de | 80/3 85/4
+  juzgado de paz | departamento de metan. | 66/4
+  juzgado de paz | dis | 62/4
+  juzgado de paz | distrito de la | 62/4
+  juzgado de paz | esta | 85/3 85/4
+  juzgado de paz | la | 46/3 85/3
+  juzgado de paz | la se | 53/3
+  juzgado de paz | la segunda seccion | 53/3 53/4
+  juzgado de paz | la segunda seccion. | 53/4
+  juzgado de paz | letrad.q | 118/3
+  juzgado de paz | letrado | 102/2 109/2 112/3 118/3 119/3 120/3 36/2 41/1 42/2
+  43/3 48/3
+  juzgado de paz | letrado . a | 118/4
+  juzgado de paz | letrado a | 118/4 46/4
+  juzgado de paz | letrado a cargo | 72/4
+  juzgado de paz | letrado demandando a | 40/1
+  juzgado de paz | letrado don auemsto | 118/4
+  juzgado de paz | letrado don augusto | 118/4
+  juzgado de paz | letrado y secretaria | 41/3
+  juzgado de paz | letrado. | 43/3 85/2
+  juzgado de paz | letradq . | 119/3
+  juzgado de paz | partido de alema | 57/3
+  juzgado de paz | partido de alemania | 57/3
+  juzgado de paz | propietario del distrito | 62/4
+  juzgado de paz | propietario del.distrjtp | 62/4
+  juzgado de paz | qel partido donde | 40/3
+  juzgado de paz | san jose de | 69/4 72/4
+  juzgado de paz | san jose. de | 69/4
+  juzgado de paz | y cuyo tenor | 69/4
+  municipalidad | carece del deposito | 38/3
+  municipalidad | cesante. | 88/3
+  municipalidad | como los particulares | 77/4
+  municipalidad | contratara | 94/4
+  municipalidad | del | 25/3
+  municipalidad | departa | 115/4
+  municipalidad | departamen | 109/4
+  municipalidad | departamento de | 42/4
+  municipalidad | departamento de anta | 109/4
+  municipalidad | departamento de metan. | 115/4
+  municipalidad | eno | 42/4
+  municipalidad | es | 102/4 79/4 88/3 93/4
+  municipalidad | es aludidas | 102/4
+  municipalidad | es autonomas | 88/3
+  municipalidad | es de los | 33/3
+  municipalidad | es no obraran | 24/3
+  municipalidad | es y particu | 87/3
+  municipalidad | es y. las. | 88/2
+  municipalidad | es ys las | 88/2
+  municipalidad | l .departamento | 42/4
+  municipalidad | l. mismo distri | 88/3
+  municipalidad | la ca | 104/4
+  municipalidad | la capital procedera | 104/4
+  municipalidad | la capital quedando | 94/3
+  municipalidad | mismo | 80/3
+  municipalidad | mismo distriz | 88/3
+  municipalidad | respectiva | 33/3
+  municipalidad | respectiva como la | 103/3
+  municipalidad | y | 34/4
+  municipalidad | y en las | 32/3
+  municipalidad | y enlas horas | 33/4
+  oficina | a don in | 115/3
+  oficina | al senor j | 26/3
+  oficina | al senor j. | 26/3
+  oficina | archivo general don | 115/3
+  oficina | bajo | 105/2
+  oficina | bajo .de inventario. | 116/3
+  oficina | bajo de | 34/4
+  oficina | bajo de inventario | 38/4
+  oficina | bajo de inventario. | 118/4 119/4 26/3 38/4 40/3
+  oficina | bajo de inventario.art. | 118/4
+  oficina | central de registro | 77/4
+  oficina | de | 40/3 92/2
+  oficina | de inspeccion de | 67/4 77/4 79/4 80/4
+  oficina | de un ayudante | 85/4
+  oficina | defensa saditaria y | 92/2
+  oficina | del | 106/3 23/4
+  oficina | del juzgado a | 90/2
+  oficina | del juzgado a. | 90/2
+  oficina | del registro civil | 91/3
+  oficina | dispec | 83/4
+  oficina | distrito n | 106/3
+  oficina | el | 99/3
+  oficina | el proyecto | 72/4
+  oficina | inspec | 76/4 83/4
+  oficina | inspeccion | 107/4 95/4 96/4 98/4
+  oficina | inspeccion de | 116/4 76/4 77/4 79/4 80/4 93/4 98/4
+  oficina | inspeccion de obras | 107/4 116/4 67/4 76/4 89/4 90/4 95/4 96/4
+  oficina | inspeccion de. | 98/4
+  oficina | inspeccion de. obras | 107/4
+  oficina | inspeccion obras pu | 89/4 90/4
+  oficina | inspeccion obras publicas | 90/4
+  oficina | inspeccion. | 98/4
+  oficina | inspeccion.de obras public | 107/4
+  oficina | jrpgistro civil | 48/3
+  oficina | l | 108/3 40/3
+  oficina | l i | 115/3
+  oficina | l r | 23/4
+  oficina | l. registro civil | 116/3
+  oficina | la de | 92/2
+  oficina | la defensa sanitaria | 92/2
+  oficina | las ope | 64/2
+  oficina | las opebia galvan | 64/2
+  oficina | nacional de obras | 54/3
+  oficina | por | 106/4
+  oficina | por el | 44/4
+  oficina | por el ter | 42/4
+  oficina | por el termi | 49/4
+  oficina | por el termine | 75/4
+  oficina | por el termino | 118/4 46/4 49/4 75/4 88/4
+  oficina | por ocho | 73/4
+  oficina | por ocho dias | 73/4
+  oficina | por. el termino | 66/4
+  oficina | que se abonara | 59/3
+  oficina | ramo. . | 47/1
+  oficina | re | 104/4
+  oficina | registro | 105/2 108/3 113/3 116/3 120/1 23/4 34/3 89/4
+  oficina | registro ci | 26/3 30/3 86/4
+  oficina | registro civil | 104/4 116/3 119/4 23/4 48/3 89/4
+  oficina | registro civil de | 113/3 118/4 119/4 26/3 30/3 80/3 86/4 89/4
+  oficina | registro civil del. | 116/3
+  oficina | registro civil dela | 59/3
+  oficina | registro civil que | 59/3
+  oficina | registro civil. de | 86/4
+  oficina | registro sobre las | 68/1
+  oficina | registro. | 116/3 59/3
+  oficina | registro. civil del | 105/2
+  oficina | rejistro | 38/4 40/3
+  oficina | rejistro civil de | 40/3
+  oficina | rejistro. civil | 38/4
+  oficina | rez | 67/4
+  oficina | s | 79/4
+  oficina | s de | 86/4
+  oficina | s de la | 39/3 99/1
+  oficina | s del distinto | 97/3
+  oficina | s del distrito. | 97/3
+  oficina | s del mencionado | 92/4
+  oficina | s del regis | 118/4
+  oficina | s del supe | 100/3
+  oficina | s del superior | 100/3 106/3
+  oficina | s del superive | 106/3
+  oficina | s del. registro | 119/4
+  oficina | s judiciales | 107/4 54/1 62/1 66/1 67/1 71/1 88/1 90/4
+  oficina | s judiciales d | 112/4
+  oficina | s judiciales o | 104/4 105/4 109/3 113/4 29/1 30/1 31/1 32/1 33/1
+  35/1 37/1 3
+  oficina | s judiciales u | 108/4 38/1
+  oficina | s publicas de | 106/3
+  oficina | s tecnicas del | 79/4
+  oficina | s tendran su | 59/3
+  oficina | s tendran su. | 59/3
+  oficina | s terreno en | 55/4
+  oficina | s. | 104/4
+  oficina | s.judiciales | 53/1
+  oficina | sanidad | 92/2
+  oficina | topografica | 103/4
+  oficina | y su caracter | 117/3
+  receptor de rentas | de. la primera | 93/3
+  receptor de rentas | depar | 58/4
+  receptor de rentas | departamen | 91/3
+  receptor de rentas | departamento | 59/3 90/4
+  receptor de rentas | departamento de | 102/3 41/3
+  receptor de rentas | departamento de campo | 91/3
+  receptor de rentas | departamento de conforme | 51/3
+  receptor de rentas | departamento del conforme | 51/3
+  receptor de rentas | la primera sec | 93/3
+  receptor de rentas | la primera see | 51/3
+  registro civil | chicoana y la | 59/3
+  registro civil | corresponden a la | 59/3
+  registro civil | del departamento de | 119/4
+  registro civil | departa | 91/3
+  registro civil | distrito de. | 34/4
+  registro civil | la | 119/4
+  registro civil | la capi | 80/3
+  registro civil | la capital | 80/3
+  registro civil | san jose de. | 118/4
+  registro civil | y archivese los | 29/2
+  registro civil | y de la | 59/3
+
+--------------------------------------------------------------------------------
+E.1 · DUPLICACIÓN Y TINTA
+--------------------------------------------------------------------------------
+
+Pares dhash ≤ 16 (tapas incluidas): 0
+Hojas con tinta < 5 % (mirar; < 0,5 % = blanco): 62/6 4.05%
+
+--------------------------------------------------------------------------------
+LISTA DE TRABAJO PARA COMPLETAR EL INFORME (lo que el script no hace)
+--------------------------------------------------------------------------------
+
+1. Confirmar la columna perdida en una hoja (repr del renglón + imagen).
+2. Mirar cada recorte de §A y de §B; transcribir desde la imagen.
+3. Mirar enteras las hojas a ojos y las de tinta < 5 %.
+4. Recalcular a mano balances y listas con total (buscar «balance», «total»).
+5. Mirar las discrepancias sumario/cuerpo y los pares de numeración.
+6. Redactar §A, §B, §E y §F con la rúbrica.

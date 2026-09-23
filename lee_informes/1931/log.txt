@@ -1,0 +1,8 @@
+2026-09-22 23:21:53 1931: 51 archivos. Etapa 1: extracción.
+2026-09-22 23:21:57   extraídos 25/51
+2026-09-22 23:22:02   extraídos 50/51
+2026-09-22 23:22:02 1931: capa previa util en 1319/1321 hojas (100 %); se ocrizan 2.
+2026-09-22 23:22:02 1931: Etapa 2: OCR de 2 hojas con 6 procesos.
+2026-09-22 23:22:04 1931: Etapa 3-5: búsquedas y controles.
+2026-09-22 23:25:18 1931: Etapa 6: dhash, tinta y recortes.
+2026-09-22 23:25:20 1931: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1931\BO-Salta-1931_la-caldera_PRE-INFORME-LEE_2026-09-22.txt

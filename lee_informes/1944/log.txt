@@ -1,0 +1,11 @@
+2026-09-22 18:41:51 1944: 148 archivos. Etapa 1: extracción.
+2026-09-22 18:41:58   extraídos 25/148
+2026-09-22 18:42:14   extraídos 50/148
+2026-09-22 18:42:16   extraídos 75/148
+2026-09-22 18:42:18   extraídos 100/148
+2026-09-22 18:42:21   extraídos 125/148
+2026-09-22 18:42:25 1944: capa previa util en 2375/2400 hojas (99 %); se ocrizan 25.
+2026-09-22 18:42:25 1944: Etapa 2: OCR de 25 hojas con 6 procesos.
+2026-09-22 18:42:42 1944: Etapa 3-5: búsquedas y controles.
+2026-09-22 18:46:29 1944: Etapa 6: dhash, tinta y recortes.
+2026-09-22 18:46:34 1944: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1944\BO-Salta-1944_la-caldera_PRE-INFORME-LEE_2026-09-22.txt

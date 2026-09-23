@@ -1,0 +1,23 @@
+2026-09-22 18:47:15 1946: 280 archivos. Etapa 1: extracción.
+2026-09-22 19:10:11 1946: 280 archivos. Etapa 1: extracción.
+2026-09-22 19:10:11   extraídos 25/280
+2026-09-22 19:10:15   extraídos 50/280
+2026-09-22 19:10:24   extraídos 75/280
+2026-09-22 19:10:30   extraídos 100/280
+2026-09-22 19:10:38   extraídos 125/280
+2026-09-22 19:10:45   extraídos 150/280
+2026-09-22 19:10:52   extraídos 175/280
+2026-09-22 19:10:59   extraídos 200/280
+2026-09-22 19:11:06   extraídos 225/280
+2026-09-22 19:11:13   extraídos 250/280
+2026-09-22 19:11:20   extraídos 275/280
+2026-09-22 19:11:21 1946: capa previa util en 3662/3912 hojas (94 %); se ocrizan 250.
+2026-09-22 19:11:21 1946: Etapa 2: OCR de 250 hojas con 6 procesos.
+2026-09-22 19:12:00   OCR 50/250; ETA 3 min
+2026-09-22 19:12:39   OCR 100/250; ETA 2 min
+2026-09-22 19:13:18   OCR 150/250; ETA 1 min
+2026-09-22 19:14:06   OCR 200/250; ETA 1 min
+2026-09-22 19:14:48   OCR 250/250; ETA 0 min
+2026-09-22 19:14:48 1946: Etapa 3-5: búsquedas y controles.
+2026-09-22 19:26:58 1946: Etapa 6: dhash, tinta y recortes.
+2026-09-22 19:28:26 1946: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1946\BO-Salta-1946_la-caldera_PRE-INFORME-LEE_2026-09-22.txt

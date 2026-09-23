@@ -1,0 +1,10 @@
+2026-09-22 22:51:46 1915: 49 archivos. Etapa 1: extracción.
+2026-09-22 22:52:05   extraídos 25/49
+2026-09-22 22:52:21 1915: capa previa util en 19/195 hojas (10 %); se ocrizan 176.
+2026-09-22 22:52:21 1915: Etapa 2: OCR de 176 hojas con 6 procesos.
+2026-09-22 22:53:12   OCR 50/176; ETA 2 min
+2026-09-22 22:53:56   OCR 100/176; ETA 1 min
+2026-09-22 22:54:40   OCR 150/176; ETA 0 min
+2026-09-22 22:55:09 1915: Etapa 3-5: búsquedas y controles.
+2026-09-22 22:55:55 1915: Etapa 6: dhash, tinta y recortes.
+2026-09-22 22:57:03 1915: listo -> C:\Users\edudi\OneDrive\Documentos\Autismo\00  - LA CALDERA\boletines\lee_informes\1915\BO-Salta-1915_la-caldera_PRE-INFORME-LEE_2026-09-22.txt

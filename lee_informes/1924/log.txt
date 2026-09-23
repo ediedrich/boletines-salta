@@ -1,0 +1,7 @@
+2026-09-22 23:07:44 1924: 52 archivos. Etapa 1: extracción.
+2026-09-22 23:07:47   extraídos 25/52
+2026-09-22 23:07:51   extraídos 50/52
+2026-09-22 23:07:52 1924: capa previa util en 781/792 hojas (99 %); se ocrizan 11.
+2026-09-22 23:07:52 1924: Etapa 2: OCR de 11 hojas con 6 procesos.
+2026-09-22 23:07:58 1924: Etapa 3-5: búsquedas y controles.
+2026-09-22 23:09:31 1924: Etapa 6: dhash, tinta y recortes.

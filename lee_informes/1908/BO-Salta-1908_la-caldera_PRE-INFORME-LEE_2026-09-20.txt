@@ -1,0 +1,641 @@
+================================================================================
+PRE-INFORME AUTOMÁTICO LEE (rúbrica v11) — Boletín Oficial de Salta, 1908
+Generado por lee_auto.py el 20/09/2026 09:47.
+ATENCIÓN: nada de este archivo se miró con los ojos. Es la parte mecánica del
+barrido; §A y §B definitivos requieren mirar los recortes y las hojas listadas.
+================================================================================
+
+--------------------------------------------------------------------------------
+§0 · INVENTARIO Y CONTROLES
+--------------------------------------------------------------------------------
+
+Archivos: 22 ({'pdf': 22}); hojas: 103.
+Marca de corte U+0002 en el texto previo: ninguna.
+Columna perdida: NO se verifica automáticamente. Hay que confirmar un renglón
+cortado sobre la imagen (§2.3.3); el OCR propio se corrió igual sobre todo.
+
+Tapas (número, fecha, día, páginas declaradas / presentes):
+             1  N°            ¿fecha?          ?  None/4  
+            10  N°            ¿fecha?          ?  None/7  
+            11  N°            ¿fecha?          ?  None/4  
+            12  N°            ¿fecha?          ?  None/4  
+            13  N°            ¿fecha?          ?  None/4  
+            14  N°   1908     ¿fecha?          ?  None/4  
+            15  N°            ¿fecha?          ?  None/4  
+            16  N°   1808     ¿fecha?          ?  None/4  
+            17  N°            ¿fecha?          ?  None/4  
+            18  N°            ¿fecha?          ?  None/4  
+            19  N°   2272     ¿fecha?          ?  None/4  
+             2  N°            ¿fecha?          ?  None/4  
+            20  N°            ¿fecha?          ?  None/4  
+            21  N°            ¿fecha?          ?  None/5  
+            22  N°            ¿fecha?          ?  None/4  
+             3  N°   1908     ¿fecha?          ?  None/4  
+             4  N°            ¿fecha?          ?  None/4  
+             5  N°            ¿fecha?          ?  None/6  
+             6  N°            ¿fecha?          ?  None/5  
+             7  N°            ¿fecha?          ?  None/7  
+             8  N°            ¿fecha?          ?  None/9  
+             9  N°   1908     ¿fecha?          ?  None/4  
+
+Cotejo sumario/cuerpo (sumario del previo; cuerpo = previo sin sumario +
+propio):
+  discrepancias: 0 (mirar en la imagen; suelen ser ruido de dígitos)
+
+--------------------------------------------------------------------------------
+§1 · CONFIANZA DEL OCR PROPIO (tesseract, psm 3)
+--------------------------------------------------------------------------------
+
+Media: 77.4; publicables 0, a verificar 82, a ojos 21.
+Hojas a ojos (mirarlas enteras, §4.8): 10 h2, 10 h4, 16 h1, 19 h2, 19 h4, 20 h1,
+20 h2, 20 h3, 20 h4, 22 h1, 22 h2, 22 h3, 22 h4, 6 h4, 6 h5, 7 h2, 7 h4, 7 h6, 8
+h8, 8 h9, 9 h4
+
+--------------------------------------------------------------------------------
+§0bis · AUTORIDAD Y NUMERACIÓN (conteos por edición, prev/prop)
+--------------------------------------------------------------------------------
+
+  1: feriado 1/1
+  10: 
+  11: 
+  12: gobernador 1/1
+  13: gobernador 0/1
+  14: feriado 0/1
+  15: feriado 1/1
+  16: 
+  17: 
+  18: gobernador 0/2; feriado 3/3
+  19: 
+  2: 
+  20: gobernador 0/1
+  21: gobernador 0/1
+  22: 
+  3: gobernador 0/1
+  4: gobernador 1/0
+  5: gobernador 0/1
+  6: gobernador 1/1
+  7: 
+  8: 
+  9: gobernador 1/1; encargase_int 1/0
+
+Decretos detectados: 0 números distintos. Cambios de ministerio entre números
+cercanos: 0 (muchos = numeración común; pocos = series separadas). Pares
+contiguos para mirar:
+
+--------------------------------------------------------------------------------
+§A · CANDIDATOS DEL ANILLO 1 (sin mirar)
+--------------------------------------------------------------------------------
+
+- 10 h4 [prev] literal/normalizada «cald» recorte: A1_10_h4_0.jpg
+     guttling, rudecindo aranila,- adolfo loutayf. .. / suplente—sr. romulo
+     juarez? /  "caldera;  /   / ■ titulares—sres adolfo - vidal, abe­ / lardo
+     figueroa, carlos murua. / ...s
+- 10 h4 [prev] literal/normalizada «cald» recorte: A1_10_h4_1.jpg
+    amadeo de la / cuesta.. ' ‘ ",  /    /    / " '.■derrillos—si> serafin
+    mesones.,’ . . / ’ caldera,—sr. escolastico m. aparicio. / campo santo^-la
+    seccion—sr. electo / mendilaharz
+- 18 h4 [prop+prev] literal/normalizada «cald» recorte: A1_18_h4_2.jpg
+    chez, geronimo alvarado, loren­ / zo-aguero, guillermo marquh-gui, josi fa s
+    de alcalde,.. maximo vega y / mercedes o. de ^jordan, para que se /
+    ■pnsentena la receptoria
+- 21 h5 [prop+prev] literal/normalizada «cald» recorte: A1_21_h5_3.jpg
+    ez, geronimo alvarado, loren­ / zo aguero, guillermo marquiegui, jo­ / sefa
+    s. de alcalde, • maximo: vega y. / mercedes.c.-de jordan) para, que se /
+    presenten a la receptor
+- 22 h2 [prev] literal/normalizada «cald» recorte: A1_22_h2_4.jpg
+    ta igualmente 'que*:el:- actor; esta / domiciliado—em-el 'departanieifto"
+    ¿rp'ia’ / caldera, venis'.- ijy*. lo. • ■  / ’ 1" -. en ’ "conse'ctfencia*
+    ■sisn'ffou 1 a-'toan
+- 22 h3 [prev] literal/normalizada «cald» recorte: A1_22_h3_5.jpg
+     los departamentos <y. distritos fie / campana a -tos ciudadahos'siguientes:
+     ■ • / .calderhja. dbn ' escdlastico^aparicio; / qerrillos,’ a don serafin
+     'messon es;- -mer­ /
+- 22 h4 [prev] literal/normalizada «cald» recorte: A1_22_h4_6.jpg
+    eta, ante s' s.,coa el debido res-  / peto expone: c}ue en el. departamento
+    de / la caldera'iipartido del-potrero -de casti­ / llo a encontrado .'senas-
+    evidentes- de la /
+- 10 h4 [prop] literal/normalizada «cald» recorte: A1_10_h4_7.jpg
+    ndo aranda, -adolto loutayt. . / euplente—sr, romulo juarez /  / cerrillos /
+    / molinos /  / “calder a: ,| antonino salaligue, abertano; colina. n
+    titulares —srog- adolfo. vidal,
+- 10 h4 [prop] literal/normalizada «cald» recorte: A1_10_h4_8.jpg
+    osariode lerma —st.- ainadeo de la / cuesta: " y / ¿cerrillos—8t, “ser 0
+    menonos” / " caldera—sr. escolastico m. aparicio. / campo. santo3-1% seccion
+    st. electo / | meendilah
+- 20 h4 [prop] literal/normalizada «cald» recorte: A1_20_h4_9.jpg
+    r er e eco * ces cs el. / antasdo cabate. e: una fraccion de la estancia
+    denoqe «acald yde... a a ” ca 7 2 es a / "art, 90 hagase una nueva
+    publicacion. :-. minada “sau
+- 22 h2 [prop] literal/normalizada «cald» recorte: A1_22_h2_10.jpg
+    consta igualmente que: el" actor: esta / domiciliado'en “el departamiento”
+    de- ta / caldera, ver fs" 1 y. 10. e /  / - en “consecuentia” siendo- la"
+    “cantidad / as” mayor le
+- 22 h3 [prop] literal/normalizada «cald» recorte: A1_22_h3_11.jpg
+    icia”de los tepartamentos y distritos d6 / campana 'a-“tos ciudadanos
+    siguientes: caldera, /a_ den” escolastito” aparicio; / cerrillos, a don
+    serafin *messones; merced,
+- 22 h4 [prop] literal/normalizada «cald» recorte: A1_22_h4_12.jpg
+    silleta, ante s's.,con el debido respeto expone: que'en: el_ departamento.
+    de / a caldera;'partido 'del-potrero-:de castillo a encontrado .'senas.
+    evidentes de la / exi
+- 10 h4 [prev] laxa «caldera» recorte: A1_10_h4_13.jpg
+     guttling, rudecindo aranila,- adolfo loutayf. .. / suplente—sr. romulo
+     juarez? /  "caldera;  /   / ■ titulares—sres adolfo - vidal, abe­ / lardo
+     figueroa, carlos murua. / ...supl
+- 10 h4 [prev] laxa «caldera» recorte: A1_10_h4_14.jpg
+    amadeo de la / cuesta.. ' ‘ ",  /    /    / " '.■derrillos—si> serafin
+    mesones.,’ . . / ’ caldera,—sr. escolastico m. aparicio. / campo santo^-la
+    seccion—sr. electo / mendilaharzu,
+- 22 h2 [prev] laxa «caldera» recorte: A1_22_h2_15.jpg
+    ta igualmente 'que*:el:- actor; esta / domiciliado—em-el 'departanieifto"
+    ¿rp'ia’ / caldera, venis'.- ijy*. lo. • ■  / ’ 1" -. en ’ "conse'ctfencia*
+    ■sisn'ffou 1 a-'toan tid
+- 22 h4 [prev] laxa «caldera» recorte: A1_22_h4_16.jpg
+    eta, ante s' s.,coa el debido res-  / peto expone: c}ue en el. departamento
+    de / la caldera'iipartido del-potrero -de casti­ / llo a encontrado .'senas-
+    evidentes- de la / exi
+- 10 h4 [prop] laxa «caldera» recorte: A1_10_h4_17.jpg
+    osariode lerma —st.- ainadeo de la / cuesta: " y / ¿cerrillos—8t, “ser 0
+    menonos” / " caldera—sr. escolastico m. aparicio. / campo. santo3-1% seccion
+    st. electo / | meendilaharz
+- 22 h2 [prop] laxa «caldera» recorte: A1_22_h2_18.jpg
+    consta igualmente que: el" actor: esta / domiciliado'en “el departamiento”
+    de- ta / caldera, ver fs" 1 y. 10. e /  / - en “consecuentia” siendo- la"
+    “cantidad / as” mayor le dos
+- 22 h3 [prop] laxa «caldera» recorte: A1_22_h3_19.jpg
+    icia”de los tepartamentos y distritos d6 / campana 'a-“tos ciudadanos
+    siguientes: caldera, /a_ den” escolastito” aparicio; / cerrillos, a don
+    serafin *messones; merced, a
+- 22 h4 [prop] laxa «caldera» recorte: A1_22_h4_20.jpg
+    silleta, ante s's.,con el debido respeto expone: que'en: el_ departamento.
+    de / a caldera;'partido 'del-potrero-:de castillo a encontrado .'senas.
+    evidentes de la / existe
+- 21 h1 [prev] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    la que resuelve la ac­ / cion deducida por don mario f. lopez / contrapon
+    sinforoso escalera por cobro / de arriendos e-indemnizacion de danos / y
+    perjuicios y reconvencion opu
+- 21 h1 [prev] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    ion de reponer el techo de la / casa construida' por el locatario don sin­ /
+    foroso escalera esta, satisfecha pecu­ / niariamente con la nueva
+    construccion / .levantada por est
+- 21 h1 [prev] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+     cuyo corredor esta / destruido, y que aun subsiste, debe ser / reparado a
+     costa de escalera, colocando­ / la en' condiciones, de prestar los servi­ /
+     cios a que fue destinada,
+- 21 h1 [prev] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    o ha demostrado, que su des­ / truccion provenga de causa extrana a / su
+    culpa;—que escalera no es responsa­ / ble. dela- destruccion delos cercos de
+    la / finca, porque no • es
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    s dti /  / agro rbaal le josi /  / causa-—d. mario e e lopoz demanda /  / a
+    don, sinforiano escalera “por co- bro.de pesos. en juicio ordinario, / , y
+    este reconviene. /  / fallo. / en sal
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    que resuelve la accion deducida por: “don mario y. lopez|> / contraldon
+    sintoroso escalera por cobro / de arriendos e- -indemnizacion de danos /  /
+    y perjuicios y reconvencion
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    acion de reponer el techo de la / casa construida: por el locatario don
+    sinforoso escalera esta, satisfecha: pecuniariamente con la, nueva
+    construccion / levantada por este
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    destruido, y que aun subsiste, debe ser / frrrx, usandivaras /  / reparado a
+    costa-de escalera, colocandola, en' condiciones. de prestar los servicios a
+    que fue destinada, po
+- 21 h1 [prop] difusa 0.80 vs caldera «escalera» (FP conocido: escalera)
+    ha demostrado. que su des-: /  / truccion provenga de casa extrana a / su
+    culpa; —que escalera no es. vesponsable. de.la- destruccion de los cercos de
+    la / finca, porque no” es
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — ANILLO 2 (sin mirar)
+--------------------------------------------------------------------------------
+
+- 5 h1 [prev] wierna
+    os autos no figu­ / ra el titulo traslativo de dominio en fa­ / vor de don
+    bautista wierna. / en aquellas operaciones que corran / d'e fs. 57 a fs. 59
+    vta, efectuadas por el /
+- 5 h1 [prev] wierna
+    ero, repito, que / no figura en autos el titulo de compra, / hecha por don
+    bautista wierna a don / lei de creacion del boletin / el senado y camara de
+    diputados de la / provinc
+- 5 h1 [prop+prev] wierna
+    e-los diversos titulos que acredi­ / tan el* derecho de propiedad de don /
+    bautista wierna: a los terrenos com­ / prendidos o denominados «la finca», /
+    tampoco existen los qu
+- 5 h1 [prop+prev] wierna
+    ueuto / que al naciente de ellos,existe realmen­ / te una propiedad de don
+    bautista / wierna, y el terreno disputado y que se / pretende ahora
+    reivindicar es solamente / la fra
+- 5 h1 [prev] wierna
+     que gira de norte a* / sud. / sentado este antecedente, es decir, / que don
+     bautista wierna no ha tenido / titulo de propiedad sobre esa fraccion, /
+     resulta, evidente que el r
+- 5 h1 [prop+prev] wierna
+     derecho de dominio / el actor, pues ni siquiera ha demostra­ / do que don
+     bautista wierna haya po­ / seido esos terfenos a titulo o animo domim. /
+- 5 h1 [prop] wierna
+     estos autos no figura el titulo traslativo de dominio en favor de don
+     bautista wierna. /  / en aquellas operaciones que corren / de ia. 57 413.
+     59 vta, efectuadas por el /  /
+- 5 h1 [prop] wierna
+     hacia el este con / el callejon que girando de norte a sud, / conduce al
+     molino de wierna y despues / al roserio de lerma; pero, repito, que / no
+     figura en autos el titulo d
+- 10 h4 [prev] murua
+    rez? /  "caldera;  /   / ■ titulares—sres adolfo - vidal, abe­ / lardo
+    figueroa, carlos murua. / ...suplente— sr,. augusto rejis.       /   campo-
+    .sanio. / ia seccion /    /   titula
+- 10 h4 [prop] murua
+    s —srog- adolfo. vidal, abe- | suplente—julio-s. mariani. / ardo figueroa,
+    carlos murua. : ear / suplente se. augusto rejis. la pe omo / campo" sant a
+    - “titularos-nsres:
+- 8 h3 [prev] isasmendi
+    por los senores robustianoy / nestor-patron costas, abraham cornej o / y
+    ricardo j. isasmendi, la cual copia­ / da con sus proveidos dice asi. -senor
+    / ministro de haciend a.—ro
+- 8 h3 [prev] isasmendi
+    ciliado en /  esta ciudad en'la calle caseros, por si / y por sus socios
+    ricardo j. isasmendi, / abraham cornejo y nestor. patron cos­ / tas a s. s.
+    con el debido respeto - deci
+- 8 h3 [prop+prev] isasmendi
+    or los / senores robustiano y -nestor patron / costas, abraham cornejo y
+    ricardo / j. isasmendi la cual copiada con sus' / proveidos dice _asi.—senor
+    ministro „de / -hacienda:—rob
+- 8 h4 [prev] isasmendi
+    miciliado en esta ciudad enla / calle caseros, por-si y por sus
+    .sociosricardo j. isasmendi,-abraham^ gorpe-1 / jo_y nestor patron costas a
+    8. s. con / el debido respecto deci
+- 8 h4 [prev] isasmendi
+    n. dentro del termino de-ley— ■ / salta, octubre 24 de i90"8—waldino /   /
+    ricardo j. isasmendi, abraham. cotpejo /   y nestor patron cfistas, a 8. 8.
+    con el / debido respeto deci
+- 8 h4 [prop+prev] isasmendi
+    o en esta ciu; / dad en’la calle caseros,, por si y por  /   / sus socios'
+    ricardo j. isasmendi, abra-; / ham cornejo y'nestor patron costas, a  /   /
+    ,8. s, con el ■ debido-’ respe
+- 8 h5 [prev] isasmendi
+    iado en esta / ciudaren la’ calle caseros',’jjor si y por / -sus
+    socios'ricardo- j. isasmendi, abraham cornejo y ne'stor patron'costas, a /
+    8.- 8- con el debido respeto decimo
+- 8 h5 [prop+prev] isasmendi
+    iliado en esta / .oiudad en la calle caseros, por. si y por / eus soqios
+    ricardo j. isasmendi, abraham 'cornejo y^nestor patron costas, .a / 8. 8.
+    con-.el debido, respeto., de
+- 8 h5 [prev] isasmendi
+     casado, domi­ / ciliado en la calle caseros, por si y por / sus socios,
+     ricardo j. isasmendi, abraham cornejo y nestor patron costas a / 8. s. coh
+     el debido’5 respeto decimos
+- 8 h6 [prop+prev] isasmendi
+    los senores’rqbustian o / y 'nestor- patron costa, abraham corne­ / jo y
+    ricardo j. isasmendi, "la cual co­ / piada con sus proveidos, - dice asi:— /
+    senor ministro fie hacienda
+- 8 h6 [prev] isasmendi
+    iadojen esta ciu­ / dad, ’en la calle caseros, por si y por / sus socios
+    ricardo j. isasmendi, 'abra­ / ham cornejo y nestor patron costas, a / 8;'8.
+    con el debido - respeto dec
+- 8 h6 [prev] isasmendi
+    r los senores robusti-. / no y nestor patron costas, adraham / cornejo y
+    ricardo t. isasmendi; la cual / copiada cou.sus proveidas dice asi:— / .
+    senor ¡ ministro -de:hacienda—r
+- 8 h6 [prev] isasmendi
+    iado en esta ciu­ / dad, en la calle oaseros por si y por sus / socios
+    ricardo - j. isasmendi, abraham ■ / cornejo y nestor. patron. costas, s. 8.
+    / con el debido respeto decimo
+- 8 h6 [prev] isasmendi
+    iado en esta ciu-   / dad en la calle caseros, por si y por / sus socios
+    ricardo !. isasmendi abra­ / ham cornejo y nestor patron costas, a. / si 8;
+    con el debido respeto dice:
+- 8 h3 [prop] isasmendi
+    termino de ley. / costas, abraham cornejo y kicardo|” salta octubre 22 de
+    1908. / j.isasmendi la “cual copiada -con sus|= . ? waldino kiarte. /
+    proveidos dice asi.---senor min
+- 8 h3 [prop] isasmendi
+    por los senores robustiano y / nestor patron costas, abraham cornejo / y
+    ricardo j. isasmendi, la cual copiada econ sus proveidos dice asi. --senor /
+- 8 h4 [prop] isasmendi
+    oz senores robustiano y. /  / nestor patron costas, “abraham cornejo /  / “y
+    ricardo'j, isasmendi,' la “cual copiada [8 /  / con sus proveidos dice
+    asi:---senor mi-' /  / nistro de haci
+- 8 h5 [prop] isasmendi
+    or los "senores robustino y nestor patron costas, abraham / cornejo -y
+    ricardo'j, isasmendi, la cual / copiada con sus proveidos, dice asi: / senor
+    ministro de hacienda: —robu
+- 8 h5 [prop] isasmendi
+    ciliado ex: esta / ciudaden la callo caseros, por si y por / «sus sotios
+    ricardo j. isasmendi, abra: / ham cornejo: y nestor patron” costas, a / s:
+    5. con el “debido: respeto de
+- 8 h5 [prop] isasmendi
+    or los senores -robus-y oro cuya muestra “acompanamos; vha-| nejo y
+    ricardo-j,' isasmendi,. 14 cual |fiano y- nestor patron costas, «abraham /
+    ciendo'uso“del dereclo que “
+- 8 h5 [prop] isasmendi
+     que “og acuerda |'copiada con “sus proveidos; dice asi:—|cornejo y ricardo
+     'j. isasmendi, la. cual / el articulo:11:1:del (- de-m. y 'concor-| senor
+     ministro de hacienda—
+- 8 h6 [prop] isasmendi
+    iado en: esta: ciudad en la .calle caseros, por si y por / sus socios
+    ricardo -j. isasmendi abraham cornejo y nestor patron costas, 4, / s. $; con
+    el debido respeto dice: qu
+- 8 h6 [prop] isasmendi
+    de. concesion minera, /  / y nestor: patron costa, abraham corne=1' / jo y
+    ricardo j. isasmendi, la cual co: / piada con sus proveidos, - dice asi: — /
+    senor ministro de hacienda:
+- 8 h6 [prop] isasmendi
+    iliado_en esta ciudad, en la callo caseros, por si “y por / sus socios
+    ricardo j. isasmendi, "abraham cornejo y nestor patron costas, a /  / que
+    segun consta por escritura pub
+- 17 h4 [prev] manzano
+    l rio que cae fie la / cuesta del obispo; por elsud eon la / quebrada que.
+    cae del. manzano; por / el naciente con el rio que' baja de la / cuesta del
+    obispo y por ^el ponient
+- 17 h4 [prop+prev] manzano
+    n quien la divide el filo / del cerro que cae a' caro—venta «ad / .corpus».
+    / ' 5a el manzano — / , tasada en .pesos 700 m/n.—colin­ / da: por el norte
+    con la quebradadel maray;
+- 17 h4 [prev] manzano
+     partido de escoipe / «e1maray.«,*' e las arcas* / «campo largo»,
+     ■«la-cueva» y «el manzano»   / tasacion baratisima     / ■forman un solo-
+     cnerpo   / se vendaran en un solo lot
+- 7 h5 [prop+prev] manzano
+     norte, el arro­ / vo de san roque desde su nacimiento; al / sud, la
+     quebrada de el manzano-, al nar / ciente, la quebrada de cameso guatanci; /
+     y al poniente, el rio iticapuy
+- 8 h7 [prev] manzano
+    al norte, el arrovb de san roque desde su nacimiento; al / sud, la quebrada
+    de el manzano-' al na­ / ciente, la quebrada de’cameso guatanci; .  / y al
+    poniente,, el rio inca
+- 17 h4 [prop] manzano
+    io que cae de' la. /  / cuesta del obispo; por el -sud eon- la / quebrada
+    que cae del manzano; por /  / el naciente con el tio que baja de la / cuesta
+    del obispo y por el poni.:nt
+- 17 h4 [prop] manzano
+     don. raim:ndo colque, :con' quien la divide el filo / a4' caro—venta «ad /
+     ' 5: el manzano— /  / tasada en .pesos 700 m/n.—colinda: por el norte con
+     la quebrada / que / cae del m
+- 8 h7 [prop] manzano
+    l norte,-el arrovo de san roque desde 'su nacimiento; al / sul, la quebrada
+    de el manzano'' al naciente, la quebrada de 'cameso guatanci; . / y al
+    poniente, el rio incapuy
+- 7 h5 [prop+prev] lagunilla
+    que en” el camino.que ya a ja que­ / brada del torohay una quebrada que se /
+    llama, lagunilla departamento de rosario / di lerma, de propiedad de -don
+    matias / chuchuy, domicili
+- 7 h5 [prop+prev] lagunilla
+    e rs unida­ / des, la terminacion del cordpn de la izquierda de dicha
+    quebrada de lagunilla y / a dos kilometros mas o menos de la / linea'
+    trazada psra el ferrocarril a huayt
+- 8 h7 [prev] lagunilla
+    e un- el "camino que va a la que­ / brada del.toro hay una quebrada que se /
+    llama, lagunilla. departamento, de rosario / de", herma, de propiedad de don
+    matias / chuchuy, domic
+- 8 h7 [prev] lagunilla
+    ds unida­ / des,ria terminacion del cordon de la iz­ / quierda de dicha
+    quebrada de lagunilla y / a dos' kilometros mas o. menos , de la / linea
+    trazada psra el ferrocarril-’ a.
+- 8 h7 [prop] lagunilla
+    e .en- el “camino que va a la quebrada del toro hay unna/quebrada que se /
+    llama, lagunilla departamento, de rosario /  / “hecha la labor legal y al
+    presentar las|de eerma, de
+- 8 h7 [prop] lagunilla
+    ostas—u- | des, ja terminacion del cordon de la: izquierda de dicha quebrada
+    de-lagunilla y. /  / jados' kilometros mas 0..menos. de la / /jinea trazada
+    psra el ferrocarrii a
+- 13 h1 [prev] betania
+     sin apodo, de / 18 anos de edad, soltero, jornalero, ar­ / gentino,
+     domiciliado en betania, partido / de la vina, jurisdiccion del' departa­ /
+     mento de campo santo; acusado p
+- 14 h2 [prop+prev] betania
+    sin apodo, / de 23 anos de edad, soltero, jornalero,. /   argentino,
+    domiciliado en betania juris­ / diccion del departamento de campo / santo,
+    acusado por lesiones a pedro / ma
+- 13 h1 [prop] betania
+    , sin apodo, de / 18 anos de edad, soltero, jornalero, arg'entino,
+    domiciliado en betania, partido / de la vina, jurisdiccion del departamento
+    de campo” santo; acusado por
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — ACTORES (nombre completo o con inicial) (sin mirar)
+--------------------------------------------------------------------------------
+
+- 15 h2 [prop+prev] dario arias (2553) completo
+     no se corrio vista, tambien es cier­ / to que la parte que representa' el
+     doctor / dario . arias se presenta a fs 226 y / hace merito de las
+     cuestiones . promo­ / vidas por don sat
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — NÚMEROS ARRASTRADOS (sin mirar)
+--------------------------------------------------------------------------------
+
+- 16 h4 [prev] 2000
+    con quince / metros* de frente por.-35 do fondo.      /   / base3 2.000 % ■
+    /    /   / vendera, ademas -el- * terreno contiguo, / haota.ll
+- 17 h4 [prev] 2000
+    6 462, eonqnju< e  / metros de frente por 35 de fondo. / base § 2.000 >% /
+    vendara ademas” el terreno contiguo, / hasta llegar a la e
+- 18 h4 [prop+prev] 2000
+    negro / v ali os a pa .-a g ana < i e ria / base de venta pesos 2.000 / el
+    dia 23 ¿e enero de 19og, a las 4 en / pumo, en.la casa los
+- 9 h4 [prev] 2000
+    l   / presente" .ordenanza,- pagaran un-inipuest-o'anult de § 2.000 m/n.  /
+    /   / art. 6’i° 'tanto-!las-’empresas que se / aeqe’ieien
+- 16 h4 [prop] 2000
+    9, con quiaco / metros” de frente par. «85 do fondo. /  / base -$ 2.000 =% /
+    -vendora. ademas ' el *harzeno contigno, /  / ez /  / , dividi d
+- 22 h4 [prop] 2000
+    tros de fondo. colinda. :por; el sud /  / base de “venta pesos. 2.000. “| y
+    este, con calles publicas; por el norte / el dia 23 de
+- 22 h4 [prop] 2000
+    ulo. / ¡"sobre estas dos,lineas; se tendra una “superficie de 2000
+    hectareas; o'sean las cua / tro: unidades indicadas. los duen
+- 4 h4 [prop] 2000
+     ms q? “” que-se presenten a hacer valer sus dereterreno de 2000 men
+     cuadradas y oa ¿hos bajo apercibimiento de ley ante el /
+
+--------------------------------------------------------------------------------
+§B · CANDIDATOS — FÓRMULAS DE REEMPLAZO (sin mirar)
+--------------------------------------------------------------------------------
+
+- 21 h1 [prop+prev] en reemplazo de
+    sta, satisfecha pecu­ / niariamente con la nueva construccion / .levantada
+    por este en reemplazo del ran­ / cho de queneha que antes existia-en el /
+    arriendo, • dada fia- superioridad
+- 18 h4 [prop] en reemplazo de
+    cia / decreta: /  / art, 12 nombrase escribiente de la / receptoria general,
+    de rentas, en reemplazo del senor felix a. saravia al sr. /  / art, 29
+    comuniquese, publiquese. e insertese en
+
+Apellidos sueltos (resultados; agrupar por contexto en el CSV y filtrar
+homónimos): aleman 13, alvarez 3, arias 292, castillo 16, delgado 4, flores 37,
+lopez 293, medrano 7, mercado 39, murua 2, nunez 9, patron 73, puca 1, regis 8,
+reyes 8, sarapura 4, saravia 156, sosa 31, sosa 31, suarez 11, tapia 8, vega 8
+
+--------------------------------------------------------------------------------
+E.2 · DESTINOS NOMBRADOS EN EL CUERPO (§4.7)
+--------------------------------------------------------------------------------
+
+  comisaria | armamiento. y demas | 17/4
+  comisaria | cen | 6/2
+  comisaria | cendictaminado por el | 6/2
+  comisaria | fiel arma | 17/4
+  comisaria | la | 13/1
+  comisaria | la ia | 13/1
+  comisaria | lo que monasterio | 19/2
+  comisaria | para su liquidacion | 5/4
+  comisaria | partido con el | 17/4
+  comisaria | partido y nom | 17/4
+  comisaria | po | 22/3
+  comisaria | s de | 22/3
+  comisaria | s de campana. | 7/4
+  comisaria | s de policia | 10/3 14/4 9/3
+  comisaria | s rurales y | 9/3
+  comision municipal | departa | 9/2
+  comision municipal | departamento de | 2/4
+  comision municipal | rosario de. | 12/4
+  comuna | extencion de cuarenta | 19/4
+  jueces de paz | cafayatq. | 6/3
+  jueces de paz | de cafayate | 6/3
+  juez de paz | cachi | 16/2
+  juez de paz | del rosario de | 12/4
+  juez de paz | depar | 7/5 8/7
+  juez de paz | departa | 5/2
+  juez de paz | departamento .de cerri | 2/2
+  juez de paz | departamento de cerrillos | 2/2
+  juez de paz | departamentodel rosario de | 8/7
+  juez de paz | departamexito del rosario | 7/5
+  juez de paz | do letras en | 10/2
+  juez de paz | gachi | 16/2
+  juez de paz | letrado | 22/4
+  juez de paz | letrado doctor francisco | 15/4
+  juez de paz | letrado ha dicta | 9/1
+  juez de paz | letrado ha dictaresulta | 9/1
+  juez de paz | letrasen la au | 10/2
+  juez de paz | nu | 19/4
+  juez de paz | num | 18/4
+  juez de paz | propietario y suplente | 21/5
+  juez de paz | propietario y.suplente en | 21/5
+  juez de paz | suplente de la | 9/2
+  juzgado de paz | de oran. | 13/4
+  juzgado de paz | departamento de | 2/2
+  juzgado de paz | departamentqde | 2/2
+  juzgado de paz | el pueblo de | 21/5
+  juzgado de paz | el pueblo ie | 21/5
+  juzgado de paz | la | 16/3
+  juzgado de paz | la ia | 16/3
+  juzgado de paz | la silleta | 11/4
+  juzgado de paz | letrado | 12/2 16/3
+  juzgado de paz | letrado . | 9/1
+  juzgado de paz | letrado a cargo | 16/4
+  municipalidad | aprovechado su precio | 4/3
+  municipalidad | aproveclrado su precio | 4/3
+  municipalidad | carece de justo | 4/3
+  municipalidad | como de propiedad | 3/2
+  municipalidad | como fie propiedad | 3/2
+  municipalidad | con don federico | 2/4
+  municipalidad | confiesa ha | 3/2
+  municipalidad | conforme | 3/2
+  municipalidad | conforme con | 3/2
+  municipalidad | consta a fs. | 5/4
+  municipalidad | consta u | 5/4
+  municipalidad | departamento | 12/3
+  municipalidad | departamento de ri | 12/3
+  municipalidad | en | 4/2
+  municipalidad | en. mayo | 3/2
+  municipalidad | es impro | 4/2
+  municipalidad | es improcedente porno | 4/2
+  municipalidad | es. | 7/4
+  municipalidad | esta | 2/3
+  municipalidad | esta ciudad. | 2/3
+  municipalidad | expresado terreno | 2/3
+  municipalidad | expresado terreno. | 2/3
+  municipalidad | fie salta sobre | 2/3
+  municipalidad | ha po | 2/4
+  municipalidad | ha pofido vender | 2/4
+  municipalidad | hasta que le | 2/4
+  municipalidad | hasta que lesalmente | 2/4
+  municipalidad | hubiera intervenido | 5/3
+  municipalidad | hubiera intervenido en | 5/3
+  municipalidad | la oposicion de | 3/2
+  municipalidad | mayo | 3/2
+  municipalidad | no | 3/2
+  municipalidad | no piido ignorar | 3/2
+  municipalidad | no pudo igno | 3/2
+  municipalidad | no pudo ignorar | 3/2
+  municipalidad | no pudo vender | 3/2
+  municipalidad | no se refireu | 4/2
+  municipalidad | o sas representanres | 2/4
+  municipalidad | o sus representenees | 2/4
+  municipalidad | o.sindico | 12/3
+  municipalidad | o.sindico. salta | 12/3
+  municipalidad | ordena | 9/4
+  municipalidad | pide que por | 4/3
+  municipalidad | por ningim titulo | 2/3
+  municipalidad | por ningun titulo | 2/3
+  municipalidad | que expresa el | 7/3
+  municipalidad | que igualmente niega | 2/4
+  municipalidad | reco | 6/2
+  municipalidad | rivadavia | 12/3
+  municipalidad | salta sobre indema | 2/3
+  municipalidad | sde setiembre de | 5/4
+  municipalidad | sino a iqs | 5/4
+  municipalidad | sino a las | 5/4
+  municipalidad | sobre dichusterrenos | 2/3
+  municipalidad | sobre diclios | 2/3
+  municipalidad | vendio esos | 2/4
+  municipalidad | vendio esos terrenos | 2/4
+  municipalidad | vendio los terrenos | 6/3
+  municipalidad | y con | 4/3
+  municipalidad | y el. | 6/2
+  municipalidad | y no | 5/3
+  municipalidad | y porque sus | 5/3
+  municipalidad | y que por | 3/2
+  municipalidad | ya no era | 5/3
+  municipalidad | ya nu era | 5/3
+  oficina | archivo | 10/3
+  oficina | dpto. | 15/2
+  oficina | dpto. topo | 15/2
+  oficina | en su in | 15/2
+  oficina | hasta | 10/3
+  oficina | para poner | 10/3
+  oficina | para poner al. | 10/3
+  oficina | registro a fs. | 3/2
+  oficina | s de este | 6/4 7/4 8/8
+  oficina | s de la | 1/2
+  oficina | s de. este | 6/4 8/8
+  oficina | s dependientes .. | 1/2
+  oficina | s dependientes art. | 1/2
+  oficina | s judicialas | 1/1
+  oficina | s judiciales le | 21/1
+  oficina | s judiciales o | 14/1 15/1 16/1 17/1 3/1 4/1 5/1 8/1 9/1
+  oficina | s judiciales y | 3/3
+  oficina | s para el | 9/3
+  oficina | s que aquellos | 4/1
+  oficina | su in | 15/2
+  oficina | tecnica municipal | 9/4
+  oficina | topografi | 15/2
+  oficina | topografi. | 15/2
+  oficina | topografica confor | 15/2
+  oficina | topografica conforme lo | 15/2
+  oficina | topografica oir | 15/2
+  oficina | topografica oir a | 15/2
+  receptor de rentas | la | 8/2
+  subcomisaria | bajo de in | 2/4
+  subcomisaria | bajo de inventario.. | 2/4
+
+--------------------------------------------------------------------------------
+E.1 · DUPLICACIÓN Y TINTA
+--------------------------------------------------------------------------------
+
+Pares dhash ≤ 16 (tapas incluidas): 0
+Hojas con tinta < 5 % (mirar; < 0,5 % = blanco): 
+
+--------------------------------------------------------------------------------
+LISTA DE TRABAJO PARA COMPLETAR EL INFORME (lo que el script no hace)
+--------------------------------------------------------------------------------
+
+1. Confirmar la columna perdida en una hoja (repr del renglón + imagen).
+2. Mirar cada recorte de §A y de §B; transcribir desde la imagen.
+3. Mirar enteras las hojas a ojos y las de tinta < 5 %.
+4. Recalcular a mano balances y listas con total (buscar «balance», «total»).
+5. Mirar las discrepancias sumario/cuerpo y los pares de numeración.
+6. Redactar §A, §B, §E y §F con la rúbrica.
