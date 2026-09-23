@@ -60,6 +60,11 @@ csv.field_size_limit(10**9)
 # ----------------------------------------------------------------------------
 CFG = {
     "tesseract": "tesseract",          # en Windows: r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    # §2 de la rubrica: decidir por hoja si hace falta OCR propio o alcanza la
+    # capa previa. Una hoja con capa util no se rasteriza NI se ocriza.
+    "umbral_capa": 400,                # caracteres por hoja para darla por nativa
+    "min_alfa": 0.55,                  # proporcion minima de letras: filtra capa basura
+    "forzar_ocr": False,               # True = comportamiento viejo, OCR de todo
     "lang": "spa",
     "psm": "3",
     "dpi": 300,                         # para rasterizar PDF reales (los ZIP traen su jpeg)
@@ -153,7 +158,26 @@ def tipo_contenedor(p):
         return "zip"
     return "otro"
 
-def extraer_edicion(pdf, dest, dpi):
+def capa_util(txt, umbral, min_alfa):
+    """§2 · ¿la capa previa de esta hoja alcanza, o hay que ocrizarla?
+
+    Dos condiciones, y las dos hacen falta:
+      - suficiente texto: por debajo del umbral es una hoja escaneada con
+        ruido, o una hoja en blanco;
+      - suficientes letras: una capa que devuelve sobre todo simbolos es capa
+        rota, y pasa el primer filtro sin servir para nada.
+
+    Devuelve (bool, caracteres, proporcion de letras) para poder declararlo.
+    """
+    s = txt.strip()
+    n = len(s)
+    if n == 0:
+        return False, 0, 0.0
+    alfa = sum(c.isalpha() or c.isspace() for c in s) / n
+    return (n >= umbral and alfa >= min_alfa), n, round(alfa, 3)
+
+
+def extraer_edicion(pdf, dest, dpi, cfg=None):
     """Deja dest/N.jpg y dest/N.prev.txt por hoja; devuelve metadatos."""
     marca = dest / "EXTRAIDO.json"
     if marca.exists():
@@ -176,13 +200,32 @@ def extraer_edicion(pdf, dest, dpi):
                 (dest / f"{n}.prev.txt").write_text(txt, encoding="utf-8")
             meta["hojas"] = man["num_pages"]
     elif tipo == "pdf":
+        cfg = cfg or {}
+        umbral = cfg.get("umbral_capa", 400)
+        min_alfa = cfg.get("min_alfa", 0.55)
+        forzar = cfg.get("forzar_ocr", False)
         doc = fitz.open(pdf)
+        nativas, escaneadas, detalle = 0, 0, {}
         for i, page in enumerate(doc, 1):
-            (dest / f"{i}.prev.txt").write_text(page.get_text("text"), encoding="utf-8")
+            txt = page.get_text("text")
+            (dest / f"{i}.prev.txt").write_text(txt, encoding="utf-8")
+            ok, n, alfa = capa_util(txt, umbral, min_alfa)
+            detalle[str(i)] = {"chars": n, "alfa": alfa, "capa": "nativa" if ok else "escaneada"}
+            if ok and not forzar:
+                # la capa alcanza: NO se rasteriza y NO se ocriza. La imagen se
+                # saca del PDF cuando haga falta mirarla (§4), que es barato.
+                nativas += 1
+                continue
+            escaneadas += 1
             pix = page.get_pixmap(dpi=dpi, colorspace=fitz.csGRAY)
             Image.frombytes("L", (pix.width, pix.height), pix.samples).save(
                 dest / f"{i}.jpg", quality=90)
         meta["hojas"] = len(doc)
+        meta["capa_nativa"] = nativas
+        meta["capa_escaneada"] = escaneadas
+        meta["umbral_capa"] = umbral
+        meta["forzar_ocr"] = bool(forzar)
+        meta["por_hoja"] = detalle
     else:
         # texto plano con extensión .pdf (caso 16306.pdf): sólo texto
         (dest / "1.prev.txt").write_text(pdf.read_bytes().decode("utf-8", "replace"),
@@ -614,11 +657,17 @@ def procesar_anio(raiz, anio, cfg, workers, solo_busqueda, base_trab=None):
     metas = {}
     for i, p in enumerate(pdfs, 1):
         try:
-            metas[p.stem] = extraer_edicion(p, trab / p.stem, cfg["dpi"])
+            metas[p.stem] = extraer_edicion(p, trab / p.stem, cfg["dpi"], cfg)
         except Exception as ex:
             log(f"  ERROR extrayendo {p.name}: {ex}", lg)
         if i % 25 == 0:
             log(f"  extraídos {i}/{len(pdfs)}", lg)
+    nat = sum(m.get("capa_nativa", 0) for m in metas.values())
+    esc = sum(m.get("capa_escaneada", 0) for m in metas.values())
+    tot = nat + esc
+    if tot:
+        log(f"{anio}: capa previa util en {nat}/{tot} hojas ({100*nat/tot:.0f} %); "
+            f"se ocrizan {esc}.", lg)
     imgs = sorted(trab.glob("*/*.jpg"))
     if not solo_busqueda:
         log(f"{anio}: Etapa 2: OCR de {len(imgs)} hojas con {workers} procesos.", lg)
