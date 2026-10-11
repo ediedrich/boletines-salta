@@ -346,6 +346,72 @@ def buscar(V, pat, tag, extra=None, n=80):
 # ----------------------------------------------------------------------------
 # Etapa 4: las pasadas (§5)
 # ----------------------------------------------------------------------------
+class Indice:
+    """Prefiltro exacto para buscar(): por version, todas las hojas en un solo texto
+    separado por \x00. paginas(lit) devuelve, en el orden original, las claves de
+    las hojas que contienen el literal. Una hoja sin el literal no puede dar un
+    resultado de un patron que lo exige, asi que el resultado de buscar() es identico."""
+    def __init__(self, V):
+        import bisect
+        self._bisect = bisect
+        self.V = V
+        self.datos = {}
+        for ver, D in V.items():
+            claves = list(D.keys())
+            partes, inicios, pos = [], [], 0
+            for k in claves:
+                t = D[k]
+                inicios.append(pos)
+                partes.append(t)
+                pos += len(t) + 1
+            self.datos[ver] = (claves, inicios, "\x00".join(partes))
+        self.cache = {}
+
+    def paginas(self, lit):
+        if lit in self.cache:
+            return self.cache[lit]
+        out = {}
+        for ver, (claves, inicios, todo) in self.datos.items():
+            idx, i = set(), todo.find(lit)
+            while i != -1:
+                j = self._bisect.bisect_right(inicios, i) - 1
+                idx.add(j)
+                # saltar al comienzo de la hoja siguiente: ya sabemos que esta hoja lo tiene
+                sig = inicios[j + 1] if j + 1 < len(inicios) else len(todo)
+                i = todo.find(lit, sig)
+            out[ver] = [claves[j] for j in sorted(idx)]
+        self.cache[lit] = out
+        return out
+
+    def sub(self, lits):
+        """Sub-corpus con las hojas que contienen TODOS los literales (orden original)."""
+        lits = [l for l in lits if l]
+        if not lits:
+            return self.V
+        res = {}
+        for ver in self.V:
+            comunes = None
+            for l in sorted(lits, key=len, reverse=True):
+                ks = self.paginas(l)[ver]
+                comunes = set(ks) if comunes is None else comunes & set(ks)
+                if not comunes:
+                    break
+            orden = self.paginas(max(lits, key=len))[ver]
+            res[ver] = {k: self.V[ver][k] for k in orden if k in (comunes or set())}
+        return res
+
+
+def _literales(*partes):
+    """Palabras sin metacaracteres de regex; None si alguna parte no es literal."""
+    out = []
+    for p in partes:
+        for w in str(p).split():
+            if not re.fullmatch(r"\w+", w):
+                return None
+            out.append(w)
+    return out
+
+
 def pasadas(V, cfg):
     res = []
     fp = [norm(x) for x in cfg["falsos_positivos"]]
@@ -380,8 +446,11 @@ def pasadas(V, cfg):
                                     "fp_conocido": next((x for x in fp if x in w), "")})
     # Anillo 2
     log(f"  anillo 2: {len(cfg['anillo2'])} terminos; actores: {len(cfg['actores'])}")
+    IX = Indice(V)
     for w in cfg["anillo2"]:
-        agregar(buscar(V, r"\b" + w.replace(" ", r"\s+"), "a2" + w), "A2", w)
+        lit = _literales(w)
+        Vw = IX.sub(lit) if lit else V
+        agregar(buscar(Vw, r"\b" + w.replace(" ", r"\s+"), "a2" + w), "A2", w)
     # Actores
     n_act = len(cfg["actores"])
     for i_act, act in enumerate(cfg["actores"], 1):
@@ -394,20 +463,30 @@ def pasadas(V, cfg):
         if not aps:                      # actor sin apellido: no hay nada que buscar
             log(f"  actor sin apellido en la config, se salta: {act}")
             continue
+        lit_ap = _literales(ap)          # el apellido es literal: prefiltro exacto
+        Va = IX.sub(lit_ap) if lit_ap else V
         if ns:                           # con nombre de pila: completo e inicial
             full = r"\W{0,4}".join(ns) + r".{0,3}" + r"\s+".join(aps)
             ini = ns[0] + r"\W{1,3}" + ns[-1][0] + r"\W{1,3}" + aps[0]
-            agregar(buscar(V, full, "act" + ap), "ACT", f"{nom} {ap} ({orig}) completo")
-            agregar(buscar(V, ini, "acti" + ap), "ACT", f"{nom} {ap} ({orig}) inicial")
-        agregar(buscar(V, r"\b" + aps[-1] + r"\b", "acta" + ap, n=40), "ACTAP",
+            agregar(buscar(Va, full, "act" + ap), "ACT", f"{nom} {ap} ({orig}) completo")
+            Vi = IX.sub([aps[0]]) if lit_ap else V
+            agregar(buscar(Vi, ini, "acti" + ap), "ACT", f"{nom} {ap} ({orig}) inicial")
+        Vl = IX.sub([aps[-1]]) if lit_ap else V
+        agregar(buscar(Vl, r"\b" + aps[-1] + r"\b", "acta" + ap, n=40), "ACTAP",
                 f"apellido {aps[-1]} ({orig})")
     # Números arrastrados
     for n in cfg["numeros"]:
         v = n if len(n) < 4 else n[:-3] + r"\.?" + n[-3:]
-        agregar(buscar(V, r"(?<![\d.])" + v + r"(?!\d)", "num" + n, n=60), "NUM", n)
+        # prefiltro exacto: los tramos alfanumericos del patron son literales y
+        # tienen que estar en la hoja (un "." del numero es comodin en la regex)
+        partes = [n] if len(n) < 4 else [n[:-3], n[-3:]]
+        lits = [x for p in partes for x in re.findall(r"[0-9a-z]+", p)]
+        Vn = IX.sub(lits) if lits else V
+        agregar(buscar(Vn, r"(?<![\d.])" + v + r"(?!\d)", "num" + n, n=60), "NUM", n)
     # Fórmulas de reemplazo
     for f in cfg["reemplazo"]:
-        agregar(buscar(V, f.replace(" ", r"\s+"), "rem" + f), "REEMP", f)
+        lit = _literales(f)
+        agregar(buscar(IX.sub(lit) if lit else V, f.replace(" ", r"\s+"), "rem" + f), "REEMP", f)
     return res
 
 def destinos(V):
