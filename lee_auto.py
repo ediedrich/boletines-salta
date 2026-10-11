@@ -74,6 +74,7 @@ CFG = {
     "dpi_recorte": 200,                 # rasterizado a demanda de una hoja nativa, para mirarla
     "recorte_banda": 0.30,              # alto de la franja recortada, como fraccion de la hoja
     "hoja_entera_A1": True,             # ademas del recorte, guardar la hoja completa de cada hit A1
+    "recortes": True,                   # False = no generar ninguna imagen (barrido masivo)
     "anillo1": ["caldera", "calderilla"],
     "anillo2": ["vaqueros", "yacones", "wierna", "mojotoro", "siancas", "trancas",
                 "angostura", "lesser", "castellanos", "gallinato", "campo alegre",
@@ -276,10 +277,17 @@ def ocr_hoja(args):
     if txt.exists() and tsv.exists() and tsv.stat().st_size > 0:
         return str(img), "ya"
     tmp = Path(str(base) + ".tmp")
-    r = subprocess.run([tess, str(img), str(tmp), "-l", lang, "--psm", psm, "txt", "tsv"],
-                       capture_output=True)
+    env = dict(os.environ, OMP_THREAD_LIMIT="1")   # varios tesseract con varios hilos se traban
+    try:
+        r = subprocess.run([tess, str(img), str(tmp), "-l", lang, "--psm", psm, "txt", "tsv"],
+                           stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, env=env,
+                           timeout=int(os.environ.get("LEE_OCR_TIMEOUT", "300")))
+    except subprocess.TimeoutExpired:
+        return str(img), "error: tesseract no termino en el tiempo limite; la hoja queda sin OCR propio"
+    except Exception as ex:
+        return str(img), f"error: {ex!r}"
     if r.returncode != 0 or not Path(str(tmp) + ".tsv").exists():
-        return str(img), "error: " + r.stderr.decode("utf-8", "replace")[:200]
+        return str(img), "error: codigo %s %s" % (r.returncode, (r.stderr or b"").decode("utf-8", "replace")[:200])
     os.replace(str(tmp) + ".txt", txt)
     os.replace(str(tmp) + ".tsv", tsv)
     return str(img), "ok"
@@ -371,16 +379,26 @@ def pasadas(V, cfg):
                                     "hallado": w, "contexto": ctx(t, m.start(), m.end()),
                                     "fp_conocido": next((x for x in fp if x in w), "")})
     # Anillo 2
+    log(f"  anillo 2: {len(cfg['anillo2'])} terminos; actores: {len(cfg['actores'])}")
     for w in cfg["anillo2"]:
         agregar(buscar(V, r"\b" + w.replace(" ", r"\s+"), "a2" + w), "A2", w)
     # Actores
-    for nom, ap, orig in cfg["actores"]:
+    n_act = len(cfg["actores"])
+    for i_act, act in enumerate(cfg["actores"], 1):
+        if i_act % 100 == 0:
+            log(f"  actores {i_act}/{n_act}")
+        nom, ap = act[0], act[1]
+        orig = " ".join(str(x) for x in act[2:]) or "?"
         ns = nom.split()
         aps = ap.split()
-        full = r"\W{0,4}".join(ns) + r".{0,3}" + r"\s+".join(aps)
-        ini = ns[0] + r"\W{1,3}" + ns[-1][0] + r"\W{1,3}" + aps[0]
-        agregar(buscar(V, full, "act" + ap), "ACT", f"{nom} {ap} ({orig}) completo")
-        agregar(buscar(V, ini, "acti" + ap), "ACT", f"{nom} {ap} ({orig}) inicial")
+        if not aps:                      # actor sin apellido: no hay nada que buscar
+            log(f"  actor sin apellido en la config, se salta: {act}")
+            continue
+        if ns:                           # con nombre de pila: completo e inicial
+            full = r"\W{0,4}".join(ns) + r".{0,3}" + r"\s+".join(aps)
+            ini = ns[0] + r"\W{1,3}" + ns[-1][0] + r"\W{1,3}" + aps[0]
+            agregar(buscar(V, full, "act" + ap), "ACT", f"{nom} {ap} ({orig}) completo")
+            agregar(buscar(V, ini, "acti" + ap), "ACT", f"{nom} {ap} ({orig}) inicial")
         agregar(buscar(V, r"\b" + aps[-1] + r"\b", "acta" + ap, n=40), "ACTAP",
                 f"apellido {aps[-1]} ({orig})")
     # Números arrastrados
@@ -834,9 +852,9 @@ def procesar_anio(raiz, anio, cfg, workers, solo_busqueda, base_trab=None):
                 hechas += 1
                 if st.startswith("error"):
                     log(f"  {img}: {st}", lg)
-                if hechas % 50 == 0:
+                if hechas % 10 == 0 or hechas == len(imgs):
                     el = time.time() - t0
-                    log(f"  OCR {hechas}/{len(imgs)}; ETA {el/hechas*(len(imgs)-hechas)/60:.0f} min", lg)
+                    log(f"  OCR {hechas}/{len(imgs)}; faltan unos {el/hechas*(len(imgs)-hechas)/60:.0f} min", lg)
     for t in trab.glob("*/*.tmp*"):
         t.unlink(missing_ok=True)
     log(f"{anio}: Etapa 3-5: búsquedas y controles.", lg)
@@ -847,7 +865,9 @@ def procesar_anio(raiz, anio, cfg, workers, solo_busqueda, base_trab=None):
     tapas = {e: leer_tapa(crudo.get((e, 1), "") + "\n" + open(trab / e / "1.prop.txt", encoding="utf-8",
              errors="replace").read() if (trab / e / "1.prop.txt").exists() else crudo.get((e, 1), ""))
              for e in metas}
+    log(f"{anio}:   pasadas de busqueda ...", lg)
     res = pasadas(V, cfg)
+    log(f"{anio}:   destinos, cotejo del sumario, autoridades y decretos ...", lg)
     dest = destinos(V)
     cot = cotejo_sumario(crudo, V)
     aut = autoridad(V)
@@ -870,7 +890,15 @@ def procesar_anio(raiz, anio, cfg, workers, solo_busqueda, base_trab=None):
     rec = outd / "recortes"
     pdfmap = {p.stem: p for p in pdfs}
     vistos, sin_imagen = defaultdict(int), set()
+    hacer_recortes = cfg.get("recortes", True)
+    if not hacer_recortes:
+        n_hits = sum(1 for r in res
+                     if r["capa"] in ("A1", "A2", "ACT", "NUM") and not r["fp_conocido"])
+        log(f"{anio}: recortes DESACTIVADOS; {n_hits} hallazgos quedan sin imagen. "
+            f"Para generarlas despues: --anios {anio} --solo-busqueda --rehacer-recortes", lg)
     for r in res:
+        if not hacer_recortes:
+            break
         if r["capa"] not in ("A1", "A2", "ACT", "NUM") or r["fp_conocido"]:
             continue
         # nombre estable: no depende del orden en que salieron los resultados,
@@ -924,6 +952,10 @@ def main():
     ap.add_argument("--solo-busqueda", action="store_true", help="no correr OCR propio")
     ap.add_argument("--trabajo", help="carpeta para imágenes y OCR (por omisión <raiz>/lee_trabajo);"
                     " conviene que esté fuera de OneDrive")
+    ap.add_argument("--sin-recortes", action="store_true",
+                    help="no generar imagenes: solo pre-informe y CSV. Para barrer muchos anios"
+                         " sin llenar el disco; las imagenes se generan despues, ano por ano,"
+                         " con --solo-busqueda --rehacer-recortes")
     ap.add_argument("--rehacer-recortes", action="store_true",
                     help="borra lee_informes/<año>/recortes antes de empezar, para"
                          " regenerar los recortes de un año ya procesado")
@@ -937,6 +969,8 @@ def main():
     cfgf = raiz / "lee_config.json"
     if cfgf.exists():
         CFG.update(json.loads(cfgf.read_text(encoding="utf-8")))
+    if a.sin_recortes:
+        CFG["recortes"] = False
     else:
         cfgf.write_text(json.dumps(CFG, ensure_ascii=False, indent=1), encoding="utf-8")
     if not a.solo_busqueda and not shutil.which(CFG["tesseract"]) and not Path(CFG["tesseract"]).exists():
@@ -948,7 +982,9 @@ def main():
                 shutil.rmtree(raiz / "lee_informes" / str(anio) / "recortes", ignore_errors=True)
             procesar_anio(raiz, anio, CFG, a.workers, a.solo_busqueda, base_trab)
         except Exception as ex:  # un año roto no frena los demás
-            log(f"{anio}: ERROR {ex!r}")
+            import traceback
+            lgf = raiz / "lee_informes" / str(anio) / "log.txt"
+            log(f"{anio}: ERROR {ex!r}\n" + traceback.format_exc(), lgf if lgf.parent.exists() else None)
 
 if __name__ == "__main__":
     main()
